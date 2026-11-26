@@ -1,0 +1,61 @@
+# Event
+
+## Example Usage
+
+```typescript
+import { Event } from "@blu-direct/sdk/models";
+
+let value: Event = {
+  id: "evt_5Tq0",
+  object: "event",
+  type: "message.received",
+  phoneNumber: "(476) 553-5199 x1639",
+  apiVersion: "2026-10-11",
+  data: {
+    object: {
+      type: "reaction",
+      reaction: {
+        messageId: "<id>",
+        emoji: "<value>",
+      },
+      id: "msg_3EB0C431C26A1916E2",
+      object: "message",
+      chat: "<value>",
+      direction: "outbound",
+      status: "received",
+      errors: [],
+      context: {
+        messageId: "<id>",
+      },
+      from: {
+        waId: "5511988887777",
+        name: "<value>",
+      },
+      mentions: [
+        "<value 1>",
+        "<value 2>",
+      ],
+      broadcast: null,
+      pricing: {
+        billable: true,
+        category: "marketing",
+      },
+      whatsappMessageId: "<id>",
+      created: 1760190012,
+    },
+  },
+  created: 1760190012,
+};
+```
+
+## Fields
+
+| Field                                                                                                                                                                                                                                                  | Type                                                                                                                                                                                                                                                   | Required                                                                                                                                                                                                                                               | Description                                                                                                                                                                                                                                            | Example                                                                                                                                                                                                                                                |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `id`                                                                                                                                                                                                                                                   | *string*                                                                                                                                                                                                                                               | :heavy_check_mark:                                                                                                                                                                                                                                     | N/A                                                                                                                                                                                                                                                    | evt_5Tq0                                                                                                                                                                                                                                               |
+| `object`                                                                                                                                                                                                                                               | *"event"*                                                                                                                                                                                                                                              | :heavy_check_mark:                                                                                                                                                                                                                                     | N/A                                                                                                                                                                                                                                                    |                                                                                                                                                                                                                                                        |
+| `type`                                                                                                                                                                                                                                                 | [models.EventType](../models/event-type.md)                                                                                                                                                                                                            | :heavy_check_mark:                                                                                                                                                                                                                                     | - `message.received`: chegou uma mensagem. `data.object` é a mensagem.<br/><br/>Também podem ser assinados, mas ainda não são enviados:<br/>`message.updated`, `phone_number.connected`,<br/>`phone_number.disconnected`, `broadcast.completed` e `broadcast.failed`.<br/> |                                                                                                                                                                                                                                                        |
+| `phoneNumber`                                                                                                                                                                                                                                          | *string*                                                                                                                                                                                                                                               | :heavy_check_mark:                                                                                                                                                                                                                                     | O número em que o evento aconteceu.                                                                                                                                                                                                                    |                                                                                                                                                                                                                                                        |
+| `apiVersion`                                                                                                                                                                                                                                           | *string*                                                                                                                                                                                                                                               | :heavy_check_mark:                                                                                                                                                                                                                                     | A versão da API usada para montar `data`.                                                                                                                                                                                                              | 2026-10-11                                                                                                                                                                                                                                             |
+| `data`                                                                                                                                                                                                                                                 | [models.EventData](../models/event-data.md)                                                                                                                                                                                                            | :heavy_check_mark:                                                                                                                                                                                                                                     | N/A                                                                                                                                                                                                                                                    |                                                                                                                                                                                                                                                        |
+| `created`                                                                                                                                                                                                                                              | *number*                                                                                                                                                                                                                                               | :heavy_check_mark:                                                                                                                                                                                                                                     | Horário Unix em segundos.                                                                                                                                                                                                                              | 1760190012                                                                                                                                                                                                                                             |
