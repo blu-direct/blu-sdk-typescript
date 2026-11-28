@@ -7,10 +7,6 @@
   "publishConfig": {
     "access": "public"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/blu-direct/blu-sdk-typescript.git"
-  },
   "type": "module",
   "main": "./esm/index.js",
   "exports": {

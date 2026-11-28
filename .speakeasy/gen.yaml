@@ -42,9 +42,6 @@ typescript:
     homepage: https://docs.blu.direct
     publishConfig:
       access: public
-    repository:
-      type: git
-      url: git+https://github.com/blu-direct/blu-sdk-typescript.git
   additionalScripts: {}
   alwaysIncludeInboundAndOutbound: false
   apiPromiseHelpers: false

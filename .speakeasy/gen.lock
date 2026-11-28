@@ -6,7 +6,7 @@ management:
   speakeasyVersion: internal
   generationVersion: internal
   releaseVersion: 0.1.0
-  configChecksum: 8894153de35d9f5f28e9ef71ca790e2b
+  configChecksum: 960b91398e938fb7cc9e43c905b9c036
   repoURL: https://github.com/blu-direct/blu-sdk-typescript
   installationURL: https://github.com/blu-direct/blu-sdk-typescript
   published: true
@@ -458,7 +458,7 @@ trackedFiles:
   jsr.json:
     last_write_checksum: sha1:edcd731c95e70b3ed7ec7d63baa9cf1507ac7039
   package.json:
-    last_write_checksum: sha1:fd39c779063dd59a9fd29ae04ac5e57ad0123969
+    last_write_checksum: sha1:70ffebb736a3fcc6ee8739b458f97afcf72830b8
   src/core.ts:
     last_write_checksum: sha1:bd8ea669b7be8b8baf2da2e50b89d7fca3688ef3
   src/funcs/agentes-get-agent.ts:
