@@ -6,18 +6,7 @@
 import { ListWebhookEndpointsResponse } from "@blu-direct/sdk/models/operations";
 
 let value: ListWebhookEndpointsResponse = {
-  headers: {
-    "key": [
-      "<value 1>",
-    ],
-    "key1": [
-      "<value 1>",
-    ],
-    "key2": [
-      "<value 1>",
-      "<value 2>",
-    ],
-  },
+  headers: {},
   result: {
     object: "list",
     data: [
@@ -29,15 +18,14 @@ let value: ListWebhookEndpointsResponse = {
         enabledEvents: [
           "message.received",
         ],
-        status: "disabled",
-        description:
-          "normal justly observe pushy fast tentacle sandbar wherever",
+        status: "enabled",
+        description: "spirit nor excluding symbolise dull",
         secret: "whsec_7f2b…",
         apiVersion: "<value>",
         created: 1760190012,
       },
     ],
-    hasMore: false,
+    hasMore: true,
     url: "/v1/chats",
   },
 };

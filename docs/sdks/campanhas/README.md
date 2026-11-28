@@ -113,13 +113,13 @@ async function run() {
       template: "tmpl_4Ld8",
       recipients: [
         {
-          contact: "cont_0b6f9a52-6a1e-4c1f-9d55-2f0b7e4c8a11",
+          phone: "+5511988887777",
           variables: {
             "name": "Ana",
           },
         },
         {
-          phone: "+5511988887777",
+          phone: "+5511977776666",
           variables: {
             "name": "Bruno",
           },
@@ -155,13 +155,13 @@ async function run() {
       template: "tmpl_4Ld8",
       recipients: [
         {
-          contact: "cont_0b6f9a52-6a1e-4c1f-9d55-2f0b7e4c8a11",
+          phone: "+5511988887777",
           variables: {
             "name": "Ana",
           },
         },
         {
-          phone: "+5511988887777",
+          phone: "+5511977776666",
           variables: {
             "name": "Bruno",
           },

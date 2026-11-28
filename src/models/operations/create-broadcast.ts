@@ -22,7 +22,7 @@ export type CreateBroadcastRequestBody = {
   /**
    * Os destinatários. Um número não pode se repetir.
    */
-  recipients: Array<models.BroadcastRecipientsParamsUnion>;
+  recipients: Array<models.BroadcastRecipientsParams>;
 };
 
 export type CreateBroadcastRequest = {
@@ -38,7 +38,7 @@ export type CreateBroadcastResponse = {
 /** @internal */
 export type CreateBroadcastRequestBody$Outbound = {
   template: string;
-  recipients: Array<models.BroadcastRecipientsParamsUnion$Outbound>;
+  recipients: Array<models.BroadcastRecipientsParams$Outbound>;
 };
 
 /** @internal */
@@ -48,7 +48,7 @@ export const CreateBroadcastRequestBody$outboundSchema: z.ZodMiniType<
 > = /* @__PURE__ */ lazySchema$(() =>
   z.object({
     template: z.string(),
-    recipients: z.array(models.BroadcastRecipientsParamsUnion$outboundSchema),
+    recipients: z.array(models.BroadcastRecipientsParams$outboundSchema),
   })
 );
 

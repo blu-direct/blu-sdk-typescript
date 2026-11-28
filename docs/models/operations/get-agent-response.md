@@ -7,25 +7,21 @@ import { GetAgentResponse } from "@blu-direct/sdk/models/operations";
 
 let value: GetAgentResponse = {
   headers: {
-    "key": [
-      "<value 1>",
-      "<value 2>",
-      "<value 3>",
-    ],
-    "key1": [
-      "<value 1>",
-      "<value 2>",
-      "<value 3>",
-    ],
+    "key": [],
   },
   result: {
     id: "agent_12Rf",
     object: "agent",
     name: "<value>",
     instructions: "<value>",
-    faq: [],
-    pauseDurationSeconds: 617522,
-    replyDelaySeconds: 7747.96,
+    faq: [
+      {
+        question: "<value>",
+        answer: "<value>",
+      },
+    ],
+    pauseDurationSeconds: 953707,
+    replyDelaySeconds: 5865.65,
     followUp: {
       enabled: false,
     },
@@ -45,7 +41,7 @@ let value: GetAgentResponse = {
       "<value 2>",
       "<value 3>",
     ],
-    created: 239960,
+    created: 730002,
   },
 };
 ```

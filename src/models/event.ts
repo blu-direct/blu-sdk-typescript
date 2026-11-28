@@ -30,13 +30,7 @@ export type Event = {
   id: string;
   object: "event";
   /**
-   * - `message.received`: chegou uma mensagem. `data.object` é a mensagem.
-   *
-   * @remarks
-   *
-   * Também podem ser assinados, mas ainda não são enviados:
-   * `message.updated`, `phone_number.connected`,
-   * `phone_number.disconnected`, `broadcast.completed` e `broadcast.failed`.
+   * `message.received`: chegou uma mensagem. `data.object` é a mensagem.
    */
   type: EventType;
   /**

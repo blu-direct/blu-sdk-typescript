@@ -8,7 +8,6 @@ import { modelosDeMensagemCreateMessageTemplate } from "../funcs/modelos-de-mens
 import { modelosDeMensagemDeleteMessageTemplate } from "../funcs/modelos-de-mensagem-delete-message-template.js";
 import { modelosDeMensagemGetMessageTemplate } from "../funcs/modelos-de-mensagem-get-message-template.js";
 import { modelosDeMensagemListMessageTemplates } from "../funcs/modelos-de-mensagem-list-message-templates.js";
-import { modelosDeMensagemSyncMessageTemplates } from "../funcs/modelos-de-mensagem-sync-message-templates.js";
 import { ClientSDK, RequestOptions } from "../lib/sdks.js";
 import * as operations from "../models/operations/index.js";
 import { unwrapAsync } from "../types/fp.js";
@@ -50,26 +49,6 @@ export class ModelosDeMensagem extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.CreateMessageTemplateResponse> {
     return unwrapAsync(modelosDeMensagemCreateMessageTemplate(
-      this,
-      request,
-      options,
-    ));
-  }
-
-  /**
-   * Sincronizar os modelos com a Meta
-   *
-   * @remarks
-   * Permissão: `campaigns:write`.
-   *
-   * Atualiza os modelos da conta do WhatsApp Business do número com a Meta,
-   * trazendo os criados fora do blü.
-   */
-  async syncMessageTemplates(
-    request: operations.SyncMessageTemplatesRequest,
-    options?: RequestOptions,
-  ): Promise<operations.SyncMessageTemplatesResponse> {
-    return unwrapAsync(modelosDeMensagemSyncMessageTemplates(
       this,
       request,
       options,

@@ -17,9 +17,14 @@ let value: UpdateAgentResponse = {
     object: "agent",
     name: "<value>",
     instructions: "<value>",
-    faq: [],
-    pauseDurationSeconds: 617522,
-    replyDelaySeconds: 7747.96,
+    faq: [
+      {
+        question: "<value>",
+        answer: "<value>",
+      },
+    ],
+    pauseDurationSeconds: 953707,
+    replyDelaySeconds: 5865.65,
     followUp: {
       enabled: false,
     },
@@ -39,7 +44,7 @@ let value: UpdateAgentResponse = {
       "<value 2>",
       "<value 3>",
     ],
-    created: 239960,
+    created: 730002,
   },
 };
 ```

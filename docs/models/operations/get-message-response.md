@@ -9,49 +9,36 @@ let value: GetMessageResponse = {
   headers: {
     "key": [
       "<value 1>",
-      "<value 2>",
     ],
     "key1": [
       "<value 1>",
       "<value 2>",
-      "<value 3>",
+    ],
+    "key2": [
+      "<value 1>",
+      "<value 2>",
     ],
   },
   result: {
-    type: "poll",
-    poll: {
-      name: "<value>",
-      options: [
-        "<value 1>",
-        "<value 2>",
-        "<value 3>",
-      ],
-    },
+    type: "unsupported",
+    unsupported: {},
     id: "msg_3EB0C431C26A1916E2",
     object: "message",
     chat: "<value>",
     direction: "outbound",
-    status: "accepted",
-    errors: [
-      {
-        code: "<value>",
-        message: "<value>",
-      },
-    ],
+    status: "received",
     context: {
       messageId: "<id>",
     },
-    from: null,
+    from: {
+      waId: "5511988887777",
+      name: "<value>",
+    },
     mentions: [
       "<value 1>",
       "<value 2>",
       "<value 3>",
     ],
-    broadcast: "<value>",
-    pricing: {
-      billable: true,
-      category: "marketing",
-    },
     whatsappMessageId: "<id>",
     created: 1760190012,
   },

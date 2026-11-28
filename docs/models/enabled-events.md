@@ -6,7 +6,7 @@
 ### `models.EventType`
 
 ```typescript
-const value: models.EventType = "message.updated";
+const value: models.EventType = "message.received";
 ```
 
 ### `string`

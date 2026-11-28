@@ -4,10 +4,8 @@
  * SPDX-License-Identifier: AGPL-3.0-only
  */
 
-import { numerosGetCampaignRisk } from "../funcs/numeros-get-campaign-risk.js";
 import { numerosGetPhoneNumber } from "../funcs/numeros-get-phone-number.js";
 import { numerosListPhoneNumbers } from "../funcs/numeros-list-phone-numbers.js";
-import { numerosUpdatePhoneNumber } from "../funcs/numeros-update-phone-number.js";
 import { ClientSDK, RequestOptions } from "../lib/sdks.js";
 import * as operations from "../models/operations/index.js";
 import { unwrapAsync } from "../types/fp.js";
@@ -43,48 +41,6 @@ export class Numeros extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.GetPhoneNumberResponse> {
     return unwrapAsync(numerosGetPhoneNumber(
-      this,
-      request,
-      options,
-    ));
-  }
-
-  /**
-   * Atualizar um número
-   *
-   * @remarks
-   * Permissão: `phone_numbers:write`.
-   *
-   * Um número que passa a ter um agente ou um fluxo ocupa uma vaga do seu
-   * plano, como no painel. Trocar o agente de um número que já tem um não
-   * ocupa outra vaga.
-   */
-  async updatePhoneNumber(
-    request: operations.UpdatePhoneNumberRequest,
-    options?: RequestOptions,
-  ): Promise<operations.UpdatePhoneNumberResponse> {
-    return unwrapAsync(numerosUpdatePhoneNumber(
-      this,
-      request,
-      options,
-    ));
-  }
-
-  /**
-   * Estimar o risco de uma campanha
-   *
-   * @remarks
-   * Permissão: `phone_numbers:read`.
-   *
-   * A chance de uma campanha por QR code com `recipients` destinatários
-   * fazer o WhatsApp desconectar o número, como o painel mostra antes de
-   * iniciar uma campanha.
-   */
-  async getCampaignRisk(
-    request: operations.GetCampaignRiskRequest,
-    options?: RequestOptions,
-  ): Promise<operations.GetCampaignRiskResponse> {
-    return unwrapAsync(numerosGetCampaignRisk(
       this,
       request,
       options,

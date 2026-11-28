@@ -1,7 +1,7 @@
 lockVersion: 2.0.0
 id: 80928c16-3a50-4d7c-a1eb-44bc9ceca463
 management:
-  docChecksum: 7f97299c82242ac3906eb0422a8bf0e6
+  docChecksum: f4fd75cd820c4ad63840ae3e5d983d1f
   docVersion: "2026-10-11"
   speakeasyVersion: internal
   generationVersion: internal
@@ -53,16 +53,12 @@ trackedFiles:
     last_write_checksum: sha1:bc4454e196fcd219f5a78da690375a884f5ed07b
   docs/models/account.md:
     last_write_checksum: sha1:f1d71e6062c2dbbb72ac20241cfff9bc7ec52785
-  docs/models/action.md:
-    last_write_checksum: sha1:eb80851fa372ce9dcab8de1cdd1012848a5689f8
   docs/models/agent-faq-entry.md:
     last_write_checksum: sha1:6507365996974cd4e716b3ac1e73c242033fdf19
   docs/models/agent-file.md:
     last_write_checksum: sha1:bfd379255d98a226f95e7452b589a76ec9213c33
   docs/models/agent-follow-up.md:
     last_write_checksum: sha1:15a7c8381d5ca2b78e0ac10bde464029ae97d2de
-  docs/models/agent-instruction-suggestions.md:
-    last_write_checksum: sha1:0f1380cc2bec0653468938ff000fc22ce4f9e79f
   docs/models/agent-list.md:
     last_write_checksum: sha1:582988170120b8d90f37a2ac34d30797630d5930
   docs/models/agent-media-type.md:
@@ -71,14 +67,12 @@ trackedFiles:
     last_write_checksum: sha1:1d44cfb4f1b84d53d8453cd9f3efa6095a0bce02
   docs/models/agent-schedule-message.md:
     last_write_checksum: sha1:c6f2f575b4a2bb0b282809f5b40374d9b70bd1a1
-  docs/models/agent-simulation.md:
-    last_write_checksum: sha1:2f3ffcc258a68f86d1d2e93b95dc39bd7bec87ed
   docs/models/agent.md:
     last_write_checksum: sha1:39e7994cf5b846d3b338cfb84b21969ddce7b6dd
   docs/models/alerts.md:
     last_write_checksum: sha1:d16b5edee31ca17dde158cc1294ac73d1cb22ac6
   docs/models/audio-message-output.md:
-    last_write_checksum: sha1:c597e751d2920f674112d03f21855f7efb1f9b36
+    last_write_checksum: sha1:2879428923a45cb5881f7b1c0849cdbf4864f8ca
   docs/models/broadcast-list.md:
     last_write_checksum: sha1:27572a6065822175ea5d6e48694a728774d28822
   docs/models/broadcast-recipient-list.md:
@@ -87,12 +81,8 @@ trackedFiles:
     last_write_checksum: sha1:6761acfaf21f41ef63b1b3fb306e17da1c7f7ac5
   docs/models/broadcast-recipient.md:
     last_write_checksum: sha1:5a0ad5f63d4f589ec912d53d2792cc90fa06ce20
-  docs/models/broadcast-recipients-params-union.md:
-    last_write_checksum: sha1:b8b0482a43c39bbe8b3766ed1f479489c4cc1f0f
-  docs/models/broadcast-recipients-params1.md:
-    last_write_checksum: sha1:336a026bb02d12518ea726399386609eca0be60f
-  docs/models/broadcast-recipients-params2.md:
-    last_write_checksum: sha1:0be6b95f8a1faa6bab94d4331311f54d25232b12
+  docs/models/broadcast-recipients-params.md:
+    last_write_checksum: sha1:7665c0b2efa2f7654adf54b062707f4e27e126a9
   docs/models/broadcast-stats.md:
     last_write_checksum: sha1:7d38efbe4f0b4e0d6047143f83f9e61ece9f385a
   docs/models/broadcast-status.md:
@@ -103,90 +93,56 @@ trackedFiles:
     last_write_checksum: sha1:c4cfacfe363e78877e881851e91e0bf363495581
   docs/models/button.md:
     last_write_checksum: sha1:387da3a854e37c85ac2646e756ddfe2c4cd972bf
-  docs/models/campaign-risk-factor.md:
-    last_write_checksum: sha1:86de0738bb61ada18cd5d5d332554043edca6207
-  docs/models/campaign-risk.md:
-    last_write_checksum: sha1:7efa82c2827eb97beec3c72c8f84006bf26d1705
   docs/models/can-send.md:
     last_write_checksum: sha1:d831bbf8fe0796a53d0ad6edd93824c90d6ffc83
-  docs/models/card-list.md:
-    last_write_checksum: sha1:fc25b3bb05e4f334d68bdfc32da99d4407a9f80a
-  docs/models/card.md:
-    last_write_checksum: sha1:11a0a78f84d91de63f8c0b53fd4f0577d47aed4f
+  docs/models/category.md:
+    last_write_checksum: sha1:ab8c3f4a929e9dcf3b7e1512307fa6bd87d2607e
   docs/models/chat-list.md:
     last_write_checksum: sha1:bbfa90ea847bd8dc15fe9e715f62b7c4f6506578
   docs/models/chat-type.md:
     last_write_checksum: sha1:81e90c78e312c9f1f765c3e5f3360183622d4092
   docs/models/chat.md:
-    last_write_checksum: sha1:e63108126be48774860d97e202eaacd9738f712e
-  docs/models/code.md:
-    last_write_checksum: sha1:c4ca622c665936c2fbee973d3e75618ea7d65e8f
-  docs/models/contact-import-error.md:
-    last_write_checksum: sha1:df608b3070ff3c22bcb1dc6ffceaad7e74ae4a3a
-  docs/models/contact-import.md:
-    last_write_checksum: sha1:3288ffaee898f4ddb7bd8fef580cf91367cb2dbb
-  docs/models/contact-list.md:
-    last_write_checksum: sha1:bf8446105cf467de56ed4f6c36184b7a519677f0
-  docs/models/contact-source.md:
-    last_write_checksum: sha1:c0f5b8dba887b18fc726b9dbe3118ba24415075d
+    last_write_checksum: sha1:c839a3f89233d740ae2f7109e6ca1e323ae129a6
   docs/models/contact.md:
-    last_write_checksum: sha1:348dcbe69b041fd10d3db16ce8ad17305377e00d
+    last_write_checksum: sha1:bd01fec601f14161ef1d0f18136b95a64f9702fa
   docs/models/contacts-message.md:
-    last_write_checksum: sha1:723773a0775c80cf64ea67c74542b4aa7588e096
+    last_write_checksum: sha1:feca5ea1cef37ab2a2aeee161fbee955c10c1129
   docs/models/costs-account.md:
     last_write_checksum: sha1:d030a8a79a1f7f69e704efb5228699c079da74d0
   docs/models/costs-data.md:
     last_write_checksum: sha1:871e8d23b40c878adffbcf74a06251be3a578738
   docs/models/costs.md:
     last_write_checksum: sha1:9c97d60ad4c1726a879a5667c20107673ee3573c
-  docs/models/custom-field-list.md:
-    last_write_checksum: sha1:c3a4310d35d998fcb78e4d77f230cce64fb410b4
-  docs/models/custom-field-type.md:
-    last_write_checksum: sha1:cd22034524eac0b71178f99c71550fb1be0ed83b
-  docs/models/custom-field-values.md:
-    last_write_checksum: sha1:cdbdb4312b3714d23456d1b71cc4f50f0f0530fb
-  docs/models/custom-field.md:
-    last_write_checksum: sha1:e1b1366d7acc640b02e0d8b17f0a4e726dea2141
-  docs/models/custom-fields.md:
-    last_write_checksum: sha1:851bda2384cc646d437d8937380c1e0934561754
   docs/models/document-message-output.md:
-    last_write_checksum: sha1:975c7778f3a0aed942b265bb2922e7cfaa2ee702
+    last_write_checksum: sha1:33ab418a9ad964e6887d37c14b3b9ef681554d95
   docs/models/document-output.md:
     last_write_checksum: sha1:e3d6d13f3c1a408c2a00facccf4367ea8a0c3645
   docs/models/enabled-events.md:
-    last_write_checksum: sha1:f1ff7677e82abb42196bd9f1d1a062feb148acca
+    last_write_checksum: sha1:875dae3732d79e8bbaa6f27c1baa0fb4c2ff202c
   docs/models/error-t.md:
-    last_write_checksum: sha1:247e974032332b0814106740a6134ef9211d988d
+    last_write_checksum: sha1:e69c205169b87c850bc9aba528f5dad03aae7f53
   docs/models/error-type.md:
     last_write_checksum: sha1:8438b4609eaad5010a92ff4886ec9904e63b2a86
   docs/models/errors/error-response.md:
     last_write_checksum: sha1:0759f0279e18bb0b510c86ad1153593bca8aff6f
   docs/models/event-data.md:
-    last_write_checksum: sha1:f023acef38dac68f238eb14517057ee2ba09b46a
+    last_write_checksum: sha1:5af727d41ac090830013337ce3028ec41bc06876
   docs/models/event-type.md:
-    last_write_checksum: sha1:db5616852e37f0df9d4aaff15db351da3ae7d23e
+    last_write_checksum: sha1:4c810b4df1465554d6b88acdc72bada52aa5bb31
   docs/models/event.md:
-    last_write_checksum: sha1:a3cace5b97a2034d503e3d36a8524d45db15b164
+    last_write_checksum: sha1:bc27243779a280e7b152b1ba49232ad35b3e17f1
   docs/models/image-message-output.md:
-    last_write_checksum: sha1:78104f9169137f7829cbc787f24e54b03a97a0c3
+    last_write_checksum: sha1:f24ff85a4263dd40affbe299519aa615e2effa90
   docs/models/image-output.md:
     last_write_checksum: sha1:70f1a393ad6133260cb8e62c80109169b540c113
-  docs/models/level.md:
-    last_write_checksum: sha1:be470ff341e77cd49fed097555acfad3145e334d
   docs/models/media-source-output.md:
     last_write_checksum: sha1:7db4d7223062a61464cea86e357c8f05ba55a9c1
   docs/models/media-source.md:
     last_write_checksum: sha1:b62bb669dc6a473616337b3a340de8df91dfa2bc
   docs/models/media.md:
     last_write_checksum: sha1:cced096f5d44600eaae4dd306874d2391417f034
-  docs/models/memory-list.md:
-    last_write_checksum: sha1:e1ab273405a59a36cc5dc51317caf43b672db025
-  docs/models/memory.md:
-    last_write_checksum: sha1:792ab9c4e3468a165f42c203f320301bab06177d
   docs/models/message-audio-message.md:
-    last_write_checksum: sha1:049442473b1608520ef4b12e1e491e9cee2d2833
-  docs/models/message-contact.md:
-    last_write_checksum: sha1:a435cfd33b5f4f64f6fbe0a62e7cb204081b49c3
+    last_write_checksum: sha1:3354e1e14e6d60156ef39ca39c91ce2e0ae637df
   docs/models/message-context.md:
     last_write_checksum: sha1:eec313794f4d78ff6a8ace98e5d40452dde71f68
   docs/models/message-create-params-audio-message.md:
@@ -230,35 +186,29 @@ trackedFiles:
   docs/models/message-direction.md:
     last_write_checksum: sha1:e94f14fb9e786dbb859f2d2cd3b91d9be759f345
   docs/models/message-document-message.md:
-    last_write_checksum: sha1:832bf55687aa3711004056137c4b7e2ea3736236
+    last_write_checksum: sha1:1db5dade77741c7f453633675e75e33e3dea948c
   docs/models/message-document.md:
     last_write_checksum: sha1:ea4a525ad3e0ea78c0d2db5db911d07913d3ac77
-  docs/models/message-error.md:
-    last_write_checksum: sha1:2ef0724adaf9c4a6ecd5cfbb994ad4d4a06ff0fa
   docs/models/message-image-message.md:
-    last_write_checksum: sha1:8580d2d8e8739ea31dd6f828566b2cd613ae5f69
+    last_write_checksum: sha1:bc4d8de14a30327f27fed9f2ea7215bfda13edc8
   docs/models/message-image.md:
     last_write_checksum: sha1:16dc73f56304ff11f9c4f96b32ba539285e85667
   docs/models/message-input.md:
-    last_write_checksum: sha1:7eb2fbacafbdfa9f46450eea75345295f308a2ff
+    last_write_checksum: sha1:60caa69921b440e16d7b18088977e7dbd92498fc
   docs/models/message-list.md:
-    last_write_checksum: sha1:fbe4d934afa4b87e4b554ed993542d84503d1b4a
+    last_write_checksum: sha1:c1f13ae77a6edefa0c068b7472016ffca092cc0d
   docs/models/message-location-message.md:
-    last_write_checksum: sha1:b6e45d7df37593fc9513030343b0994d6ff533be
+    last_write_checksum: sha1:6ae42f9172637cad14d4187fd59353ef773b2f9d
   docs/models/message-location.md:
     last_write_checksum: sha1:c9ecc51c87b1a5f2422037100eef5d45c10fc710
   docs/models/message-output.md:
-    last_write_checksum: sha1:ed173b14d2dda0688b809538b02f89be9f3b5628
+    last_write_checksum: sha1:71e3efe5b944d1cc4cb799ff7ec5be9f597abc5d
   docs/models/message-poll-message.md:
-    last_write_checksum: sha1:4e39ab8369476840cc860d816a3c0301b9754919
+    last_write_checksum: sha1:ce1bb7ad573ba69bf32d9436253308653e78e14f
   docs/models/message-poll.md:
     last_write_checksum: sha1:8fff899b8a01cf5a63623e16b7021c8e0c4b8912
-  docs/models/message-pricing-category.md:
-    last_write_checksum: sha1:2250cdbd61762464ca7f9277bf4dbfd7f1afe6fd
-  docs/models/message-pricing.md:
-    last_write_checksum: sha1:c3aa378edf84a08b9970ead1b96b9c1937d2b9b2
   docs/models/message-reaction-message.md:
-    last_write_checksum: sha1:17cf0bc2933dc90ddd5aa699cbf029aa60ea6d03
+    last_write_checksum: sha1:5c144acc02447806fce5de123161086a84ed5a83
   docs/models/message-reaction.md:
     last_write_checksum: sha1:f4e3116631fb84b1e1cd09dd76d3614768ce7534
   docs/models/message-sender.md:
@@ -266,75 +216,47 @@ trackedFiles:
   docs/models/message-status.md:
     last_write_checksum: sha1:f71f62852679a1c56208fc3d0bdc27641bc8ddb5
   docs/models/message-sticker-message.md:
-    last_write_checksum: sha1:90ed779981d759a1271727082cf1b044c68254d5
-  docs/models/message-template-category.md:
-    last_write_checksum: sha1:220644bca582455ec3b68a2ca40a0d342d614a3f
+    last_write_checksum: sha1:a2a8a351f6e2b9d89c91a521fc4653802f2a34ab
   docs/models/message-template-input.md:
     last_write_checksum: sha1:102d54b9ba099c0bb51bea9ab3c1120bb6209267
   docs/models/message-template-list.md:
     last_write_checksum: sha1:44ff15e30922ec1b12a717802849585874b136da
   docs/models/message-template-message-input.md:
-    last_write_checksum: sha1:1ececfdaeac5d991fd0e6f87f2a4af7ff69c5c5c
+    last_write_checksum: sha1:9311ebc6e7947baba786159187d1358ede87fe4b
   docs/models/message-template-message.md:
-    last_write_checksum: sha1:4ce85922ff87e82dafe92b6eaaa40c4bc97a0d12
+    last_write_checksum: sha1:ba3bd0be09061e84dcd787b66087c38fbe641e82
   docs/models/message-template-status.md:
     last_write_checksum: sha1:c3ea3652d789619044502837ead8b304b2c0446b
-  docs/models/message-template-sync.md:
-    last_write_checksum: sha1:3e1147aa717616f74cf65218c686dd075ef774b8
   docs/models/message-template.md:
-    last_write_checksum: sha1:c99fb0c920e74b85ba4e1d2ef52a552be21b1481
+    last_write_checksum: sha1:068f0265fef1ef0c144a03bfff19787f0084f917
   docs/models/message-template1.md:
     last_write_checksum: sha1:fbe8cc246daff3488bea479dca4d6dcd1dc3caac
   docs/models/message-text-message.md:
-    last_write_checksum: sha1:70e71f8334cf82136be95d090a17eb900bfb5a63
+    last_write_checksum: sha1:9dbb5cecb15358d903ed4c03ac153de53b7fcb0a
   docs/models/message-text.md:
     last_write_checksum: sha1:53a5055c1cd085c5ebc0562ce8a66ef28208ea59
   docs/models/message-video-message.md:
-    last_write_checksum: sha1:d36aa2a5adbeaac915880bd7756251e18856f83b
+    last_write_checksum: sha1:1d9b90bfdc2cda552b885a454ec1864f717d540c
   docs/models/message-video.md:
     last_write_checksum: sha1:1f422dd6902b0268ff930ede3b8f93104883db95
   docs/models/name.md:
     last_write_checksum: sha1:ddd18eace02d377ce8e78b757a491cdeda84803b
-  docs/models/op.md:
-    last_write_checksum: sha1:d23058ef512eca13f49d782e00750b61ad44019a
   docs/models/operations/button.md:
     last_write_checksum: sha1:a8ff14b11e7fa9826f603d1062089aa6d8b9f3b6
-  docs/models/operations/cancel-scheduled-message-request.md:
-    last_write_checksum: sha1:86b3d204d4ddaa4344b3611579f8fabdb104aa5f
-  docs/models/operations/cancel-scheduled-message-response.md:
-    last_write_checksum: sha1:98f68935297e1235ae8098dac6c9f02aa0a52c44
   docs/models/operations/category.md:
     last_write_checksum: sha1:9cb5e8d115f55a1072a82c93384c9d7b0ab9971d
-  docs/models/operations/create-agent-request.md:
-    last_write_checksum: sha1:990b7fe46300c5beb418ca295a6a7ebccedd22da
-  docs/models/operations/create-agent-response.md:
-    last_write_checksum: sha1:b00aa6902fd6095098388acaf4fb6b6b3065df8d
   docs/models/operations/create-broadcast-request-body.md:
-    last_write_checksum: sha1:4506153ac67ccc235a54e8a543db581165d8b049
+    last_write_checksum: sha1:b0aa6d46096789deb8754e8eeec99357d1f2d59d
   docs/models/operations/create-broadcast-request.md:
     last_write_checksum: sha1:0a1f154881be1ec7da882476272712642b40c8a4
   docs/models/operations/create-broadcast-response.md:
     last_write_checksum: sha1:298ef2198f91293cf9a926c2e0767a49d4a1724a
-  docs/models/operations/create-card-request-body.md:
-    last_write_checksum: sha1:70c3c275f850ee0df55a9eff560ccbdb623b1ebf
-  docs/models/operations/create-card-request.md:
-    last_write_checksum: sha1:f1b2065ee6194dfd0948a671db69100029732dd6
-  docs/models/operations/create-card-response.md:
-    last_write_checksum: sha1:e972627cab951fbc8000b37394cd350123c65c1b
   docs/models/operations/create-chat-request-body.md:
     last_write_checksum: sha1:22181d3f71ec065f03ff0f6143bc657c9430e91e
   docs/models/operations/create-chat-request.md:
     last_write_checksum: sha1:a35e42287147807f172ed06507b99fd80e203f08
   docs/models/operations/create-chat-response.md:
-    last_write_checksum: sha1:1c53afed6790887a9a0dfe343de16110376b6ac8
-  docs/models/operations/create-contact-request.md:
-    last_write_checksum: sha1:7de230789181fabdaa309f5662d086c6d116e522
-  docs/models/operations/create-contact-response.md:
-    last_write_checksum: sha1:d214c36e7df18200e467ea29e6b152c451cb1fbd
-  docs/models/operations/create-custom-field-request.md:
-    last_write_checksum: sha1:445d23381ff2a981550168990488be6b730781e6
-  docs/models/operations/create-custom-field-response.md:
-    last_write_checksum: sha1:4b4c74340dcf34e92283785d098e7f8463085e79
+    last_write_checksum: sha1:ebc91ff0301001d8cdb3a3c843640b0d46a2bbea
   docs/models/operations/create-media-request.md:
     last_write_checksum: sha1:9fa5b1e1a70fecb55785fa04a9bc08ab2dad2228
   docs/models/operations/create-media-response.md:
@@ -345,66 +267,16 @@ trackedFiles:
     last_write_checksum: sha1:54eb775454bbeda454acf6d7adde3a17c19bc9f0
   docs/models/operations/create-message-template-response.md:
     last_write_checksum: sha1:eacef56e134bdd9a27ffe1ecede128f2030d8b40
-  docs/models/operations/create-pipeline-request.md:
-    last_write_checksum: sha1:e53e9de08d9a8cd8fb6e0780523660d7f8a9919e
-  docs/models/operations/create-pipeline-response.md:
-    last_write_checksum: sha1:f8ff85fc56d308388338c984925c7c74380f1780
-  docs/models/operations/create-stage-request.md:
-    last_write_checksum: sha1:8e7b5082034309b591d488298342cfbf24c1ff12
-  docs/models/operations/create-stage-response.md:
-    last_write_checksum: sha1:f778451454cbbb7d03875dcd4ab1e167e0c311b2
-  docs/models/operations/create-tag-request.md:
-    last_write_checksum: sha1:7478001be2a0c280fa9649006fac1fecdaf5fd57
-  docs/models/operations/create-tag-response.md:
-    last_write_checksum: sha1:ac35ab449c698c5fccabe2cb4e1ba7bd4afb8a51
   docs/models/operations/create-webhook-endpoint-request-body.md:
     last_write_checksum: sha1:db771feb0db7e3499b8678201dfe9b2d0d605a6e
   docs/models/operations/create-webhook-endpoint-request.md:
-    last_write_checksum: sha1:57800b00e83c50684be42198acabf9061ebef6ab
+    last_write_checksum: sha1:258570b5b94280c7b9a0bd709fe1eed7f3ad4605
   docs/models/operations/create-webhook-endpoint-response.md:
     last_write_checksum: sha1:056195128dae968f4cf36ad4e9ac8855009e4bd3
-  docs/models/operations/custom-fields.md:
-    last_write_checksum: sha1:851bda2384cc646d437d8937380c1e0934561754
-  docs/models/operations/delete-agent-request.md:
-    last_write_checksum: sha1:976049265ef24287219131bb9eb1965982de02f0
-  docs/models/operations/delete-agent-response.md:
-    last_write_checksum: sha1:82c9616f7683a6343283295cd59712b3319cfbcd
-  docs/models/operations/delete-card-request.md:
-    last_write_checksum: sha1:3d26d9be48af8af9a82692779c6c43bb20957198
-  docs/models/operations/delete-card-response.md:
-    last_write_checksum: sha1:2c44a939248cc6f43bc236495a0fe6a302c07046
-  docs/models/operations/delete-contact-request.md:
-    last_write_checksum: sha1:595c16e06ec712ca54ec89460903d4220fff67f9
-  docs/models/operations/delete-contact-response.md:
-    last_write_checksum: sha1:d436dfa83ed01af50a5985bbd5a4c46f53644501
-  docs/models/operations/delete-custom-field-request.md:
-    last_write_checksum: sha1:abb59667889091d5cfcb59516dea6c11f4d744dc
-  docs/models/operations/delete-custom-field-response.md:
-    last_write_checksum: sha1:6b73abc4931f3c2a38f9c6d9dc270ba2be9a54e6
-  docs/models/operations/delete-memory-request.md:
-    last_write_checksum: sha1:a604104e97093e71b73888fa88738d170a7e8003
-  docs/models/operations/delete-memory-response.md:
-    last_write_checksum: sha1:f2c210c9e5c421451922ea467d2259ccd2a8059e
-  docs/models/operations/delete-message-request.md:
-    last_write_checksum: sha1:47c6f79f9ef4a1924613228b3ecdfbae62055d33
-  docs/models/operations/delete-message-response.md:
-    last_write_checksum: sha1:ecccb879607c0c24be1532d7a426026b098f9d9c
   docs/models/operations/delete-message-template-request.md:
     last_write_checksum: sha1:b02085e4daf881417853c57923f42213167f32c9
   docs/models/operations/delete-message-template-response.md:
     last_write_checksum: sha1:8474b2e8f12f624afec7956d86845909c6e2c2f8
-  docs/models/operations/delete-pipeline-request.md:
-    last_write_checksum: sha1:edc729ee8db0f3f2898e62a7caaaf59c29a8b586
-  docs/models/operations/delete-pipeline-response.md:
-    last_write_checksum: sha1:68c5d9316efc3bbc4a3b1f468db096ab34414584
-  docs/models/operations/delete-stage-request.md:
-    last_write_checksum: sha1:869f2078400924720982a0ae2e4661726862171e
-  docs/models/operations/delete-stage-response.md:
-    last_write_checksum: sha1:25b00ec6c2fbf8e68dd9f71b7cde9b6946665738
-  docs/models/operations/delete-tag-request.md:
-    last_write_checksum: sha1:8857b65ae1fc2f9ab4a53ec3f7f78769d4142f2d
-  docs/models/operations/delete-tag-response.md:
-    last_write_checksum: sha1:532853d8fd5d0ff7b8d66862be42ff8bb2d4e77d
   docs/models/operations/delete-webhook-endpoint-request.md:
     last_write_checksum: sha1:ae809d86044a7051487f4064070959e481de2323
   docs/models/operations/delete-webhook-endpoint-response.md:
@@ -416,23 +288,15 @@ trackedFiles:
   docs/models/operations/get-agent-request.md:
     last_write_checksum: sha1:19766bfa5a48c89b1ae7506f6cc0941597925685
   docs/models/operations/get-agent-response.md:
-    last_write_checksum: sha1:f73d28e2ea0ad81eba0f48c60a3fd23668636ce7
+    last_write_checksum: sha1:ee76f99ce43904b777808bff7a26a783fc597074
   docs/models/operations/get-broadcast-request.md:
     last_write_checksum: sha1:a4f8252d5d4f367c2ee40abe74b2552f19204025
   docs/models/operations/get-broadcast-response.md:
     last_write_checksum: sha1:f9dd6023598094704230b89e76116766558a98be
-  docs/models/operations/get-campaign-risk-request.md:
-    last_write_checksum: sha1:7308054d6dee1379292b759e423598b6ee143b63
-  docs/models/operations/get-campaign-risk-response.md:
-    last_write_checksum: sha1:46b7b199e6317c740aa3d03c2342558aed63983c
   docs/models/operations/get-chat-request.md:
     last_write_checksum: sha1:9092449a2dfac7212f384a706e36bf8667264956
   docs/models/operations/get-chat-response.md:
-    last_write_checksum: sha1:2727df92d428ef716fc22624288b8313833f9d18
-  docs/models/operations/get-contact-request.md:
-    last_write_checksum: sha1:36e5aa09c96a446f1fb7817c82e63ce2fb6cca08
-  docs/models/operations/get-contact-response.md:
-    last_write_checksum: sha1:1c033912e2060e78768f6b64a0c3a0856f4d4cd0
+    last_write_checksum: sha1:dbdc2039e205a9861da87a7b20b289e80ec3248b
   docs/models/operations/get-costs-request.md:
     last_write_checksum: sha1:0fc25cc534ef69034110373f0418874ec26c23ec
   docs/models/operations/get-costs-response.md:
@@ -444,7 +308,7 @@ trackedFiles:
   docs/models/operations/get-message-request.md:
     last_write_checksum: sha1:f459ad556717354649b5e5d9a522183211ee4eac
   docs/models/operations/get-message-response.md:
-    last_write_checksum: sha1:11ee854899db2772754536c5553a45ddc65b48c2
+    last_write_checksum: sha1:3e7da229b6cbe8246807fdf97862cf637a005b2e
   docs/models/operations/get-message-template-request.md:
     last_write_checksum: sha1:a1ac0eb72970173710659f4ef10f43d9dfab515f
   docs/models/operations/get-message-template-response.md:
@@ -453,20 +317,10 @@ trackedFiles:
     last_write_checksum: sha1:f3b555a82d5dc67a633d50ac5d1cc3047605cbbd
   docs/models/operations/get-phone-number-response.md:
     last_write_checksum: sha1:beff6b5e08edcfc16f3e12d551d91d821a9d6445
-  docs/models/operations/get-pipeline-request.md:
-    last_write_checksum: sha1:ff0fa6da446ae43cfabbb554f6883d56bb9a6cba
-  docs/models/operations/get-pipeline-response.md:
-    last_write_checksum: sha1:0f639ee0b56e7aa1774e9e5c7e0952e4810af34c
   docs/models/operations/get-webhook-endpoint-request.md:
     last_write_checksum: sha1:be60a59cfd88f5a1b403e69115b97073b59b0673
   docs/models/operations/get-webhook-endpoint-response.md:
     last_write_checksum: sha1:08853da37b2aa654c0fb01e8cc142dc80f7bb9ca
-  docs/models/operations/import-contacts-request-body.md:
-    last_write_checksum: sha1:7c34230019e762eb5be200c706e14647a1dcac5e
-  docs/models/operations/import-contacts-request.md:
-    last_write_checksum: sha1:804b6bab5cd2ea201e692b363de4c39e19dbcd1f
-  docs/models/operations/import-contacts-response.md:
-    last_write_checksum: sha1:64e65eec60399d77887f2813eea42febce67dd1f
   docs/models/operations/list-agents-request.md:
     last_write_checksum: sha1:6428529897572d334c759a54dfb4e604e987a432
   docs/models/operations/list-agents-response.md:
@@ -479,24 +333,10 @@ trackedFiles:
     last_write_checksum: sha1:4c73ccaf3e90a55bcb7b3764005f61dc3c0b7d1f
   docs/models/operations/list-broadcasts-response.md:
     last_write_checksum: sha1:0fedf13f402915b5dc3ed039a8932b910dcf8a60
-  docs/models/operations/list-cards-request.md:
-    last_write_checksum: sha1:49e922f261a00bea42e83932bc680770aaf7d24f
-  docs/models/operations/list-cards-response.md:
-    last_write_checksum: sha1:ef98bda03779eaa78d25568036097993a8f3bc09
   docs/models/operations/list-chats-request.md:
     last_write_checksum: sha1:c0572fc23a56353ad348228f3c83f75c5c433281
   docs/models/operations/list-chats-response.md:
     last_write_checksum: sha1:275a54a085ceff7071f496a704cb8609c846cdc1
-  docs/models/operations/list-contacts-request.md:
-    last_write_checksum: sha1:9f53800502bff07fad7c3838899d0d064d6a5b90
-  docs/models/operations/list-contacts-response.md:
-    last_write_checksum: sha1:2cf990ae79ab889434980a960608e7b8f6a4ca77
-  docs/models/operations/list-custom-fields-response.md:
-    last_write_checksum: sha1:db24f3161bde6fc9aec5a5c55d114ae38981cb34
-  docs/models/operations/list-memories-request.md:
-    last_write_checksum: sha1:d5e0df2220dcd030ebcca46d36e0f5ea04257e6a
-  docs/models/operations/list-memories-response.md:
-    last_write_checksum: sha1:6e36f175f38a330a3fc5bf21dd227f59b9da3fd4
   docs/models/operations/list-message-templates-request.md:
     last_write_checksum: sha1:ceb4028cf116a00b1001c861caabe327108a2fcf
   docs/models/operations/list-message-templates-response.md:
@@ -511,108 +351,34 @@ trackedFiles:
     last_write_checksum: sha1:3ee276e5e2d5921b13ff66eb03053ac3ac4976fe
   docs/models/operations/list-phone-numbers-response.md:
     last_write_checksum: sha1:8c60642c044158bf1614e9b7d396e500ca3b0418
-  docs/models/operations/list-pipelines-response.md:
-    last_write_checksum: sha1:c3c4d5593cad313ea8473df38357ec32993112fb
-  docs/models/operations/list-scheduled-messages-request.md:
-    last_write_checksum: sha1:8b6e96d41e3a875c67f5ea6c1b4a8caf4199462e
-  docs/models/operations/list-scheduled-messages-response.md:
-    last_write_checksum: sha1:8568abafa770db50e45e050800fa65eff07b4bd1
   docs/models/operations/list-webhook-endpoints-request.md:
     last_write_checksum: sha1:1c312b7871c9ffe463c0c9b06a23a5c2b546e724
   docs/models/operations/list-webhook-endpoints-response.md:
-    last_write_checksum: sha1:28f2d9fdaf1897ebcf37984754f9631e0e5477bc
-  docs/models/operations/message.md:
-    last_write_checksum: sha1:f0550d842e5c66fccb0a062fb1e9154fdb094883
-  docs/models/operations/order.md:
-    last_write_checksum: sha1:1a7c95882b58818840ca5d701b4b6b4198109e69
-  docs/models/operations/reorder-custom-fields-response.md:
-    last_write_checksum: sha1:be0225977b8f160b26242b33f8b4767e08033766
-  docs/models/operations/reorder-stages-request.md:
-    last_write_checksum: sha1:79d72a14055cae3f53fa0a463252d1cb32d1cef3
-  docs/models/operations/reorder-stages-response.md:
-    last_write_checksum: sha1:f13bdfce4526c7a36870b07efc638545b142cd05
-  docs/models/operations/role.md:
-    last_write_checksum: sha1:08133ef4cca227ca4b7f120c20da34672180d9f0
-  docs/models/operations/row.md:
-    last_write_checksum: sha1:259214700bd383efe9d4cff3691a3580d8d864cb
+    last_write_checksum: sha1:00ae18d84a99e339101b8f2fbc2496d13bfed8ba
   docs/models/operations/send-message-request.md:
     last_write_checksum: sha1:d952f1d7ce4570a8681926213695404d2d2e74ee
   docs/models/operations/send-message-response.md:
-    last_write_checksum: sha1:1d510084a3be2d92d03ed5b0e620835c4d104bd4
-  docs/models/operations/simulate-agent-request-body.md:
-    last_write_checksum: sha1:994526fe703aefd4c73db804a89aa939d6da7fc0
-  docs/models/operations/simulate-agent-request.md:
-    last_write_checksum: sha1:b3a2049fd5cf3fc954e1b43e9f4627164fbfe096
-  docs/models/operations/simulate-agent-response.md:
-    last_write_checksum: sha1:a8788cb01c54469d82fec69e014ebd2b3fef515b
-  docs/models/operations/sort.md:
-    last_write_checksum: sha1:84a20c97f0e926d36bbf9ee7eda1182247c1ef05
-  docs/models/operations/suggest-agent-instructions-request.md:
-    last_write_checksum: sha1:f7cc3d6349dc3acab8f4ff1e990834a4f4541eaa
-  docs/models/operations/suggest-agent-instructions-response.md:
-    last_write_checksum: sha1:21a512051900629eb399c0440480c1fac94c37be
-  docs/models/operations/sync-message-templates-request.md:
-    last_write_checksum: sha1:e5883e76363ede01b87e16cdd967104eedaf4734
-  docs/models/operations/sync-message-templates-response.md:
-    last_write_checksum: sha1:c89588045b97fdf304943f4361bc56d538e5800d
+    last_write_checksum: sha1:5388368e4cf30490e3b317d6ecc63de40923344c
   docs/models/operations/update-agent-request-body.md:
     last_write_checksum: sha1:89563a8d8189fcc04dc288cb6b4ba47791d8a851
   docs/models/operations/update-agent-request.md:
     last_write_checksum: sha1:723b318a61fca65dace8f092d65c4b1fd86baba8
   docs/models/operations/update-agent-response.md:
-    last_write_checksum: sha1:9539dee66afa2cff46330890bde7c73195a9bb84
+    last_write_checksum: sha1:b642cfd5b92af30455f2b05697c69aa901559677
   docs/models/operations/update-broadcast-request-body.md:
-    last_write_checksum: sha1:11d68e6de68f235a8382381847b06f6843ced40d
+    last_write_checksum: sha1:01493bfcefa83a524df9aa71ce1daaab97e43d4a
   docs/models/operations/update-broadcast-request.md:
     last_write_checksum: sha1:103cbc61e9315c8e7a32cab6b45a1e61f9d9f848
   docs/models/operations/update-broadcast-response.md:
     last_write_checksum: sha1:823a4c7fbf496817d3ad85a7fe7c0920514b32fb
   docs/models/operations/update-broadcast-status.md:
     last_write_checksum: sha1:b62a73f4c4209fc534df636967a9677b0cc1eedd
-  docs/models/operations/update-card-request-body.md:
-    last_write_checksum: sha1:81ff538e2d78ee551d6494e461d6098bbc1aedc1
-  docs/models/operations/update-card-request.md:
-    last_write_checksum: sha1:d393b360d17e3edb580e73297293d5cdad4ab50e
-  docs/models/operations/update-card-response.md:
-    last_write_checksum: sha1:2e700c92c4bd4174d25119cd273ef7ff978432ea
   docs/models/operations/update-chat-request-body.md:
     last_write_checksum: sha1:c794b42180e9f4de75cf014cd00a9788a5d9a0be
   docs/models/operations/update-chat-request.md:
     last_write_checksum: sha1:a79b38fe28fded15988845a650cb736195cf4994
   docs/models/operations/update-chat-response.md:
-    last_write_checksum: sha1:43b51d5979b2d986e9a34c808a8697eef95d9353
-  docs/models/operations/update-contact-request-body.md:
-    last_write_checksum: sha1:4cdabb1fc82048d917eea3bb08ca18306b889e0f
-  docs/models/operations/update-contact-request.md:
-    last_write_checksum: sha1:686b00a2fa12393318a70c02ce4ef43646677251
-  docs/models/operations/update-contact-response.md:
-    last_write_checksum: sha1:75dda36923a21528d5af22a8cfaf093b4c4b8615
-  docs/models/operations/update-custom-field-request-body.md:
-    last_write_checksum: sha1:417ecc3812636c1ba7ea0b86155f2dbd871d9407
-  docs/models/operations/update-custom-field-request.md:
-    last_write_checksum: sha1:687ff7ddf166522abe34b0a15f6688b5a8c9ffd2
-  docs/models/operations/update-custom-field-response.md:
-    last_write_checksum: sha1:7fffc3d04688addeb3844384e2d14e6b12ef3efd
-  docs/models/operations/update-phone-number-request-body.md:
-    last_write_checksum: sha1:bbccc36a817bf0328259897a278abbfab3f4dc90
-  docs/models/operations/update-phone-number-request.md:
-    last_write_checksum: sha1:558251524656e17fc48048e6bded8379b44edfde
-  docs/models/operations/update-phone-number-response.md:
-    last_write_checksum: sha1:a5ea9a503cd572906f4b4e312b729d735ccb5429
-  docs/models/operations/update-pipeline-request-body.md:
-    last_write_checksum: sha1:376bb9cb475b385bf8b9987ef65e490d92d1929d
-  docs/models/operations/update-pipeline-request.md:
-    last_write_checksum: sha1:c11ca421def1088bd2d61bde95b9115b7a56d1ce
-  docs/models/operations/update-pipeline-response.md:
-    last_write_checksum: sha1:5491c5755bbe53a1f6a9a094e0ebdf5d18a975b0
-  docs/models/operations/update-stage-request.md:
-    last_write_checksum: sha1:3a00278847c99c349dc4a2b643d1cb289b19fef3
-  docs/models/operations/update-stage-response.md:
-    last_write_checksum: sha1:6926b30c067bbbd6f8b207780251eb46a9935ab4
-  docs/models/operations/update-tag-request.md:
-    last_write_checksum: sha1:34cd5976258b92bbb81cfd4d0e704e2cc3433424
-  docs/models/operations/update-tag-response.md:
-    last_write_checksum: sha1:868fb80b2bd3e8a9f42021e5e0d26a23aa692eca
+    last_write_checksum: sha1:b86c0aa13c88405a56fc3b86b5ae3e5bd0c5123a
   docs/models/operations/update-webhook-endpoint-request-body.md:
     last_write_checksum: sha1:469dd11602796199fa7e614712fb377c58c8c3a1
   docs/models/operations/update-webhook-endpoint-request.md:
@@ -621,8 +387,6 @@ trackedFiles:
     last_write_checksum: sha1:2a606815365cd73b9ba39d74acfd63ec1f6c5e9e
   docs/models/operations/update-webhook-endpoint-status.md:
     last_write_checksum: sha1:2d0d7bc7106db13aedc6a5a0a809fa5aec57f170
-  docs/models/order-params.md:
-    last_write_checksum: sha1:85aac50fcad4e9f9615ef41d40a91ddd1308295c
   docs/models/parameter-format.md:
     last_write_checksum: sha1:e269045c12f7b264a3a6640be5f518d90703024e
   docs/models/phone-number-capabilities.md:
@@ -635,52 +399,24 @@ trackedFiles:
     last_write_checksum: sha1:e34764099fcd0c76023d9fe3060aa5f25e4c4c99
   docs/models/phone.md:
     last_write_checksum: sha1:7803c3f210db2453a2f21569622a858061b44aaf
-  docs/models/pipeline-condition.md:
-    last_write_checksum: sha1:9c2e995a82dd79e31db6a13e1e5fb8c9182daf40
-  docs/models/pipeline-list.md:
-    last_write_checksum: sha1:283b45e2a34fdaabb290930b2c90ab9ff59c073a
-  docs/models/pipeline.md:
-    last_write_checksum: sha1:37de6fbe8bfbf741d2d94dd94a268a41eaf8e4c6
   docs/models/platform-type.md:
     last_write_checksum: sha1:7985bd71577be2836527884088f81878c59b2efe
   docs/models/range-filter.md:
     last_write_checksum: sha1:6feee854d5923273bd28bd437b91917ae015e5e9
-  docs/models/scheduled-message-list.md:
-    last_write_checksum: sha1:3757731cae81581115c2236ec08f12e53538dc92
-  docs/models/scheduled-message-type.md:
-    last_write_checksum: sha1:61536f3156a9894c8d6c05eb596903b6ad67986d
-  docs/models/scheduled-message.md:
-    last_write_checksum: sha1:4d19c56f78234c159e9cef04f85e0f05ed1a6800
   docs/models/security.md:
     last_write_checksum: sha1:b553771d799ff024af0c831f3888eccad337e6b0
-  docs/models/stage-list.md:
-    last_write_checksum: sha1:6addecd2a43acb9a4fb23c9d50e453e6577f255b
-  docs/models/stage-params.md:
-    last_write_checksum: sha1:9fdcdf6f6e0e30090493064927dfa1e945520f02
-  docs/models/stage-update-params.md:
-    last_write_checksum: sha1:3fa84c738b76fc47edad6ee5557995f1c5b038d8
-  docs/models/stage.md:
-    last_write_checksum: sha1:a238db10e4bf6c0fb8d1bbc4e455bff07875a3f2
   docs/models/sticker-message-output.md:
-    last_write_checksum: sha1:f4b4e6b7f4f1d679453f817bb267370ac5bcb754
-  docs/models/tag.md:
-    last_write_checksum: sha1:e7fe0e0ff7c0b1599af8dc09bf231f67422b4c94
+    last_write_checksum: sha1:afc954f26c2b5f15f79cc40e8052cff6d1df6942
   docs/models/text-message-output.md:
-    last_write_checksum: sha1:5403e7d65efb368456f1a82ae62052ba7293ebc5
+    last_write_checksum: sha1:f4851e107ae03fc4f0472eab29f7a22d6b7f2edd
   docs/models/text-output.md:
     last_write_checksum: sha1:2c8758ff31f36a404e808c6882b2bcc90e4b4277
-  docs/models/tier.md:
-    last_write_checksum: sha1:b70c0a4ba8d04c261335d9ea4df80a277cd8543c
-  docs/models/topic.md:
-    last_write_checksum: sha1:ad73a7130e90b4dcc22a7549bd7b766bc558705d
   docs/models/unsupported-message.md:
-    last_write_checksum: sha1:c90aa7bc8fd9ccab763b00c11b7b403d14428a7e
+    last_write_checksum: sha1:0a90ac4d0141542112d2f5d57b21786c7d8246f5
   docs/models/unsupported.md:
     last_write_checksum: sha1:b3a862d0a07cedbcebe869c8e0554bf9db9cbca1
-  docs/models/value.md:
-    last_write_checksum: sha1:268258336915bafdd34137e81a0c3e7b2228d744
   docs/models/video-message-output.md:
-    last_write_checksum: sha1:988796769144dffc6d3e6fa0394f63e8dd990200
+    last_write_checksum: sha1:31884a69bb3d1189bc7b052f8a13ba9c24880051
   docs/models/video-output.md:
     last_write_checksum: sha1:08dddc9096a948ee8e37f2a42fbbf6e82a02672c
   docs/models/webhook-endpoint-list.md:
@@ -688,37 +424,29 @@ trackedFiles:
   docs/models/webhook-endpoint-status.md:
     last_write_checksum: sha1:56e4e99b9719c54916b40ca535719bd196ee0428
   docs/models/webhook-endpoint.md:
-    last_write_checksum: sha1:8b06e25bf6bb210ad22c5897fb46e82c5513a5cd
+    last_write_checksum: sha1:f66022e0a0ce17ac8212f0143e0f5002b7777e29
   docs/models/webhooks/receive-event-request.md:
-    last_write_checksum: sha1:79aea56371e2c89b1c272c46138c69c4638d285e
+    last_write_checksum: sha1:9aa5e20fe7bb222ee495a16fa702c51cdb80a53c
   docs/sdks/agentes/README.md:
-    last_write_checksum: sha1:6e40a7d7038cdcdf108e71531482a3ecac691759
+    last_write_checksum: sha1:8c90d47bc73016744b3fa20134cfaf1acb22703f
   docs/sdks/campanhas/README.md:
-    last_write_checksum: sha1:a00239c7cd886a4145be2f4a423171b200bcc8e0
-  docs/sdks/campospersonalizados/README.md:
-    last_write_checksum: sha1:590eb589d6e47845522b0fa6d62058044599da20
-  docs/sdks/cards/README.md:
-    last_write_checksum: sha1:572ef0f5cb22cfd85bad0fbda3731242c8f4f434
+    last_write_checksum: sha1:8407f86fa698149b9be4b6810a3ea2c164c633ba
   docs/sdks/conta/README.md:
     last_write_checksum: sha1:0ba4736fe870ccc45e85b18a7a7e8b97becd28be
-  docs/sdks/contatos/README.md:
-    last_write_checksum: sha1:e2c9e9ad8d663a318f6b21c254bcd151dc882a47
   docs/sdks/conversas/README.md:
-    last_write_checksum: sha1:bc8fe64e394d0e8ca4c16a314774f643390ca0b1
+    last_write_checksum: sha1:f00c3349cebfbf6cbb12875b6cc357e33a8b158a
   docs/sdks/custos/README.md:
     last_write_checksum: sha1:5737f6f0c0ea1ccb98c3122059a58bafa2ddc4b2
   docs/sdks/endpointsdewebhook/README.md:
     last_write_checksum: sha1:4a7448280fa9719a7da7f4a6e09d26c1cce97714
-  docs/sdks/funis/README.md:
-    last_write_checksum: sha1:876172a4d2ed563f7d9d911a23bf3ec683c8480b
   docs/sdks/mensagens/README.md:
-    last_write_checksum: sha1:373c9946eb7c91ae901edb15924f3aa66c0be390
+    last_write_checksum: sha1:dc187a607c3ea85af85be5b330a15eedcce2a8c8
   docs/sdks/midia/README.md:
     last_write_checksum: sha1:86154078c0c32be988fd870d47e71d2d7d351a37
   docs/sdks/modelosdemensagem/README.md:
-    last_write_checksum: sha1:75cc5e8fb317b0c8098413334b9051c7fc1777f0
+    last_write_checksum: sha1:61b039b1a7ba0fbdb90a2e4d677c8cd96252a9c9
   docs/sdks/numeros/README.md:
-    last_write_checksum: sha1:3b809dd80a9fcc5b64ddd2990e07b8b4b0b40053
+    last_write_checksum: sha1:cf996d18858b9bed411f7bec7d5810812fb5240c
   examples/.env.template:
     last_write_checksum: sha1:67320578a2768121aac8b831433f95118e8a075f
   examples/README.md:
@@ -733,18 +461,10 @@ trackedFiles:
     last_write_checksum: sha1:fd39c779063dd59a9fd29ae04ac5e57ad0123969
   src/core.ts:
     last_write_checksum: sha1:bd8ea669b7be8b8baf2da2e50b89d7fca3688ef3
-  src/funcs/agentes-create-agent.ts:
-    last_write_checksum: sha1:afda77682b124b8030484748e8f77f7ed797dbe1
-  src/funcs/agentes-delete-agent.ts:
-    last_write_checksum: sha1:bdbfc0f66649fb07c350aa64e918ea62ec433589
   src/funcs/agentes-get-agent.ts:
     last_write_checksum: sha1:e8a54f01ecbe630c8e38aaddf1030cad421858bb
   src/funcs/agentes-list-agents.ts:
     last_write_checksum: sha1:84765b4aad1eb362c3deab3097bbee0a8773bedc
-  src/funcs/agentes-simulate-agent.ts:
-    last_write_checksum: sha1:69b2c0329d7ca659a3dfa4b54cf034146cd56d17
-  src/funcs/agentes-suggest-agent-instructions.ts:
-    last_write_checksum: sha1:e9ba6e281a85c7a3d319959677ec8355f23a7189
   src/funcs/agentes-update-agent.ts:
     last_write_checksum: sha1:a68492b71cfce6181908938910f60d0942379e6e
   src/funcs/campanhas-create-broadcast.ts:
@@ -757,52 +477,14 @@ trackedFiles:
     last_write_checksum: sha1:e378e5dc052b2ebdf10931e0f94fc6b394deb199
   src/funcs/campanhas-update-broadcast.ts:
     last_write_checksum: sha1:ec21b91a6b56fc0d201a66f7a5e570a3dea077b0
-  src/funcs/campos-personalizados-create-custom-field.ts:
-    last_write_checksum: sha1:bd9265914eab0f836bde938ec97008af1a3b5045
-  src/funcs/campos-personalizados-delete-custom-field.ts:
-    last_write_checksum: sha1:1635a5e654f751f69215dbbad65ba6b7139d04b7
-  src/funcs/campos-personalizados-list-custom-fields.ts:
-    last_write_checksum: sha1:eaa0484787723502ba665858c91d0337fc5444cf
-  src/funcs/campos-personalizados-reorder-custom-fields.ts:
-    last_write_checksum: sha1:1e7c37f43b3add7c85024985d772ab414d13816a
-  src/funcs/campos-personalizados-update-custom-field.ts:
-    last_write_checksum: sha1:272d50c72f91e6be31c9f997fbd5dd0e7b4cc907
-  src/funcs/cards-create-card.ts:
-    last_write_checksum: sha1:96d25330a4af4502ba36c6be16de37d3ad740500
-  src/funcs/cards-delete-card.ts:
-    last_write_checksum: sha1:e8e4ee441a48a3876891dead7176ab14c8815f29
-  src/funcs/cards-list-cards.ts:
-    last_write_checksum: sha1:9c3a9ca3cf56a978e11c70744e7c7d2f8b00ad9c
-  src/funcs/cards-update-card.ts:
-    last_write_checksum: sha1:ad3ae5a34f3134e550fb07933fd3ae6d727c93d4
   src/funcs/conta-get-account.ts:
     last_write_checksum: sha1:c807ed8ae65089f76ab7c772738ec7bd92789e99
-  src/funcs/contatos-create-contact.ts:
-    last_write_checksum: sha1:a148af7b6387d1cb748284f095bd7c64356ffd85
-  src/funcs/contatos-delete-contact.ts:
-    last_write_checksum: sha1:a281eedb46cd40004620dcea5dbed296e81d55c1
-  src/funcs/contatos-get-contact.ts:
-    last_write_checksum: sha1:1f125facd82f54355e896761ea4c31e4b3294d44
-  src/funcs/contatos-import-contacts.ts:
-    last_write_checksum: sha1:9065a6c103c70bf2152cebf304db17aff181ae63
-  src/funcs/contatos-list-contacts.ts:
-    last_write_checksum: sha1:d691375d18fbc093ae93ea18e0e4e40c513f43de
-  src/funcs/contatos-update-contact.ts:
-    last_write_checksum: sha1:5ca66bc8086fedea25effa03ed3fc1eed558d44e
-  src/funcs/conversas-cancel-scheduled-message.ts:
-    last_write_checksum: sha1:3d80ef1ff31caabd7b6ce28e8ed55b08454b0728
   src/funcs/conversas-create-chat.ts:
     last_write_checksum: sha1:1a3aadcff21184673f7b0d5c4b91c637bba350f0
-  src/funcs/conversas-delete-memory.ts:
-    last_write_checksum: sha1:06305e62d57bf420c1ca4629f974999eadcee9d7
   src/funcs/conversas-get-chat.ts:
     last_write_checksum: sha1:3813b348fac73f2e291ae147bb48f334106063e7
   src/funcs/conversas-list-chats.ts:
     last_write_checksum: sha1:63a0970b908c63fca8513d93c1823d61ab1eadd9
-  src/funcs/conversas-list-memories.ts:
-    last_write_checksum: sha1:97c7bbcf57419edd84794d101b51d58e94c64566
-  src/funcs/conversas-list-scheduled-messages.ts:
-    last_write_checksum: sha1:d87eb2778ca1d8c09e293ee18d6dac41dbe625dd
   src/funcs/conversas-update-chat.ts:
     last_write_checksum: sha1:8fe2114b7354d47eebd1b503e9cda7a9a45e7042
   src/funcs/custos-get-costs.ts:
@@ -817,32 +499,6 @@ trackedFiles:
     last_write_checksum: sha1:95f960f672b4542e3113d6281a6eeb882925a15d
   src/funcs/endpoints-de-webhook-update-webhook-endpoint.ts:
     last_write_checksum: sha1:a83a01c77313e63958fdb72c68dd96dfa43bbfdf
-  src/funcs/funis-create-pipeline.ts:
-    last_write_checksum: sha1:23cd8c1178fca8b8a302b2a1d069a8ccd3e1e9b3
-  src/funcs/funis-create-stage.ts:
-    last_write_checksum: sha1:99972a8b5d090edb619e45a44964f488abfb5c01
-  src/funcs/funis-create-tag.ts:
-    last_write_checksum: sha1:45e464d475179a4881644a0df17705b031cf0a56
-  src/funcs/funis-delete-pipeline.ts:
-    last_write_checksum: sha1:34474ac73d19809ecb4897bb3c5e631f69e75582
-  src/funcs/funis-delete-stage.ts:
-    last_write_checksum: sha1:003a8dd7c4752fe4b8fc82cf5506aaec35b4ded7
-  src/funcs/funis-delete-tag.ts:
-    last_write_checksum: sha1:1ebcf88b1094fb537897bf4f0329b1f7b0af86dc
-  src/funcs/funis-get-pipeline.ts:
-    last_write_checksum: sha1:d10afdb05cca3a3b5fd8383928a0eb5510b45138
-  src/funcs/funis-list-pipelines.ts:
-    last_write_checksum: sha1:cf71231e8d2028bffcd83e71a44d8a37c7ac656c
-  src/funcs/funis-reorder-stages.ts:
-    last_write_checksum: sha1:aba2c3d140bc010184b93202ffe52758fd8b0394
-  src/funcs/funis-update-pipeline.ts:
-    last_write_checksum: sha1:696d0a44a8fc5d20ee5ef04315166f536c041f70
-  src/funcs/funis-update-stage.ts:
-    last_write_checksum: sha1:e9212ca716feea0ae6118d35117eb6a9edde1773
-  src/funcs/funis-update-tag.ts:
-    last_write_checksum: sha1:4c6ce1b65206150fe3fd196cc310d0b3409635cb
-  src/funcs/mensagens-delete-message.ts:
-    last_write_checksum: sha1:a83bda1ff31819dbdf4a0b4298f9e2654f9451e0
   src/funcs/mensagens-get-message.ts:
     last_write_checksum: sha1:0e593e0cffcf9e8fee6461e280cf7408aae4bfd7
   src/funcs/mensagens-list-messages.ts:
@@ -861,16 +517,10 @@ trackedFiles:
     last_write_checksum: sha1:679453df041bd41a9863443d113f1a6ef13cad1d
   src/funcs/modelos-de-mensagem-list-message-templates.ts:
     last_write_checksum: sha1:88e45a3dfd2041ebabb6384b816268aa2376cf8e
-  src/funcs/modelos-de-mensagem-sync-message-templates.ts:
-    last_write_checksum: sha1:5aefc84735609647eeab2cdb8e38c5e4f5df5a1a
-  src/funcs/numeros-get-campaign-risk.ts:
-    last_write_checksum: sha1:2c01fa0215ddf6968b606fce65c028c4b95804d2
   src/funcs/numeros-get-phone-number.ts:
     last_write_checksum: sha1:6f31211e63bcc8f8700dd639fbd4e7c0212a90ad
   src/funcs/numeros-list-phone-numbers.ts:
     last_write_checksum: sha1:309f07b2fde29fb18255e872c689dcfee560f32d
-  src/funcs/numeros-update-phone-number.ts:
-    last_write_checksum: sha1:3daddb9b510c81ba76174397d8b133c65831173d
   src/funcs/validate-webhook.ts:
     last_write_checksum: sha1:4d54d90a6ac767342092325ed78bb544cf6e4575
   src/hooks/hooks.ts:
@@ -915,16 +565,12 @@ trackedFiles:
     last_write_checksum: sha1:1cd818d97962757e118b65e3cdc2f9fe4fde810b
   src/models/agent-follow-up.ts:
     last_write_checksum: sha1:a5d198e7ae1624e44ab36407354e6190f5c89fda
-  src/models/agent-instruction-suggestions.ts:
-    last_write_checksum: sha1:92d3d5dcbd646b7a7a57958c818a34e8fe1ac06f
   src/models/agent-list.ts:
     last_write_checksum: sha1:dadad3506626f3f346c1c08a3350a2182ee018f0
   src/models/agent-media.ts:
     last_write_checksum: sha1:4126e0d3fb61631055fa400a61f5089d3e63f6fa
   src/models/agent-schedule-message.ts:
     last_write_checksum: sha1:71f3593cd4e3e194cf403f202fda14f3ca2d4968
-  src/models/agent-simulation.ts:
-    last_write_checksum: sha1:bc3946748ef54640f06bcdbfe03fe3cfa0248aea
   src/models/agent.ts:
     last_write_checksum: sha1:abe423066466b1fb09532ff63bc517359adb34a3
   src/models/broadcast-list.ts:
@@ -935,8 +581,8 @@ trackedFiles:
     last_write_checksum: sha1:4a68878d49e0f8c3c2f18158c84e608d7761befb
   src/models/broadcast-recipient.ts:
     last_write_checksum: sha1:da7fe65ba88e3958fc6e2e8dc6f2590812dc59c5
-  src/models/broadcast-recipients-params-union.ts:
-    last_write_checksum: sha1:513183f9e95450633a4023a66a5c36b7b0112597
+  src/models/broadcast-recipients-params.ts:
+    last_write_checksum: sha1:cf3206840ba70fe878e75a118988f038a180c054
   src/models/broadcast-stats.ts:
     last_write_checksum: sha1:5160adf5aa2d48e3fe99aa61d230abafdedd92b4
   src/models/broadcast-status.ts:
@@ -945,40 +591,16 @@ trackedFiles:
     last_write_checksum: sha1:bf1aeb72600c4ffa26e288a26920bb45caff5c15
   src/models/broadcast.ts:
     last_write_checksum: sha1:fff7529b29248d5a4ea082416f613611b27ffcd3
-  src/models/campaign-risk-factor.ts:
-    last_write_checksum: sha1:f209ce811527bce149513c2071abf80bd855d682
-  src/models/campaign-risk.ts:
-    last_write_checksum: sha1:50707563ae6967b8e0f053e45d120e3c41b84d3c
-  src/models/card-list.ts:
-    last_write_checksum: sha1:6a4c28fb8ba7c94dfe77088c915f466bf5d4a5c4
-  src/models/card.ts:
-    last_write_checksum: sha1:f9d67335497100707c84a394f8c33c617b891b4a
   src/models/chat-list.ts:
     last_write_checksum: sha1:e76adfdc077bb348a2d0e3f269bc28c3f4eed362
   src/models/chat.ts:
-    last_write_checksum: sha1:5916286c7f5c673a3919a85a0b0118562b23b708
-  src/models/contact-import.ts:
-    last_write_checksum: sha1:6482d6ead4998825507a4b72ac198d33895f02be
-  src/models/contact-list.ts:
-    last_write_checksum: sha1:b5d8a1b89fc169859a27becca775220ab24919e6
-  src/models/contact-source.ts:
-    last_write_checksum: sha1:4d4464b0435d62361082193bc8e4df720ee32350
-  src/models/contact.ts:
-    last_write_checksum: sha1:8c13b26e496443cf7f740485b5db7d10118466ec
+    last_write_checksum: sha1:80ef7c0cfe59171860ed5b34041469633f9e8606
   src/models/costs.ts:
     last_write_checksum: sha1:e984ce9cda1fd207fbdb383823bfa3fcdab3a909
-  src/models/custom-field-list.ts:
-    last_write_checksum: sha1:f3f4ac8ee4eab7124b11ce5285633a2652e6548b
-  src/models/custom-field-type.ts:
-    last_write_checksum: sha1:271bf2cbb34dafedcf4d1988d793e0f11649164d
-  src/models/custom-field-values.ts:
-    last_write_checksum: sha1:2486de2468ae74b502c0361d1e68ca58236a20d0
-  src/models/custom-field.ts:
-    last_write_checksum: sha1:cefb13ef422f3532dcd431895bd9cfbef397f555
   src/models/enabled-events.ts:
     last_write_checksum: sha1:2d1e52137f599307870fc05d2334fc22f09eccab
   src/models/error.ts:
-    last_write_checksum: sha1:78c955447eff39fc99ce77edd44b983cffee2782
+    last_write_checksum: sha1:b54a6957f18c872beb2171e74be4f752ffa34713
   src/models/errors/blu-default-error.ts:
     last_write_checksum: sha1:946835869c080966a8b99dab72ebfce16ba55fa2
   src/models/errors/blu-error.ts:
@@ -994,91 +616,47 @@ trackedFiles:
   src/models/errors/sdk-validation-error.ts:
     last_write_checksum: sha1:4540878c6932a7617fb2de1250e53b22176ed7e8
   src/models/event-type.ts:
-    last_write_checksum: sha1:6f339b76d406f7f9400e2137e02c0797b953b632
+    last_write_checksum: sha1:49306f142f5515cf71b1ff77e156a4434bbb46f6
   src/models/event.ts:
-    last_write_checksum: sha1:b65e4b72d59496d1edd8055d399515a8f4f3b521
+    last_write_checksum: sha1:e1e51e2dc332e6ff9711075709b6d24a758bdbe4
   src/models/index.ts:
-    last_write_checksum: sha1:5ed74e641d0d848a43955a67c5914f53ff63f0b4
+    last_write_checksum: sha1:ae63bf9137adef5f5dd85ac9338da7b651e31d22
   src/models/media-source-output.ts:
     last_write_checksum: sha1:2ca3fe818c42f78150d87441408b196e04a39925
   src/models/media-source.ts:
     last_write_checksum: sha1:acc30e9f54250d3872fe78c9958e2a05abbb67a1
   src/models/media.ts:
     last_write_checksum: sha1:a8dc723bbc826191d6d8fb41edf5422012ca4653
-  src/models/memory-list.ts:
-    last_write_checksum: sha1:d763209b39e669db167df8d9a0a2291402b9d03e
-  src/models/memory.ts:
-    last_write_checksum: sha1:edf2ba96f9abe68f4236b4b20ced4491b0c14895
   src/models/message-context.ts:
     last_write_checksum: sha1:35d22afff5c9154568d92aaebb5f1c9990ed306c
   src/models/message-create-params.ts:
     last_write_checksum: sha1:4071788245ceaa2b199cc7afaeb02b7b462d16e7
   src/models/message-direction.ts:
     last_write_checksum: sha1:0364545666272392c507175d5f2408ed0cca1dd2
-  src/models/message-error.ts:
-    last_write_checksum: sha1:bbe8ae0b85f3e2ab498cf553771e5292d50c1f17
   src/models/message-list.ts:
     last_write_checksum: sha1:2fce573e6fd1e1a2f28d00e870278e612e66d9d4
   src/models/message-output.ts:
-    last_write_checksum: sha1:36094f25e149d352bc1f4aa92ff9076b09402e3b
-  src/models/message-pricing.ts:
-    last_write_checksum: sha1:492c4ccfe114ef97d8738d6ae982d75f6dcc4194
+    last_write_checksum: sha1:1ba96f3e31338712940edb11b1901a246ae17647
   src/models/message-sender.ts:
     last_write_checksum: sha1:d45714d97c095765396aa58aa34d46ee689d4fa3
   src/models/message-status.ts:
     last_write_checksum: sha1:66a892776a4e3eeb415450050d2a4cbda426a454
   src/models/message-template-list.ts:
     last_write_checksum: sha1:d3ff53ed38f774c3cc5519bbae0eedc1e9322526
-  src/models/message-template-sync.ts:
-    last_write_checksum: sha1:056f54a564acefb7770002f26bd7779c60584dd5
   src/models/message-template.ts:
-    last_write_checksum: sha1:f969550d5796387b51dbd00b7e9af77a42a10cde
-  src/models/operations/cancel-scheduled-message.ts:
-    last_write_checksum: sha1:2900b706df19eb6bd3685eed09076084d2405aec
-  src/models/operations/create-agent.ts:
-    last_write_checksum: sha1:4032ae6e5ae32c8256cb70f895c227364f914926
+    last_write_checksum: sha1:a9570ee00a43fbea49c60c58ff2aa4e8ac98e1ae
   src/models/operations/create-broadcast.ts:
-    last_write_checksum: sha1:903c922696a62cd8b684dc77454d3f696574acde
-  src/models/operations/create-card.ts:
-    last_write_checksum: sha1:3fe3a90347ccb3f811dc6e3dd6948d6afd86e806
+    last_write_checksum: sha1:d6e13a112aed736a49acd9ed188a1b59171b4205
   src/models/operations/create-chat.ts:
     last_write_checksum: sha1:6171dfb7145eabe77ee8379ec5f9d27b65ba88ff
-  src/models/operations/create-contact.ts:
-    last_write_checksum: sha1:fb55c1aea3061c1f4dd79717abd57edd94c14e48
-  src/models/operations/create-custom-field.ts:
-    last_write_checksum: sha1:294bd2ab69b0e70d05e09281ef1e3dff2f1518dd
   src/models/operations/create-media.ts:
     last_write_checksum: sha1:33843310b8701f6e0998a678907233f0979b6b5d
   src/models/operations/create-message-template.ts:
     last_write_checksum: sha1:0937cd04122509fca8a3ef399deb4ced220ed202
-  src/models/operations/create-pipeline.ts:
-    last_write_checksum: sha1:47a6a82e500b909be37b80a18114702800634aaa
-  src/models/operations/create-stage.ts:
-    last_write_checksum: sha1:76ca30c84e1245ffe96820f3b54f89f562d03d88
-  src/models/operations/create-tag.ts:
-    last_write_checksum: sha1:cbefa9e2ab03005efb910551d495515e9b6fe9a5
   src/models/operations/create-webhook-endpoint.ts:
     last_write_checksum: sha1:5a0e354c02173dcbb53464f733d5a37ff062b203
-  src/models/operations/delete-agent.ts:
-    last_write_checksum: sha1:00d484a99a1023aa9bdb1faca0aef503e0ee7d4a
-  src/models/operations/delete-card.ts:
-    last_write_checksum: sha1:b06afe7700a01b31e77b19eb8ddc32c0b3458c3f
-  src/models/operations/delete-contact.ts:
-    last_write_checksum: sha1:5233938defe0a3ba5203bc0419f56551738bdaf0
-  src/models/operations/delete-custom-field.ts:
-    last_write_checksum: sha1:88c3bca595253a3bbd151ef25257e38c93a627bb
-  src/models/operations/delete-memory.ts:
-    last_write_checksum: sha1:c503480154dc45d79fc0a372bb53d0a24efcf84e
   src/models/operations/delete-message-template.ts:
     last_write_checksum: sha1:5e32369d25e67954b3eb98efa941f0507852d20f
-  src/models/operations/delete-message.ts:
-    last_write_checksum: sha1:b4c1c2f48d0dee62fd980ee2ed1022f62c6d4a14
-  src/models/operations/delete-pipeline.ts:
-    last_write_checksum: sha1:70b2b8abaeaa624fb44111adcd77e66c0280d23d
-  src/models/operations/delete-stage.ts:
-    last_write_checksum: sha1:e885ecb62f3f64cf69b5371b9940abb9ca248f79
-  src/models/operations/delete-tag.ts:
-    last_write_checksum: sha1:2166cdb5ffa4ed5a5ebef55b04ca927260c98028
   src/models/operations/delete-webhook-endpoint.ts:
     last_write_checksum: sha1:30a223e4f4843ba068921b1c2e17c928ad04f199
   src/models/operations/get-account.ts:
@@ -1087,12 +665,8 @@ trackedFiles:
     last_write_checksum: sha1:0087e9d58b9ae1a65ab7e081f4b88781ca2bce3d
   src/models/operations/get-broadcast.ts:
     last_write_checksum: sha1:afa6fd9cafa1c324ef9934ca44550083ba0493c8
-  src/models/operations/get-campaign-risk.ts:
-    last_write_checksum: sha1:eb0c75751dec5e24f1778c8fc1d41d73d9cdc638
   src/models/operations/get-chat.ts:
     last_write_checksum: sha1:b48a65341ab4a1dc4666616ac4cbe51a7c2d93a3
-  src/models/operations/get-contact.ts:
-    last_write_checksum: sha1:757054a58da6deb6e5c133c082683261b9a16ce4
   src/models/operations/get-costs.ts:
     last_write_checksum: sha1:2e6f086b86fda430faf25f8c46acd8cf1e658d75
   src/models/operations/get-media.ts:
@@ -1103,78 +677,36 @@ trackedFiles:
     last_write_checksum: sha1:c38f172b243331905e190d4527e70fdedb02db00
   src/models/operations/get-phone-number.ts:
     last_write_checksum: sha1:0fde49c243eb6ca4879cf28d1cb94c5b93638a77
-  src/models/operations/get-pipeline.ts:
-    last_write_checksum: sha1:5c6f1d274b911d900d1db8902c6d08a5d3f07e31
   src/models/operations/get-webhook-endpoint.ts:
     last_write_checksum: sha1:f212230b3c8d97ae9d675f5460b6d2ef540be18e
-  src/models/operations/import-contacts.ts:
-    last_write_checksum: sha1:676096dfbae4f89fe8e1a10c05e9ea98eb096a48
   src/models/operations/index.ts:
-    last_write_checksum: sha1:294b5e6429aabcd6be374f653d2ddd2cd70c6a32
+    last_write_checksum: sha1:67e19038e092a118f67c52cd0d20b92f91eab83e
   src/models/operations/list-agents.ts:
     last_write_checksum: sha1:48dc3a4fa9c1bdb9d51d8a08e7abc07569f9496d
   src/models/operations/list-broadcast-recipients.ts:
     last_write_checksum: sha1:5a5bf2f2588b0c9f97faaa8ba876442b403a609d
   src/models/operations/list-broadcasts.ts:
     last_write_checksum: sha1:6b04d3aca344d68e9655192b8be90b5e68c4f170
-  src/models/operations/list-cards.ts:
-    last_write_checksum: sha1:3bfb5a1778fe782e59579bc8b2e8ee801a3d6fea
   src/models/operations/list-chats.ts:
     last_write_checksum: sha1:9694a54e7884030051cadd3a994fcc7021fa2b29
-  src/models/operations/list-contacts.ts:
-    last_write_checksum: sha1:925f19b2c7b3c4dd992ef47ea325499260906b97
-  src/models/operations/list-custom-fields.ts:
-    last_write_checksum: sha1:c826bb54360f1785dc344453be0abf4143eb7dbe
-  src/models/operations/list-memories.ts:
-    last_write_checksum: sha1:ca660ab036c7f0ff5d8dac8dae1ee0f205c07c36
   src/models/operations/list-message-templates.ts:
     last_write_checksum: sha1:d266e19a82ce4eaf0ec7731b04cb6f04a4c31650
   src/models/operations/list-messages.ts:
     last_write_checksum: sha1:114359fc144afed649520bbe46b4e6005442c56e
   src/models/operations/list-phone-numbers.ts:
     last_write_checksum: sha1:03bbb9110b9b7884590d35a6b27125935975e958
-  src/models/operations/list-pipelines.ts:
-    last_write_checksum: sha1:4bbf16f0e9daf40af866fba0050a9451ff859ab7
-  src/models/operations/list-scheduled-messages.ts:
-    last_write_checksum: sha1:731fa1c7f49080f9790c816c891a505865ca3a66
   src/models/operations/list-webhook-endpoints.ts:
     last_write_checksum: sha1:8f496732721c0fca592b1634e7c32cdc6175d768
-  src/models/operations/reorder-custom-fields.ts:
-    last_write_checksum: sha1:7a1d37d592faae6b2c505b2caa967b09aecb8e15
-  src/models/operations/reorder-stages.ts:
-    last_write_checksum: sha1:0ef326a92df22cb346222241800b1be666a365fa
   src/models/operations/send-message.ts:
     last_write_checksum: sha1:fdc6280b46acfbaacb0f942815fc478353b553c4
-  src/models/operations/simulate-agent.ts:
-    last_write_checksum: sha1:11e7bbc939af84ab03bc6143a7d4aed79f384561
-  src/models/operations/suggest-agent-instructions.ts:
-    last_write_checksum: sha1:37e9a1656b053e8f8a4536fd17b67bcf744066c4
-  src/models/operations/sync-message-templates.ts:
-    last_write_checksum: sha1:07f0ad7e6b8571c926a24ee8132034d1ea161974
   src/models/operations/update-agent.ts:
     last_write_checksum: sha1:3a7a61a30e53524a5a1394c79c3be89e2794aa8c
   src/models/operations/update-broadcast.ts:
-    last_write_checksum: sha1:ad35ebfdd1698768e19fb5dd0115572a286762be
-  src/models/operations/update-card.ts:
-    last_write_checksum: sha1:c5324d578559a050be8497b1eb30f03272a76b09
+    last_write_checksum: sha1:9b81de7ffba47a9c3a5a2136611eda5886f62703
   src/models/operations/update-chat.ts:
     last_write_checksum: sha1:be82083f4d41fbc8810a25a66bbfd84aa28338a7
-  src/models/operations/update-contact.ts:
-    last_write_checksum: sha1:4b33b64954140f04392e0d617f1a7214062f9713
-  src/models/operations/update-custom-field.ts:
-    last_write_checksum: sha1:a17d23bf28a2886894db299bd4f25ebb19bb9761
-  src/models/operations/update-phone-number.ts:
-    last_write_checksum: sha1:52e533f380658b96b53aa08b200ab27e2e19eebd
-  src/models/operations/update-pipeline.ts:
-    last_write_checksum: sha1:1cc75d29879668d89005f0fac21f7c6c1664a098
-  src/models/operations/update-stage.ts:
-    last_write_checksum: sha1:0e7a4fb0f80575f458e6d560d33085bf58d69a99
-  src/models/operations/update-tag.ts:
-    last_write_checksum: sha1:9549c4d9898d7bf85235bb59351f1fd2150d5ac3
   src/models/operations/update-webhook-endpoint.ts:
     last_write_checksum: sha1:5cdbb3b8e77b8b2fcd4fd8eadc8c95f1ed5d3f2b
-  src/models/order-params.ts:
-    last_write_checksum: sha1:c3076291cb179c2d5490f92423419ea5b896d0c3
   src/models/phone-number-capabilities.ts:
     last_write_checksum: sha1:46ac6715f6677d8cacf2aeb37111f68eb0f046eb
   src/models/phone-number-list.ts:
@@ -1183,32 +715,12 @@ trackedFiles:
     last_write_checksum: sha1:981e3af751d5e57b5448829b22daf812cb580c9b
   src/models/phone-number.ts:
     last_write_checksum: sha1:7c31c973efb9ddf1996b1c8d2ecc519b3a403858
-  src/models/pipeline-condition.ts:
-    last_write_checksum: sha1:89a09a64670ceab44de1333fc433aafd29e18d2d
-  src/models/pipeline-list.ts:
-    last_write_checksum: sha1:4f6dcd888f5c6417b192e233a9b4d91a9d3650c6
-  src/models/pipeline.ts:
-    last_write_checksum: sha1:7eab8431ca12e0580d351377052633071a4adba6
   src/models/platform-type.ts:
     last_write_checksum: sha1:29e65db6ce175a9027d68acd9984ff706dd521ea
   src/models/range-filter.ts:
     last_write_checksum: sha1:96a64a12fa68acb7cf7962a44556f0cadad089e0
-  src/models/scheduled-message-list.ts:
-    last_write_checksum: sha1:7323ee1c3246fa80df9ff98726bfc67697093cf8
-  src/models/scheduled-message.ts:
-    last_write_checksum: sha1:1f95ba6039eae56136a9092e5f871394460b96b1
   src/models/security.ts:
     last_write_checksum: sha1:f718a218f508150bdf931a8c82228cea133ed683
-  src/models/stage-list.ts:
-    last_write_checksum: sha1:699a8d0d3fa5b79afbcdda34f643ef8c2c950530
-  src/models/stage-params.ts:
-    last_write_checksum: sha1:7d1aa34f956b3431b92237f2089d129456693ea3
-  src/models/stage-update-params.ts:
-    last_write_checksum: sha1:3c8248efc2df210214ef7b2d897a6c9599318023
-  src/models/stage.ts:
-    last_write_checksum: sha1:5f31c6e541902bf878f18dfa98f4c5d759feabdd
-  src/models/tag.ts:
-    last_write_checksum: sha1:9602c2bc31fd081aff47e40eaf5f4c4cb00e4ee5
   src/models/webhook-endpoint-list.ts:
     last_write_checksum: sha1:5e339806b20b54c5790c8fe6644c4954e3c902f3
   src/models/webhook-endpoint.ts:
@@ -1220,33 +732,21 @@ trackedFiles:
   src/node.ts:
     last_write_checksum: sha1:4ed94da4449b18804984d12b847b04505e735b7f
   src/sdk/agentes.lazy.ts:
-    last_write_checksum: sha1:2e4ebdfc6e7634582a4982cc9257688f1cea44c1
+    last_write_checksum: sha1:27393d552644c9e1009f7eba21bfde79b9c0f40f
   src/sdk/agentes.ts:
-    last_write_checksum: sha1:c1753d481b23033a3127db70c0c0e772525af2ab
+    last_write_checksum: sha1:c50666992cf1a4b1474c5fbe8bddca0f9822ec96
   src/sdk/campanhas.lazy.ts:
     last_write_checksum: sha1:cb14d9ab07b164f42f7ebd6ed8eda0e53eba459b
   src/sdk/campanhas.ts:
     last_write_checksum: sha1:bbf1a6c1abd576974d533fbb62d3f1da29ccefab
-  src/sdk/campos-personalizados.lazy.ts:
-    last_write_checksum: sha1:b5d5925074d39d840cee89facd3a1e1e3f604a84
-  src/sdk/campos-personalizados.ts:
-    last_write_checksum: sha1:e5ec496bda3f73ea66497785f08590c5d420dd6f
-  src/sdk/cards.lazy.ts:
-    last_write_checksum: sha1:61e3ed922d0139e963a28629b08f96dc236e3b73
-  src/sdk/cards.ts:
-    last_write_checksum: sha1:76f5a68f3da3b1b94a5da285322ceb95e8ffd9e3
   src/sdk/conta.lazy.ts:
     last_write_checksum: sha1:0f2dc95e87ba40a53306c3771d7546f2e364abfc
   src/sdk/conta.ts:
     last_write_checksum: sha1:759bf4eb08650d246bb5601e1ee34b2920981ea3
-  src/sdk/contatos.lazy.ts:
-    last_write_checksum: sha1:af9196979cdd0218981f6b23c0ed1ff8d2a0fb5c
-  src/sdk/contatos.ts:
-    last_write_checksum: sha1:05a5c1ceb173a18bd29075f1bb53e35dc2bc565f
   src/sdk/conversas.lazy.ts:
-    last_write_checksum: sha1:b0df1566be87fc7913ce3d3fa50b3b4213cb7f29
+    last_write_checksum: sha1:4d9ebcd440cc03fc23edc0e0ef140224a2934e5b
   src/sdk/conversas.ts:
-    last_write_checksum: sha1:9fc204a363389e610e9bda4516950bc5315c9407
+    last_write_checksum: sha1:97a98d7c70cb371abbdc8aec1a39f8f24355b76b
   src/sdk/custos.lazy.ts:
     last_write_checksum: sha1:b065ec9e7b702f19ed99dd190fd5f0a043052143
   src/sdk/custos.ts:
@@ -1255,32 +755,28 @@ trackedFiles:
     last_write_checksum: sha1:2b49dceae6030d14e09a00c4931ad8816f1bb4c0
   src/sdk/endpoints-de-webhook.ts:
     last_write_checksum: sha1:1b73aba99f458a933745c774e52b13cc70ed7f60
-  src/sdk/funis.lazy.ts:
-    last_write_checksum: sha1:d8fe868368b1e8555b6d103412cfc51863b5d256
-  src/sdk/funis.ts:
-    last_write_checksum: sha1:226ae4e6332e0742917bd0b96752b43e09150955
   src/sdk/index.ts:
     last_write_checksum: sha1:e5ca30005d13eacba6a30e23c841b8a7f87040f5
   src/sdk/mensagens.lazy.ts:
-    last_write_checksum: sha1:b889f36b7b13802d0321034e17367cb7690b595f
+    last_write_checksum: sha1:3acebb8c69ed6a2f3e82d8ca59ef4ac9c54200fe
   src/sdk/mensagens.ts:
-    last_write_checksum: sha1:ed25314e310036e9474979662c6e638939a96b7a
+    last_write_checksum: sha1:01d7d5c24fd3621b1bd1984d1d46c0f3f11812b2
   src/sdk/midia.lazy.ts:
     last_write_checksum: sha1:35d6166d1a0c7aaa4a6f2d720ef2f612a359beb9
   src/sdk/midia.ts:
     last_write_checksum: sha1:0e4a04611b9ded95af24a8042bc4e724a638c60d
   src/sdk/modelos-de-mensagem.lazy.ts:
-    last_write_checksum: sha1:b903910afe6c40e2b19b43c9ca829605b1ec6cdb
+    last_write_checksum: sha1:f1696d783ce0b58d613aadcfe9d6a43689d01606
   src/sdk/modelos-de-mensagem.ts:
-    last_write_checksum: sha1:ff9396bd50b5a69b49945c435ac53cec972029cc
+    last_write_checksum: sha1:5bcf37323d2ea4dcd579132ddcc9e1c2025df43d
   src/sdk/numeros.lazy.ts:
-    last_write_checksum: sha1:737577b41f7fe0ed2e36e92f26a3b8eb4fb01125
+    last_write_checksum: sha1:04c402928e3ca2140c82b1ac008cfe5b912766dc
   src/sdk/numeros.ts:
-    last_write_checksum: sha1:19dd7e957c20f3653dcb3e21e3f1159db74ccfc2
+    last_write_checksum: sha1:3f07d5a8eaaf1b32701132f2f5f8493414068306
   src/sdk/sdk.lazy.ts:
-    last_write_checksum: sha1:c84a281efcfeee45a4e4d5e2be0259a5ced79374
+    last_write_checksum: sha1:c3391c72d44b944da1136768d48f27fb86ce8693
   src/sdk/sdk.ts:
-    last_write_checksum: sha1:fac874d33f67e023a79ef0eef7394ebf7134f3df
+    last_write_checksum: sha1:b7fec02bd00a452987b368c628538f1231066129
   src/types/async.ts:
     last_write_checksum: sha1:ae18c23784364a03dc92ca9b11ec526bf336e08b
   src/types/blobs.ts:
@@ -1386,7 +882,7 @@ examples:
         application/json: {"phone": "+5511988887777"}
       responses:
         "200":
-          application/json: {"id": "chat_Q8x2", "object": "chat", "phone_number": "408-203-4421 x133", "wa_id": "5511988887777", "type": "individual", "name": "<value>", "contact": "<value>", "last_message_at": null, "last_read_at": 241914, "ai_paused": false, "service_window_expires_at": 844459, "created": 1760190012}
+          application/json: {"id": "chat_Q8x2", "object": "chat", "phone_number": "408-203-4421 x133", "wa_id": "5511988887777", "type": "individual", "name": "<value>", "last_message_at": null, "last_read_at": 241914, "ai_paused": false, "service_window_expires_at": 844459, "created": 1760190012}
         "422":
           application/json: {"error": {"type": "permission_error", "code": "outside_service_window", "message": "<value>", "param": "text.body", "request_id": "<id>"}}
         5XX:
@@ -1398,7 +894,7 @@ examples:
           limit: 20
       responses:
         "200":
-          application/json: {"object": "list", "data": [{"id": "chat_Q8x2", "object": "chat", "phone_number": "(509) 257-5544 x0070", "wa_id": "5511988887777", "type": "group", "name": null, "contact": "<value>", "last_message_at": 757031, "last_read_at": 36169, "ai_paused": false, "service_window_expires_at": 53162, "created": 1760190012}], "has_more": false, "url": "/v1/chats"}
+          application/json: {"object": "list", "data": [{"id": "chat_Q8x2", "object": "chat", "phone_number": "(509) 257-5544 x0070", "wa_id": "5511988887777", "type": "group", "name": null, "last_message_at": 757031, "last_read_at": 36169, "ai_paused": false, "service_window_expires_at": 53162, "created": 1760190012}], "has_more": false, "url": "/v1/chats"}
         4XX:
           application/json: {"error": {"type": "authentication_error", "code": "outside_service_window", "message": "<value>", "param": "text.body", "request_id": "<id>"}}
         5XX:
@@ -1410,7 +906,7 @@ examples:
           chat: "chat_"
       responses:
         "200":
-          application/json: {"id": "chat_Q8x2", "object": "chat", "phone_number": "529.502.2992", "wa_id": "5511988887777", "type": "group", "name": "<value>", "contact": "<value>", "last_message_at": 32702, "last_read_at": 47453, "ai_paused": true, "service_window_expires_at": 983796, "created": 1760190012}
+          application/json: {"id": "chat_Q8x2", "object": "chat", "phone_number": "529.502.2992", "wa_id": "5511988887777", "type": "group", "name": "<value>", "last_message_at": 32702, "last_read_at": 47453, "ai_paused": true, "service_window_expires_at": 983796, "created": 1760190012}
         4XX:
           application/json: {"error": {"type": "authentication_error", "code": "outside_service_window", "message": "<value>", "param": "text.body", "request_id": "<id>"}}
         5XX:
@@ -1424,7 +920,7 @@ examples:
         application/json: {}
       responses:
         "200":
-          application/json: {"id": "chat_Q8x2", "object": "chat", "phone_number": "234.966.0278 x59895", "wa_id": "5511988887777", "type": "individual", "name": "<value>", "contact": "<value>", "last_message_at": 765415, "last_read_at": null, "ai_paused": false, "service_window_expires_at": 102181, "created": 1760190012}
+          application/json: {"id": "chat_Q8x2", "object": "chat", "phone_number": "234.966.0278 x59895", "wa_id": "5511988887777", "type": "individual", "name": "<value>", "last_message_at": 765415, "last_read_at": null, "ai_paused": false, "service_window_expires_at": 102181, "created": 1760190012}
         4XX:
           application/json: {"error": {"type": "permission_error", "code": "outside_service_window", "message": "<value>", "param": "text.body", "request_id": "<id>"}}
         5XX:
@@ -1498,7 +994,7 @@ examples:
         application/json: {"type": "text", "text": {"body": "Oi! Seu pedido saiu para entrega.", "preview_url": false}}
       responses:
         "201":
-          application/json: {"type": "audio", "audio": {}, "id": "msg_3EB0C431C26A1916E2", "object": "message", "chat": "<value>", "direction": "outbound", "status": "received", "errors": [{"code": "<value>", "message": "<value>"}], "context": {"message_id": "<id>"}, "from": {"wa_id": "5511988887777", "name": "<value>"}, "mentions": ["<value 1>", "<value 2>", "<value 3>"], "broadcast": "<value>", "pricing": {"billable": true, "category": "marketing"}, "whatsapp_message_id": "<id>", "created": 1760190012}
+          application/json: {"type": "audio", "audio": {}, "id": "msg_3EB0C431C26A1916E2", "object": "message", "chat": "<value>", "direction": "outbound", "status": "received", "context": {"message_id": "<id>"}, "from": {"wa_id": "5511988887777", "name": "<value>"}, "mentions": ["<value 1>", "<value 2>", "<value 3>"], "whatsapp_message_id": "<id>", "created": 1760190012}
         "422":
           application/json: {"error": {"type": "whatsapp_error", "code": "outside_service_window", "message": "<value>", "param": "text.body", "request_id": "<id>"}}
         5XX:
@@ -1511,7 +1007,7 @@ examples:
         application/json: {"type": "image", "image": {"link": "https://example.com/comprovante.jpg", "caption": "Segue o comprovante.", "view_once": false}, "context": {"message_id": "msg_3EB0C431C26A1916E2"}}
       responses:
         "201":
-          application/json: {"type": "contacts", "contacts": [{"name": {"formatted_name": "<value>"}, "phones": []}], "id": "msg_3EB0C431C26A1916E2", "object": "message", "chat": "<value>", "direction": "inbound", "status": "received", "errors": [], "context": null, "from": null, "mentions": ["<value 1>", "<value 2>"], "broadcast": "<value>", "pricing": {"billable": true, "category": "marketing"}, "whatsapp_message_id": "<id>", "created": 1760190012}
+          application/json: {"type": "contacts", "contacts": [{"name": {"formatted_name": "<value>"}, "phones": []}], "id": "msg_3EB0C431C26A1916E2", "object": "message", "chat": "<value>", "direction": "inbound", "status": "received", "context": null, "from": null, "mentions": ["<value 1>", "<value 2>"], "whatsapp_message_id": "<id>", "created": 1760190012}
         "422":
           application/json: {"error": {"type": "whatsapp_error", "code": "outside_service_window", "message": "<value>", "param": "text.body", "request_id": "<id>"}}
         5XX:
@@ -1524,7 +1020,7 @@ examples:
         application/json: {"type": "template", "template": {"id": "tmpl_4Ld8", "parameters": {"name": "Ana"}}}
       responses:
         "201":
-          application/json: {"type": "location", "location": {"latitude": 5416.96, "longitude": 6522.86}, "id": "msg_3EB0C431C26A1916E2", "object": "message", "chat": "<value>", "direction": "outbound", "status": "received", "errors": [], "context": {"message_id": "<id>"}, "from": {"wa_id": "5511988887777", "name": "<value>"}, "mentions": ["<value 1>"], "broadcast": "<value>", "pricing": {"billable": true, "category": "marketing"}, "whatsapp_message_id": "<id>", "created": 1760190012}
+          application/json: {"type": "location", "location": {"latitude": 5416.96, "longitude": 6522.86}, "id": "msg_3EB0C431C26A1916E2", "object": "message", "chat": "<value>", "direction": "outbound", "status": "received", "context": {"message_id": "<id>"}, "from": {"wa_id": "5511988887777", "name": "<value>"}, "mentions": ["<value 1>"], "whatsapp_message_id": "<id>", "created": 1760190012}
         "422":
           application/json: {"error": {"type": "whatsapp_error", "code": "outside_service_window", "message": "<value>", "param": "text.body", "request_id": "<id>"}}
         5XX:
@@ -1537,7 +1033,7 @@ examples:
         application/json: {"type": "document", "document": {}}
       responses:
         "201":
-          application/json: {"type": "text", "text": {"body": "<value>"}, "id": "msg_3EB0C431C26A1916E2", "object": "message", "chat": "<value>", "direction": "inbound", "status": "received", "errors": [{"code": "<value>", "message": "<value>"}], "context": {"message_id": "<id>"}, "from": null, "mentions": ["<value 1>", "<value 2>", "<value 3>"], "broadcast": "<value>", "pricing": {"billable": true, "category": "marketing"}, "whatsapp_message_id": "<id>", "created": 1760190012}
+          application/json: {"type": "text", "text": {"body": "<value>"}, "id": "msg_3EB0C431C26A1916E2", "object": "message", "chat": "<value>", "direction": "inbound", "status": "received", "context": {"message_id": "<id>"}, "from": null, "mentions": ["<value 1>", "<value 2>", "<value 3>"], "whatsapp_message_id": "<id>", "created": 1760190012}
         "422":
           application/json: {"error": {"type": "whatsapp_error", "code": "outside_service_window", "message": "<value>", "param": "text.body", "request_id": "<id>"}}
         5XX:
@@ -1550,7 +1046,7 @@ examples:
           message: "msg_"
       responses:
         "200":
-          application/json: {"type": "contacts", "contacts": [], "id": "msg_3EB0C431C26A1916E2", "object": "message", "chat": "<value>", "direction": "inbound", "status": "accepted", "errors": [], "context": {"message_id": "<id>"}, "from": {"wa_id": "5511988887777", "name": "<value>"}, "mentions": ["<value 1>", "<value 2>"], "broadcast": null, "pricing": {"billable": false, "category": "service"}, "whatsapp_message_id": "<id>", "created": 1760190012}
+          application/json: {"type": "contacts", "contacts": [], "id": "msg_3EB0C431C26A1916E2", "object": "message", "chat": "<value>", "direction": "inbound", "status": "accepted", "context": {"message_id": "<id>"}, "from": {"wa_id": "5511988887777", "name": "<value>"}, "mentions": ["<value 1>", "<value 2>"], "whatsapp_message_id": "<id>", "created": 1760190012}
         4XX:
           application/json: {"error": {"type": "invalid_request_error", "code": "outside_service_window", "message": "<value>", "param": "text.body", "request_id": "<id>"}}
         5XX:
@@ -2081,7 +1577,7 @@ examples:
         path:
           phone_number: "pn_"
       requestBody:
-        application/json: {"template": "<value>", "recipients": [{"contact": "<value>"}]}
+        application/json: {"template": "<value>", "recipients": [{"phone": "1-914-835-5979 x8637"}]}
       responses:
         "201":
           application/json: {"id": "bcast_9c2M", "object": "broadcast", "phone_number": "(720) 318-4074 x753", "transport": "official", "status": "sending", "template": "<value>", "text": "<value>", "consent_confirmed": false, "stats": {"total": 366465, "sent": 935411, "delivered": 146429, "read": 810673, "failed": 390934, "not_sent": 601855, "skipped": 659259}, "failure_reasons": {"key": 853837, "key1": 84185}, "failure_reason": "<value>", "created": 1760190012}

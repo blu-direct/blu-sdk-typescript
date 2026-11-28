@@ -9,7 +9,7 @@ TypeScript SDK for the [blü API](https://docs.blu.direct).
 <!-- Start Summary [summary] -->
 ## Summary
 
-API do blü: Envie e receba mensagens no WhatsApp, gerencie contatos, funis, agentes de IA e campanhas.
+API do blü: Envie e receba mensagens no WhatsApp, gerencie agentes de IA, campanhas e webhooks.
 
 A API do blü segue o modelo REST. Ela usa URLs previsíveis e orientadas a
 recursos, recebe corpos de requisição em JSON, devolve respostas em JSON e
@@ -19,10 +19,8 @@ usa códigos de status, autenticação e métodos HTTP padrão.
 
 A API usa os mesmos termos do WhatsApp. Um **número** é um número de
 WhatsApp conectado à sua conta. Uma **conversa** liga um dos seus números a
-um `wa_id` e reúne as **mensagens** trocadas entre eles. Um **contato** é
-uma pessoa do CRM, única na conta mesmo quando conversa com vários dos seus
-números. Uma **campanha** envia um modelo de mensagem aprovado para vários
-destinatários.
+um `wa_id` e reúne as **mensagens** trocadas entre eles. Uma **campanha**
+envia um modelo de mensagem aprovado para vários destinatários.
 
 ## Tipos de plataforma
 
@@ -38,14 +36,11 @@ Cada chave de API tem permissões, e cada endpoint informa a que exige:
 
 | Permissão | Permite |
 | --- | --- |
-| `phone_numbers:read` | Consultar os números e o risco de campanha deles. |
-| `phone_numbers:write` | Renomear os números e escolher o agente, o fluxo e os atendentes de cada um. |
-| `inbox:read` | Consultar conversas, mensagens, mídias, memórias e mensagens agendadas. |
-| `inbox:write` | Abrir e atualizar conversas, enviar e apagar mensagens, enviar mídias. |
-| `crm:read` | Consultar contatos, campos personalizados, funis e cards. |
-| `crm:write` | Criar, alterar e excluir contatos, campos personalizados, funis e cards. |
-| `agents:read` | Consultar agentes, simular respostas e gerar sugestões de instruções. |
-| `agents:write` | Criar, alterar e excluir agentes. |
+| `phone_numbers:read` | Consultar os números de WhatsApp conectados. |
+| `inbox:read` | Consultar conversas, mensagens e mídias. |
+| `inbox:write` | Abrir e atualizar conversas, enviar mensagens e enviar mídias. |
+| `agents:read` | Consultar agentes de IA. |
+| `agents:write` | Alterar agentes de IA. |
 | `campaigns:read` | Consultar modelos de mensagem, campanhas e custos. |
 | `campaigns:write` | Criar e excluir modelos e preparar campanhas. |
 | `campaigns:send` | Iniciar campanhas, junto com `campaigns:write`. |
@@ -63,12 +58,11 @@ que pertence a eles, não são encontrados (`404`).
   `POST /v1/phone_numbers/{phone_number}/chats`. As listas gerais, como
   `GET /v1/chats`, aceitam `phone_number` para filtrar por número.
 - `POST` numa coleção cria e devolve `201`; `PATCH` num objeto atualiza os
-  campos enviados; `PUT` numa ordem a substitui; `DELETE` exclui e devolve
-  `204`, sem corpo.
+  campos enviados; `DELETE` exclui e devolve `204`, sem corpo.
 - **Listas** devolvem um objeto de lista com `has_more`. A maioria é
-  paginada por cursor, com `limit`, `starting_after` e `ending_before`. As
-  de contatos e de destinatários de campanha são paginadas com `limit` e
-  `offset` e também devolvem `total`.
+  paginada por cursor, com `limit`, `starting_after` e `ending_before`. A
+  de destinatários de campanha é paginada com `limit` e `offset` e também
+  devolve `total`.
 - **Limite de requisições**: as respostas trazem `X-RateLimit-Limit`,
   `X-RateLimit-Remaining` e `X-RateLimit-Reset`. Acima do limite, a resposta
   é `429 rate_limit_exceeded`, com `Retry-After` em segundos.
@@ -222,12 +216,8 @@ run();
 ### [Agentes](docs/sdks/agentes/README.md)
 
 * [listAgents](docs/sdks/agentes/README.md#listagents) - Listar agentes
-* [createAgent](docs/sdks/agentes/README.md#createagent) - Criar um agente
 * [getAgent](docs/sdks/agentes/README.md#getagent) - Consultar um agente
 * [updateAgent](docs/sdks/agentes/README.md#updateagent) - Atualizar um agente
-* [deleteAgent](docs/sdks/agentes/README.md#deleteagent) - Excluir um agente
-* [simulateAgent](docs/sdks/agentes/README.md#simulateagent) - Simular um agente
-* [suggestAgentInstructions](docs/sdks/agentes/README.md#suggestagentinstructions) - Sugerir instruções
 
 ### [Campanhas](docs/sdks/campanhas/README.md)
 
@@ -237,33 +227,9 @@ run();
 * [updateBroadcast](docs/sdks/campanhas/README.md#updatebroadcast) - Atualizar uma campanha
 * [listBroadcastRecipients](docs/sdks/campanhas/README.md#listbroadcastrecipients) - Listar os destinatários de uma campanha
 
-### [CamposPersonalizados](docs/sdks/campospersonalizados/README.md)
-
-* [listCustomFields](docs/sdks/campospersonalizados/README.md#listcustomfields) - Listar campos personalizados
-* [createCustomField](docs/sdks/campospersonalizados/README.md#createcustomfield) - Criar um campo personalizado
-* [reorderCustomFields](docs/sdks/campospersonalizados/README.md#reordercustomfields) - Reordenar campos personalizados
-* [updateCustomField](docs/sdks/campospersonalizados/README.md#updatecustomfield) - Atualizar um campo personalizado
-* [deleteCustomField](docs/sdks/campospersonalizados/README.md#deletecustomfield) - Excluir um campo personalizado
-
-### [Cards](docs/sdks/cards/README.md)
-
-* [listCards](docs/sdks/cards/README.md#listcards) - Listar os cards de um funil
-* [createCard](docs/sdks/cards/README.md#createcard) - Colocar um contato no funil
-* [updateCard](docs/sdks/cards/README.md#updatecard) - Atualizar um card
-* [deleteCard](docs/sdks/cards/README.md#deletecard) - Tirar um contato do funil
-
 ### [Conta](docs/sdks/conta/README.md)
 
 * [getAccount](docs/sdks/conta/README.md#getaccount) - Consultar a conta
-
-### [Contatos](docs/sdks/contatos/README.md)
-
-* [listContacts](docs/sdks/contatos/README.md#listcontacts) - Listar contatos
-* [createContact](docs/sdks/contatos/README.md#createcontact) - Criar um contato
-* [getContact](docs/sdks/contatos/README.md#getcontact) - Consultar um contato
-* [updateContact](docs/sdks/contatos/README.md#updatecontact) - Atualizar um contato
-* [deleteContact](docs/sdks/contatos/README.md#deletecontact) - Excluir um contato
-* [importContacts](docs/sdks/contatos/README.md#importcontacts) - Importar contatos
 
 ### [Conversas](docs/sdks/conversas/README.md)
 
@@ -271,10 +237,6 @@ run();
 * [listChats](docs/sdks/conversas/README.md#listchats) - Listar conversas
 * [getChat](docs/sdks/conversas/README.md#getchat) - Consultar uma conversa
 * [updateChat](docs/sdks/conversas/README.md#updatechat) - Atualizar uma conversa
-* [listMemories](docs/sdks/conversas/README.md#listmemories) - Listar as memórias de uma conversa
-* [deleteMemory](docs/sdks/conversas/README.md#deletememory) - Excluir uma memória
-* [listScheduledMessages](docs/sdks/conversas/README.md#listscheduledmessages) - Listar as mensagens agendadas de uma conversa
-* [cancelScheduledMessage](docs/sdks/conversas/README.md#cancelscheduledmessage) - Cancelar uma mensagem agendada
 
 ### [Custos](docs/sdks/custos/README.md)
 
@@ -288,27 +250,11 @@ run();
 * [updateWebhookEndpoint](docs/sdks/endpointsdewebhook/README.md#updatewebhookendpoint) - Atualizar um endpoint de webhook
 * [deleteWebhookEndpoint](docs/sdks/endpointsdewebhook/README.md#deletewebhookendpoint) - Excluir um endpoint de webhook
 
-### [Funis](docs/sdks/funis/README.md)
-
-* [listPipelines](docs/sdks/funis/README.md#listpipelines) - Listar funis
-* [createPipeline](docs/sdks/funis/README.md#createpipeline) - Criar um funil
-* [getPipeline](docs/sdks/funis/README.md#getpipeline) - Consultar um funil
-* [updatePipeline](docs/sdks/funis/README.md#updatepipeline) - Atualizar um funil
-* [deletePipeline](docs/sdks/funis/README.md#deletepipeline) - Excluir um funil
-* [createStage](docs/sdks/funis/README.md#createstage) - Criar uma etapa
-* [reorderStages](docs/sdks/funis/README.md#reorderstages) - Reordenar as etapas
-* [updateStage](docs/sdks/funis/README.md#updatestage) - Atualizar uma etapa
-* [deleteStage](docs/sdks/funis/README.md#deletestage) - Excluir uma etapa
-* [createTag](docs/sdks/funis/README.md#createtag) - Criar uma etiqueta
-* [updateTag](docs/sdks/funis/README.md#updatetag) - Atualizar uma etiqueta
-* [deleteTag](docs/sdks/funis/README.md#deletetag) - Excluir uma etiqueta
-
 ### [Mensagens](docs/sdks/mensagens/README.md)
 
 * [listMessages](docs/sdks/mensagens/README.md#listmessages) - Listar as mensagens de uma conversa
 * [sendMessage](docs/sdks/mensagens/README.md#sendmessage) - Enviar uma mensagem
 * [getMessage](docs/sdks/mensagens/README.md#getmessage) - Consultar uma mensagem
-* [deleteMessage](docs/sdks/mensagens/README.md#deletemessage) - Apagar uma mensagem para todos
 
 ### [Midia](docs/sdks/midia/README.md)
 
@@ -319,7 +265,6 @@ run();
 
 * [listMessageTemplates](docs/sdks/modelosdemensagem/README.md#listmessagetemplates) - Listar os modelos de mensagem de um número
 * [createMessageTemplate](docs/sdks/modelosdemensagem/README.md#createmessagetemplate) - Criar um modelo de mensagem
-* [syncMessageTemplates](docs/sdks/modelosdemensagem/README.md#syncmessagetemplates) - Sincronizar os modelos com a Meta
 * [getMessageTemplate](docs/sdks/modelosdemensagem/README.md#getmessagetemplate) - Consultar um modelo de mensagem
 * [deleteMessageTemplate](docs/sdks/modelosdemensagem/README.md#deletemessagetemplate) - Excluir um modelo de mensagem
 
@@ -327,8 +272,6 @@ run();
 
 * [listPhoneNumbers](docs/sdks/numeros/README.md#listphonenumbers) - Listar números
 * [getPhoneNumber](docs/sdks/numeros/README.md#getphonenumber) - Consultar um número
-* [updatePhoneNumber](docs/sdks/numeros/README.md#updatephonenumber) - Atualizar um número
-* [getCampaignRisk](docs/sdks/numeros/README.md#getcampaignrisk) - Estimar o risco de uma campanha
 
 </details>
 <!-- End Available Resources and Operations [operations] -->
@@ -348,41 +291,18 @@ To read more about standalone functions, check [FUNCTIONS.md](./FUNCTIONS.md).
 
 <summary>Available standalone functions</summary>
 
-- [`agentesCreateAgent`](docs/sdks/agentes/README.md#createagent) - Criar um agente
-- [`agentesDeleteAgent`](docs/sdks/agentes/README.md#deleteagent) - Excluir um agente
 - [`agentesGetAgent`](docs/sdks/agentes/README.md#getagent) - Consultar um agente
 - [`agentesListAgents`](docs/sdks/agentes/README.md#listagents) - Listar agentes
-- [`agentesSimulateAgent`](docs/sdks/agentes/README.md#simulateagent) - Simular um agente
-- [`agentesSuggestAgentInstructions`](docs/sdks/agentes/README.md#suggestagentinstructions) - Sugerir instruções
 - [`agentesUpdateAgent`](docs/sdks/agentes/README.md#updateagent) - Atualizar um agente
 - [`campanhasCreateBroadcast`](docs/sdks/campanhas/README.md#createbroadcast) - Criar uma campanha
 - [`campanhasGetBroadcast`](docs/sdks/campanhas/README.md#getbroadcast) - Consultar uma campanha
 - [`campanhasListBroadcastRecipients`](docs/sdks/campanhas/README.md#listbroadcastrecipients) - Listar os destinatários de uma campanha
 - [`campanhasListBroadcasts`](docs/sdks/campanhas/README.md#listbroadcasts) - Listar campanhas
 - [`campanhasUpdateBroadcast`](docs/sdks/campanhas/README.md#updatebroadcast) - Atualizar uma campanha
-- [`camposPersonalizadosCreateCustomField`](docs/sdks/campospersonalizados/README.md#createcustomfield) - Criar um campo personalizado
-- [`camposPersonalizadosDeleteCustomField`](docs/sdks/campospersonalizados/README.md#deletecustomfield) - Excluir um campo personalizado
-- [`camposPersonalizadosListCustomFields`](docs/sdks/campospersonalizados/README.md#listcustomfields) - Listar campos personalizados
-- [`camposPersonalizadosReorderCustomFields`](docs/sdks/campospersonalizados/README.md#reordercustomfields) - Reordenar campos personalizados
-- [`camposPersonalizadosUpdateCustomField`](docs/sdks/campospersonalizados/README.md#updatecustomfield) - Atualizar um campo personalizado
-- [`cardsCreateCard`](docs/sdks/cards/README.md#createcard) - Colocar um contato no funil
-- [`cardsDeleteCard`](docs/sdks/cards/README.md#deletecard) - Tirar um contato do funil
-- [`cardsListCards`](docs/sdks/cards/README.md#listcards) - Listar os cards de um funil
-- [`cardsUpdateCard`](docs/sdks/cards/README.md#updatecard) - Atualizar um card
 - [`contaGetAccount`](docs/sdks/conta/README.md#getaccount) - Consultar a conta
-- [`contatosCreateContact`](docs/sdks/contatos/README.md#createcontact) - Criar um contato
-- [`contatosDeleteContact`](docs/sdks/contatos/README.md#deletecontact) - Excluir um contato
-- [`contatosGetContact`](docs/sdks/contatos/README.md#getcontact) - Consultar um contato
-- [`contatosImportContacts`](docs/sdks/contatos/README.md#importcontacts) - Importar contatos
-- [`contatosListContacts`](docs/sdks/contatos/README.md#listcontacts) - Listar contatos
-- [`contatosUpdateContact`](docs/sdks/contatos/README.md#updatecontact) - Atualizar um contato
-- [`conversasCancelScheduledMessage`](docs/sdks/conversas/README.md#cancelscheduledmessage) - Cancelar uma mensagem agendada
 - [`conversasCreateChat`](docs/sdks/conversas/README.md#createchat) - Abrir uma conversa
-- [`conversasDeleteMemory`](docs/sdks/conversas/README.md#deletememory) - Excluir uma memória
 - [`conversasGetChat`](docs/sdks/conversas/README.md#getchat) - Consultar uma conversa
 - [`conversasListChats`](docs/sdks/conversas/README.md#listchats) - Listar conversas
-- [`conversasListMemories`](docs/sdks/conversas/README.md#listmemories) - Listar as memórias de uma conversa
-- [`conversasListScheduledMessages`](docs/sdks/conversas/README.md#listscheduledmessages) - Listar as mensagens agendadas de uma conversa
 - [`conversasUpdateChat`](docs/sdks/conversas/README.md#updatechat) - Atualizar uma conversa
 - [`custosGetCosts`](docs/sdks/custos/README.md#getcosts) - Consultar os custos
 - [`endpointsDeWebhookCreateWebhookEndpoint`](docs/sdks/endpointsdewebhook/README.md#createwebhookendpoint) - Criar um endpoint de webhook para um número
@@ -390,19 +310,6 @@ To read more about standalone functions, check [FUNCTIONS.md](./FUNCTIONS.md).
 - [`endpointsDeWebhookGetWebhookEndpoint`](docs/sdks/endpointsdewebhook/README.md#getwebhookendpoint) - Consultar um endpoint de webhook
 - [`endpointsDeWebhookListWebhookEndpoints`](docs/sdks/endpointsdewebhook/README.md#listwebhookendpoints) - Listar os endpoints de webhook de um número
 - [`endpointsDeWebhookUpdateWebhookEndpoint`](docs/sdks/endpointsdewebhook/README.md#updatewebhookendpoint) - Atualizar um endpoint de webhook
-- [`funisCreatePipeline`](docs/sdks/funis/README.md#createpipeline) - Criar um funil
-- [`funisCreateStage`](docs/sdks/funis/README.md#createstage) - Criar uma etapa
-- [`funisCreateTag`](docs/sdks/funis/README.md#createtag) - Criar uma etiqueta
-- [`funisDeletePipeline`](docs/sdks/funis/README.md#deletepipeline) - Excluir um funil
-- [`funisDeleteStage`](docs/sdks/funis/README.md#deletestage) - Excluir uma etapa
-- [`funisDeleteTag`](docs/sdks/funis/README.md#deletetag) - Excluir uma etiqueta
-- [`funisGetPipeline`](docs/sdks/funis/README.md#getpipeline) - Consultar um funil
-- [`funisListPipelines`](docs/sdks/funis/README.md#listpipelines) - Listar funis
-- [`funisReorderStages`](docs/sdks/funis/README.md#reorderstages) - Reordenar as etapas
-- [`funisUpdatePipeline`](docs/sdks/funis/README.md#updatepipeline) - Atualizar um funil
-- [`funisUpdateStage`](docs/sdks/funis/README.md#updatestage) - Atualizar uma etapa
-- [`funisUpdateTag`](docs/sdks/funis/README.md#updatetag) - Atualizar uma etiqueta
-- [`mensagensDeleteMessage`](docs/sdks/mensagens/README.md#deletemessage) - Apagar uma mensagem para todos
 - [`mensagensGetMessage`](docs/sdks/mensagens/README.md#getmessage) - Consultar uma mensagem
 - [`mensagensListMessages`](docs/sdks/mensagens/README.md#listmessages) - Listar as mensagens de uma conversa
 - [`mensagensSendMessage`](docs/sdks/mensagens/README.md#sendmessage) - Enviar uma mensagem
@@ -412,11 +319,8 @@ To read more about standalone functions, check [FUNCTIONS.md](./FUNCTIONS.md).
 - [`modelosDeMensagemDeleteMessageTemplate`](docs/sdks/modelosdemensagem/README.md#deletemessagetemplate) - Excluir um modelo de mensagem
 - [`modelosDeMensagemGetMessageTemplate`](docs/sdks/modelosdemensagem/README.md#getmessagetemplate) - Consultar um modelo de mensagem
 - [`modelosDeMensagemListMessageTemplates`](docs/sdks/modelosdemensagem/README.md#listmessagetemplates) - Listar os modelos de mensagem de um número
-- [`modelosDeMensagemSyncMessageTemplates`](docs/sdks/modelosdemensagem/README.md#syncmessagetemplates) - Sincronizar os modelos com a Meta
-- [`numerosGetCampaignRisk`](docs/sdks/numeros/README.md#getcampaignrisk) - Estimar o risco de uma campanha
 - [`numerosGetPhoneNumber`](docs/sdks/numeros/README.md#getphonenumber) - Consultar um número
 - [`numerosListPhoneNumbers`](docs/sdks/numeros/README.md#listphonenumbers) - Listar números
-- [`numerosUpdatePhoneNumber`](docs/sdks/numeros/README.md#updatephonenumber) - Atualizar um número
 
 </details>
 <!-- End Standalone functions [standalone-funcs] -->

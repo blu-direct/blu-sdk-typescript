@@ -13,9 +13,9 @@ let value: WebhookEndpoint = {
   enabledEvents: [
     "message.received",
   ],
-  status: "disabled",
+  status: "enabled",
   description:
-    "incidentally gracefully stitcher obtrude phew hence since qua reboot",
+    "immediate instantly ribbon inasmuch who actual subexpression colorless",
   secret: "whsec_7f2b…",
   apiVersion: "<value>",
   created: 1760190012,

@@ -16,27 +16,21 @@ let value: MessageList = {
       chat: "<value>",
       direction: "outbound",
       status: "received",
-      errors: [],
-      context: {
-        messageId: "<id>",
-      },
+      context: null,
       from: {
         waId: "5511988887777",
         name: "<value>",
       },
       mentions: [
         "<value 1>",
+        "<value 2>",
+        "<value 3>",
       ],
-      broadcast: null,
-      pricing: {
-        billable: true,
-        category: "marketing",
-      },
       whatsappMessageId: "<id>",
       created: 1760190012,
     },
   ],
-  hasMore: false,
+  hasMore: true,
   url: "/v1/chats",
 };
 ```

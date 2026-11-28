@@ -63,24 +63,6 @@ const mensagensGetMessage =
       })).then((module) => module.mensagensGetMessage(...args).$inspect()),
     )) as typeof import("../funcs/mensagens-get-message.js").mensagensGetMessage;
 
-let mensagensDeleteMessage$module:
-  | Promise<typeof import("../funcs/mensagens-delete-message.js")>
-  | undefined;
-const mensagensDeleteMessage =
-  ((
-    ...args: Parameters<
-      typeof import("../funcs/mensagens-delete-message.js").mensagensDeleteMessage
-    >
-  ) =>
-    new APIPromise(
-      (mensagensDeleteMessage$module ??= import(
-        "../funcs/mensagens-delete-message.js"
-      ).catch((error: unknown) => {
-        mensagensDeleteMessage$module = undefined;
-        throw error;
-      })).then((module) => module.mensagensDeleteMessage(...args).$inspect()),
-    )) as typeof import("../funcs/mensagens-delete-message.js").mensagensDeleteMessage;
-
 export class Mensagens extends ClientSDK {
   /**
    * Listar as mensagens de uma conversa
@@ -136,26 +118,6 @@ export class Mensagens extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.GetMessageResponse> {
     return unwrapAsync(mensagensGetMessage(
-      this,
-      request,
-      options,
-    ));
-  }
-
-  /**
-   * Apagar uma mensagem para todos
-   *
-   * @remarks
-   * Permissão: `inbox:write`.
-   *
-   * Apaga uma mensagem enviada pelo seu número para todos na conversa, como no
-   * WhatsApp. Apagar uma mensagem que já foi apagada também devolve `204`.
-   */
-  async deleteMessage(
-    request: operations.DeleteMessageRequest,
-    options?: RequestOptions,
-  ): Promise<operations.DeleteMessageResponse | undefined> {
-    return unwrapAsync(mensagensDeleteMessage(
       this,
       request,
       options,

@@ -34,18 +34,6 @@ import {
   MessageDirection$outboundSchema,
 } from "./message-direction.js";
 import {
-  MessageError,
-  MessageError$inboundSchema,
-  MessageError$Outbound,
-  MessageError$outboundSchema,
-} from "./message-error.js";
-import {
-  MessagePricing,
-  MessagePricing$inboundSchema,
-  MessagePricing$Outbound,
-  MessagePricing$outboundSchema,
-} from "./message-pricing.js";
-import {
   MessageSender,
   MessageSender$inboundSchema,
   MessageSender$Outbound,
@@ -77,10 +65,6 @@ export type UnsupportedMessage = {
    * recebida.
    */
   status: MessageStatus;
-  /**
-   * Reservado para os motivos de falha. Hoje, sempre vazio.
-   */
-  errors: Array<MessageError>;
   context: MessageContext | null;
   /**
    * Quem enviou a mensagem. Nulo nas mensagens enviadas pelo seu número.
@@ -90,14 +74,6 @@ export type UnsupportedMessage = {
    * Os `wa_id` mencionados com @ no texto ou na legenda.
    */
   mentions: Array<string>;
-  /**
-   * Reservado para a campanha que enviou a mensagem. Hoje, sempre nulo.
-   */
-  broadcast: string | null;
-  /**
-   * Reservado para como a Meta cobra a mensagem. Hoje, sempre nulo.
-   */
-  pricing: MessagePricing | null;
   /**
    * O id da mensagem no próprio WhatsApp.
    */
@@ -143,10 +119,6 @@ export type MessageTemplateMessage = {
    * recebida.
    */
   status: MessageStatus;
-  /**
-   * Reservado para os motivos de falha. Hoje, sempre vazio.
-   */
-  errors: Array<MessageError>;
   context: MessageContext | null;
   /**
    * Quem enviou a mensagem. Nulo nas mensagens enviadas pelo seu número.
@@ -156,14 +128,6 @@ export type MessageTemplateMessage = {
    * Os `wa_id` mencionados com @ no texto ou na legenda.
    */
   mentions: Array<string>;
-  /**
-   * Reservado para a campanha que enviou a mensagem. Hoje, sempre nulo.
-   */
-  broadcast: string | null;
-  /**
-   * Reservado para como a Meta cobra a mensagem. Hoje, sempre nulo.
-   */
-  pricing: MessagePricing | null;
   /**
    * O id da mensagem no próprio WhatsApp.
    */
@@ -200,10 +164,6 @@ export type MessagePollMessage = {
    * recebida.
    */
   status: MessageStatus;
-  /**
-   * Reservado para os motivos de falha. Hoje, sempre vazio.
-   */
-  errors: Array<MessageError>;
   context: MessageContext | null;
   /**
    * Quem enviou a mensagem. Nulo nas mensagens enviadas pelo seu número.
@@ -213,14 +173,6 @@ export type MessagePollMessage = {
    * Os `wa_id` mencionados com @ no texto ou na legenda.
    */
   mentions: Array<string>;
-  /**
-   * Reservado para a campanha que enviou a mensagem. Hoje, sempre nulo.
-   */
-  broadcast: string | null;
-  /**
-   * Reservado para como a Meta cobra a mensagem. Hoje, sempre nulo.
-   */
-  pricing: MessagePricing | null;
   /**
    * O id da mensagem no próprio WhatsApp.
    */
@@ -257,10 +209,6 @@ export type MessageReactionMessage = {
    * recebida.
    */
   status: MessageStatus;
-  /**
-   * Reservado para os motivos de falha. Hoje, sempre vazio.
-   */
-  errors: Array<MessageError>;
   context: MessageContext | null;
   /**
    * Quem enviou a mensagem. Nulo nas mensagens enviadas pelo seu número.
@@ -270,14 +218,6 @@ export type MessageReactionMessage = {
    * Os `wa_id` mencionados com @ no texto ou na legenda.
    */
   mentions: Array<string>;
-  /**
-   * Reservado para a campanha que enviou a mensagem. Hoje, sempre nulo.
-   */
-  broadcast: string | null;
-  /**
-   * Reservado para como a Meta cobra a mensagem. Hoje, sempre nulo.
-   */
-  pricing: MessagePricing | null;
   /**
    * O id da mensagem no próprio WhatsApp.
    */
@@ -297,7 +237,7 @@ export type Phone = {
   waId: string;
 };
 
-export type MessageContact = {
+export type Contact = {
   name: Name;
   phones: Array<Phone>;
 };
@@ -307,7 +247,7 @@ export type MessageContact = {
  */
 export type ContactsMessage = {
   type: "contacts";
-  contacts: Array<MessageContact>;
+  contacts: Array<Contact>;
   id: string;
   object: "message";
   chat: string;
@@ -320,10 +260,6 @@ export type ContactsMessage = {
    * recebida.
    */
   status: MessageStatus;
-  /**
-   * Reservado para os motivos de falha. Hoje, sempre vazio.
-   */
-  errors: Array<MessageError>;
   context: MessageContext | null;
   /**
    * Quem enviou a mensagem. Nulo nas mensagens enviadas pelo seu número.
@@ -333,14 +269,6 @@ export type ContactsMessage = {
    * Os `wa_id` mencionados com @ no texto ou na legenda.
    */
   mentions: Array<string>;
-  /**
-   * Reservado para a campanha que enviou a mensagem. Hoje, sempre nulo.
-   */
-  broadcast: string | null;
-  /**
-   * Reservado para como a Meta cobra a mensagem. Hoje, sempre nulo.
-   */
-  pricing: MessagePricing | null;
   /**
    * O id da mensagem no próprio WhatsApp.
    */
@@ -373,10 +301,6 @@ export type MessageLocationMessage = {
    * recebida.
    */
   status: MessageStatus;
-  /**
-   * Reservado para os motivos de falha. Hoje, sempre vazio.
-   */
-  errors: Array<MessageError>;
   context: MessageContext | null;
   /**
    * Quem enviou a mensagem. Nulo nas mensagens enviadas pelo seu número.
@@ -386,14 +310,6 @@ export type MessageLocationMessage = {
    * Os `wa_id` mencionados com @ no texto ou na legenda.
    */
   mentions: Array<string>;
-  /**
-   * Reservado para a campanha que enviou a mensagem. Hoje, sempre nulo.
-   */
-  broadcast: string | null;
-  /**
-   * Reservado para como a Meta cobra a mensagem. Hoje, sempre nulo.
-   */
-  pricing: MessagePricing | null;
   /**
    * O id da mensagem no próprio WhatsApp.
    */
@@ -425,10 +341,6 @@ export type StickerMessageOutput = {
    * recebida.
    */
   status: MessageStatus;
-  /**
-   * Reservado para os motivos de falha. Hoje, sempre vazio.
-   */
-  errors: Array<MessageError>;
   context: MessageContext | null;
   /**
    * Quem enviou a mensagem. Nulo nas mensagens enviadas pelo seu número.
@@ -438,14 +350,6 @@ export type StickerMessageOutput = {
    * Os `wa_id` mencionados com @ no texto ou na legenda.
    */
   mentions: Array<string>;
-  /**
-   * Reservado para a campanha que enviou a mensagem. Hoje, sempre nulo.
-   */
-  broadcast: string | null;
-  /**
-   * Reservado para como a Meta cobra a mensagem. Hoje, sempre nulo.
-   */
-  pricing: MessagePricing | null;
   /**
    * O id da mensagem no próprio WhatsApp.
    */
@@ -483,10 +387,6 @@ export type DocumentMessageOutput = {
    * recebida.
    */
   status: MessageStatus;
-  /**
-   * Reservado para os motivos de falha. Hoje, sempre vazio.
-   */
-  errors: Array<MessageError>;
   context: MessageContext | null;
   /**
    * Quem enviou a mensagem. Nulo nas mensagens enviadas pelo seu número.
@@ -496,14 +396,6 @@ export type DocumentMessageOutput = {
    * Os `wa_id` mencionados com @ no texto ou na legenda.
    */
   mentions: Array<string>;
-  /**
-   * Reservado para a campanha que enviou a mensagem. Hoje, sempre nulo.
-   */
-  broadcast: string | null;
-  /**
-   * Reservado para como a Meta cobra a mensagem. Hoje, sempre nulo.
-   */
-  pricing: MessagePricing | null;
   /**
    * O id da mensagem no próprio WhatsApp.
    */
@@ -535,10 +427,6 @@ export type AudioMessageOutput = {
    * recebida.
    */
   status: MessageStatus;
-  /**
-   * Reservado para os motivos de falha. Hoje, sempre vazio.
-   */
-  errors: Array<MessageError>;
   context: MessageContext | null;
   /**
    * Quem enviou a mensagem. Nulo nas mensagens enviadas pelo seu número.
@@ -548,14 +436,6 @@ export type AudioMessageOutput = {
    * Os `wa_id` mencionados com @ no texto ou na legenda.
    */
   mentions: Array<string>;
-  /**
-   * Reservado para a campanha que enviou a mensagem. Hoje, sempre nulo.
-   */
-  broadcast: string | null;
-  /**
-   * Reservado para como a Meta cobra a mensagem. Hoje, sempre nulo.
-   */
-  pricing: MessagePricing | null;
   /**
    * O id da mensagem no próprio WhatsApp.
    */
@@ -592,10 +472,6 @@ export type VideoMessageOutput = {
    * recebida.
    */
   status: MessageStatus;
-  /**
-   * Reservado para os motivos de falha. Hoje, sempre vazio.
-   */
-  errors: Array<MessageError>;
   context: MessageContext | null;
   /**
    * Quem enviou a mensagem. Nulo nas mensagens enviadas pelo seu número.
@@ -605,14 +481,6 @@ export type VideoMessageOutput = {
    * Os `wa_id` mencionados com @ no texto ou na legenda.
    */
   mentions: Array<string>;
-  /**
-   * Reservado para a campanha que enviou a mensagem. Hoje, sempre nulo.
-   */
-  broadcast: string | null;
-  /**
-   * Reservado para como a Meta cobra a mensagem. Hoje, sempre nulo.
-   */
-  pricing: MessagePricing | null;
   /**
    * O id da mensagem no próprio WhatsApp.
    */
@@ -649,10 +517,6 @@ export type ImageMessageOutput = {
    * recebida.
    */
   status: MessageStatus;
-  /**
-   * Reservado para os motivos de falha. Hoje, sempre vazio.
-   */
-  errors: Array<MessageError>;
   context: MessageContext | null;
   /**
    * Quem enviou a mensagem. Nulo nas mensagens enviadas pelo seu número.
@@ -662,14 +526,6 @@ export type ImageMessageOutput = {
    * Os `wa_id` mencionados com @ no texto ou na legenda.
    */
   mentions: Array<string>;
-  /**
-   * Reservado para a campanha que enviou a mensagem. Hoje, sempre nulo.
-   */
-  broadcast: string | null;
-  /**
-   * Reservado para como a Meta cobra a mensagem. Hoje, sempre nulo.
-   */
-  pricing: MessagePricing | null;
   /**
    * O id da mensagem no próprio WhatsApp.
    */
@@ -699,10 +555,6 @@ export type TextMessageOutput = {
    * recebida.
    */
   status: MessageStatus;
-  /**
-   * Reservado para os motivos de falha. Hoje, sempre vazio.
-   */
-  errors: Array<MessageError>;
   context: MessageContext | null;
   /**
    * Quem enviou a mensagem. Nulo nas mensagens enviadas pelo seu número.
@@ -712,14 +564,6 @@ export type TextMessageOutput = {
    * Os `wa_id` mencionados com @ no texto ou na legenda.
    */
   mentions: Array<string>;
-  /**
-   * Reservado para a campanha que enviou a mensagem. Hoje, sempre nulo.
-   */
-  broadcast: string | null;
-  /**
-   * Reservado para como a Meta cobra a mensagem. Hoje, sempre nulo.
-   */
-  pricing: MessagePricing | null;
   /**
    * O id da mensagem no próprio WhatsApp.
    */
@@ -778,10 +622,6 @@ export type MessageTemplateMessageInput = {
    * recebida.
    */
   status: MessageStatus;
-  /**
-   * Reservado para os motivos de falha. Hoje, sempre vazio.
-   */
-  errors: Array<MessageError>;
   context: MessageContext | null;
   /**
    * Quem enviou a mensagem. Nulo nas mensagens enviadas pelo seu número.
@@ -791,14 +631,6 @@ export type MessageTemplateMessageInput = {
    * Os `wa_id` mencionados com @ no texto ou na legenda.
    */
   mentions: Array<string>;
-  /**
-   * Reservado para a campanha que enviou a mensagem. Hoje, sempre nulo.
-   */
-  broadcast: string | null;
-  /**
-   * Reservado para como a Meta cobra a mensagem. Hoje, sempre nulo.
-   */
-  pricing: MessagePricing | null;
   /**
    * O id da mensagem no próprio WhatsApp.
    */
@@ -830,10 +662,6 @@ export type MessageStickerMessage = {
    * recebida.
    */
   status: MessageStatus;
-  /**
-   * Reservado para os motivos de falha. Hoje, sempre vazio.
-   */
-  errors: Array<MessageError>;
   context: MessageContext | null;
   /**
    * Quem enviou a mensagem. Nulo nas mensagens enviadas pelo seu número.
@@ -843,14 +671,6 @@ export type MessageStickerMessage = {
    * Os `wa_id` mencionados com @ no texto ou na legenda.
    */
   mentions: Array<string>;
-  /**
-   * Reservado para a campanha que enviou a mensagem. Hoje, sempre nulo.
-   */
-  broadcast: string | null;
-  /**
-   * Reservado para como a Meta cobra a mensagem. Hoje, sempre nulo.
-   */
-  pricing: MessagePricing | null;
   /**
    * O id da mensagem no próprio WhatsApp.
    */
@@ -889,10 +709,6 @@ export type MessageDocumentMessage = {
    * recebida.
    */
   status: MessageStatus;
-  /**
-   * Reservado para os motivos de falha. Hoje, sempre vazio.
-   */
-  errors: Array<MessageError>;
   context: MessageContext | null;
   /**
    * Quem enviou a mensagem. Nulo nas mensagens enviadas pelo seu número.
@@ -902,14 +718,6 @@ export type MessageDocumentMessage = {
    * Os `wa_id` mencionados com @ no texto ou na legenda.
    */
   mentions: Array<string>;
-  /**
-   * Reservado para a campanha que enviou a mensagem. Hoje, sempre nulo.
-   */
-  broadcast: string | null;
-  /**
-   * Reservado para como a Meta cobra a mensagem. Hoje, sempre nulo.
-   */
-  pricing: MessagePricing | null;
   /**
    * O id da mensagem no próprio WhatsApp.
    */
@@ -941,10 +749,6 @@ export type MessageAudioMessage = {
    * recebida.
    */
   status: MessageStatus;
-  /**
-   * Reservado para os motivos de falha. Hoje, sempre vazio.
-   */
-  errors: Array<MessageError>;
   context: MessageContext | null;
   /**
    * Quem enviou a mensagem. Nulo nas mensagens enviadas pelo seu número.
@@ -954,14 +758,6 @@ export type MessageAudioMessage = {
    * Os `wa_id` mencionados com @ no texto ou na legenda.
    */
   mentions: Array<string>;
-  /**
-   * Reservado para a campanha que enviou a mensagem. Hoje, sempre nulo.
-   */
-  broadcast: string | null;
-  /**
-   * Reservado para como a Meta cobra a mensagem. Hoje, sempre nulo.
-   */
-  pricing: MessagePricing | null;
   /**
    * O id da mensagem no próprio WhatsApp.
    */
@@ -1003,10 +799,6 @@ export type MessageVideoMessage = {
    * recebida.
    */
   status: MessageStatus;
-  /**
-   * Reservado para os motivos de falha. Hoje, sempre vazio.
-   */
-  errors: Array<MessageError>;
   context: MessageContext | null;
   /**
    * Quem enviou a mensagem. Nulo nas mensagens enviadas pelo seu número.
@@ -1016,14 +808,6 @@ export type MessageVideoMessage = {
    * Os `wa_id` mencionados com @ no texto ou na legenda.
    */
   mentions: Array<string>;
-  /**
-   * Reservado para a campanha que enviou a mensagem. Hoje, sempre nulo.
-   */
-  broadcast: string | null;
-  /**
-   * Reservado para como a Meta cobra a mensagem. Hoje, sempre nulo.
-   */
-  pricing: MessagePricing | null;
   /**
    * O id da mensagem no próprio WhatsApp.
    */
@@ -1065,10 +849,6 @@ export type MessageImageMessage = {
    * recebida.
    */
   status: MessageStatus;
-  /**
-   * Reservado para os motivos de falha. Hoje, sempre vazio.
-   */
-  errors: Array<MessageError>;
   context: MessageContext | null;
   /**
    * Quem enviou a mensagem. Nulo nas mensagens enviadas pelo seu número.
@@ -1078,14 +858,6 @@ export type MessageImageMessage = {
    * Os `wa_id` mencionados com @ no texto ou na legenda.
    */
   mentions: Array<string>;
-  /**
-   * Reservado para a campanha que enviou a mensagem. Hoje, sempre nulo.
-   */
-  broadcast: string | null;
-  /**
-   * Reservado para como a Meta cobra a mensagem. Hoje, sempre nulo.
-   */
-  pricing: MessagePricing | null;
   /**
    * O id da mensagem no próprio WhatsApp.
    */
@@ -1119,10 +891,6 @@ export type MessageTextMessage = {
    * recebida.
    */
   status: MessageStatus;
-  /**
-   * Reservado para os motivos de falha. Hoje, sempre vazio.
-   */
-  errors: Array<MessageError>;
   context: MessageContext | null;
   /**
    * Quem enviou a mensagem. Nulo nas mensagens enviadas pelo seu número.
@@ -1132,14 +900,6 @@ export type MessageTextMessage = {
    * Os `wa_id` mencionados com @ no texto ou na legenda.
    */
   mentions: Array<string>;
-  /**
-   * Reservado para a campanha que enviou a mensagem. Hoje, sempre nulo.
-   */
-  broadcast: string | null;
-  /**
-   * Reservado para como a Meta cobra a mensagem. Hoje, sempre nulo.
-   */
-  pricing: MessagePricing | null;
   /**
    * O id da mensagem no próprio WhatsApp.
    */
@@ -1206,12 +966,9 @@ export const UnsupportedMessage$inboundSchema: z.ZodMiniType<
       chat: types.string(),
       direction: MessageDirection$inboundSchema,
       status: MessageStatus$inboundSchema,
-      errors: z.array(MessageError$inboundSchema),
       context: types.nullable(MessageContext$inboundSchema),
       from: types.nullable(MessageSender$inboundSchema),
       mentions: z.array(types.string()),
-      broadcast: types.nullable(types.string()),
-      pricing: types.nullable(MessagePricing$inboundSchema),
       whatsapp_message_id: types.nullable(types.string()),
       created: types.number(),
     }),
@@ -1231,12 +988,9 @@ export type UnsupportedMessage$Outbound = {
   chat: string;
   direction: string;
   status: string;
-  errors: Array<MessageError$Outbound>;
   context: MessageContext$Outbound | null;
   from: MessageSender$Outbound | null;
   mentions: Array<string>;
-  broadcast: string | null;
-  pricing: MessagePricing$Outbound | null;
   whatsapp_message_id: string | null;
   created: number;
 };
@@ -1255,12 +1009,9 @@ export const UnsupportedMessage$outboundSchema: z.ZodMiniType<
       chat: z.string(),
       direction: MessageDirection$outboundSchema,
       status: MessageStatus$outboundSchema,
-      errors: z.array(MessageError$outboundSchema),
       context: z.nullable(MessageContext$outboundSchema),
       from: z.nullable(MessageSender$outboundSchema),
       mentions: z.array(z.string()),
-      broadcast: z.nullable(z.string()),
-      pricing: z.nullable(MessagePricing$outboundSchema),
       whatsappMessageId: z.nullable(z.string()),
       created: z.int(),
     }),
@@ -1326,12 +1077,9 @@ export const MessageTemplateMessage$inboundSchema: z.ZodMiniType<
       chat: types.string(),
       direction: MessageDirection$inboundSchema,
       status: MessageStatus$inboundSchema,
-      errors: z.array(MessageError$inboundSchema),
       context: types.nullable(MessageContext$inboundSchema),
       from: types.nullable(MessageSender$inboundSchema),
       mentions: z.array(types.string()),
-      broadcast: types.nullable(types.string()),
-      pricing: types.nullable(MessagePricing$inboundSchema),
       whatsapp_message_id: types.nullable(types.string()),
       created: types.number(),
     }),
@@ -1405,12 +1153,9 @@ export const MessagePollMessage$inboundSchema: z.ZodMiniType<
       chat: types.string(),
       direction: MessageDirection$inboundSchema,
       status: MessageStatus$inboundSchema,
-      errors: z.array(MessageError$inboundSchema),
       context: types.nullable(MessageContext$inboundSchema),
       from: types.nullable(MessageSender$inboundSchema),
       mentions: z.array(types.string()),
-      broadcast: types.nullable(types.string()),
-      pricing: types.nullable(MessagePricing$inboundSchema),
       whatsapp_message_id: types.nullable(types.string()),
       created: types.number(),
     }),
@@ -1430,12 +1175,9 @@ export type MessagePollMessage$Outbound = {
   chat: string;
   direction: string;
   status: string;
-  errors: Array<MessageError$Outbound>;
   context: MessageContext$Outbound | null;
   from: MessageSender$Outbound | null;
   mentions: Array<string>;
-  broadcast: string | null;
-  pricing: MessagePricing$Outbound | null;
   whatsapp_message_id: string | null;
   created: number;
 };
@@ -1454,12 +1196,9 @@ export const MessagePollMessage$outboundSchema: z.ZodMiniType<
       chat: z.string(),
       direction: MessageDirection$outboundSchema,
       status: MessageStatus$outboundSchema,
-      errors: z.array(MessageError$outboundSchema),
       context: z.nullable(MessageContext$outboundSchema),
       from: z.nullable(MessageSender$outboundSchema),
       mentions: z.array(z.string()),
-      broadcast: z.nullable(z.string()),
-      pricing: z.nullable(MessagePricing$outboundSchema),
       whatsappMessageId: z.nullable(z.string()),
       created: z.int(),
     }),
@@ -1558,12 +1297,9 @@ export const MessageReactionMessage$inboundSchema: z.ZodMiniType<
       chat: types.string(),
       direction: MessageDirection$inboundSchema,
       status: MessageStatus$inboundSchema,
-      errors: z.array(MessageError$inboundSchema),
       context: types.nullable(MessageContext$inboundSchema),
       from: types.nullable(MessageSender$inboundSchema),
       mentions: z.array(types.string()),
-      broadcast: types.nullable(types.string()),
-      pricing: types.nullable(MessagePricing$inboundSchema),
       whatsapp_message_id: types.nullable(types.string()),
       created: types.number(),
     }),
@@ -1583,12 +1319,9 @@ export type MessageReactionMessage$Outbound = {
   chat: string;
   direction: string;
   status: string;
-  errors: Array<MessageError$Outbound>;
   context: MessageContext$Outbound | null;
   from: MessageSender$Outbound | null;
   mentions: Array<string>;
-  broadcast: string | null;
-  pricing: MessagePricing$Outbound | null;
   whatsapp_message_id: string | null;
   created: number;
 };
@@ -1607,12 +1340,9 @@ export const MessageReactionMessage$outboundSchema: z.ZodMiniType<
       chat: z.string(),
       direction: MessageDirection$outboundSchema,
       status: MessageStatus$outboundSchema,
-      errors: z.array(MessageError$outboundSchema),
       context: z.nullable(MessageContext$outboundSchema),
       from: z.nullable(MessageSender$outboundSchema),
       mentions: z.array(z.string()),
-      broadcast: z.nullable(z.string()),
-      pricing: z.nullable(MessagePricing$outboundSchema),
       whatsappMessageId: z.nullable(z.string()),
       created: z.int(),
     }),
@@ -1739,42 +1469,38 @@ export function phoneFromJSON(
 }
 
 /** @internal */
-export const MessageContact$inboundSchema: z.ZodMiniType<
-  MessageContact,
-  unknown
-> = /* @__PURE__ */ lazySchema$(() =>
-  z.object({
-    name: z.lazy(() => Name$inboundSchema),
-    phones: z.array(z.lazy(() => Phone$inboundSchema)),
-  })
-);
+export const Contact$inboundSchema: z.ZodMiniType<Contact, unknown> =
+  /* @__PURE__ */ lazySchema$(() =>
+    z.object({
+      name: z.lazy(() => Name$inboundSchema),
+      phones: z.array(z.lazy(() => Phone$inboundSchema)),
+    })
+  );
 /** @internal */
-export type MessageContact$Outbound = {
+export type Contact$Outbound = {
   name: Name$Outbound;
   phones: Array<Phone$Outbound>;
 };
 
 /** @internal */
-export const MessageContact$outboundSchema: z.ZodMiniType<
-  MessageContact$Outbound,
-  MessageContact
-> = /* @__PURE__ */ lazySchema$(() =>
-  z.object({
-    name: z.lazy(() => Name$outboundSchema),
-    phones: z.array(z.lazy(() => Phone$outboundSchema)),
-  })
-);
+export const Contact$outboundSchema: z.ZodMiniType<Contact$Outbound, Contact> =
+  /* @__PURE__ */ lazySchema$(() =>
+    z.object({
+      name: z.lazy(() => Name$outboundSchema),
+      phones: z.array(z.lazy(() => Phone$outboundSchema)),
+    })
+  );
 
-export function messageContactToJSON(messageContact: MessageContact): string {
-  return JSON.stringify(MessageContact$outboundSchema.parse(messageContact));
+export function contactToJSON(contact: Contact): string {
+  return JSON.stringify(Contact$outboundSchema.parse(contact));
 }
-export function messageContactFromJSON(
+export function contactFromJSON(
   jsonString: string,
-): SafeParseResult<MessageContact, SDKValidationError> {
+): SafeParseResult<Contact, SDKValidationError> {
   return safeParse(
     jsonString,
-    (x) => MessageContact$inboundSchema.parse(JSON.parse(x)),
-    `Failed to parse 'MessageContact' from JSON`,
+    (x) => Contact$inboundSchema.parse(JSON.parse(x)),
+    `Failed to parse 'Contact' from JSON`,
   );
 }
 
@@ -1786,18 +1512,15 @@ export const ContactsMessage$inboundSchema: z.ZodMiniType<
   z.pipe(
     z.object({
       type: types.literal("contacts"),
-      contacts: z.array(z.lazy(() => MessageContact$inboundSchema)),
+      contacts: z.array(z.lazy(() => Contact$inboundSchema)),
       id: types.string(),
       object: types.literal("message"),
       chat: types.string(),
       direction: MessageDirection$inboundSchema,
       status: MessageStatus$inboundSchema,
-      errors: z.array(MessageError$inboundSchema),
       context: types.nullable(MessageContext$inboundSchema),
       from: types.nullable(MessageSender$inboundSchema),
       mentions: z.array(types.string()),
-      broadcast: types.nullable(types.string()),
-      pricing: types.nullable(MessagePricing$inboundSchema),
       whatsapp_message_id: types.nullable(types.string()),
       created: types.number(),
     }),
@@ -1811,18 +1534,15 @@ export const ContactsMessage$inboundSchema: z.ZodMiniType<
 /** @internal */
 export type ContactsMessage$Outbound = {
   type: "contacts";
-  contacts: Array<MessageContact$Outbound>;
+  contacts: Array<Contact$Outbound>;
   id: string;
   object: "message";
   chat: string;
   direction: string;
   status: string;
-  errors: Array<MessageError$Outbound>;
   context: MessageContext$Outbound | null;
   from: MessageSender$Outbound | null;
   mentions: Array<string>;
-  broadcast: string | null;
-  pricing: MessagePricing$Outbound | null;
   whatsapp_message_id: string | null;
   created: number;
 };
@@ -1835,18 +1555,15 @@ export const ContactsMessage$outboundSchema: z.ZodMiniType<
   z.pipe(
     z.object({
       type: z.literal("contacts"),
-      contacts: z.array(z.lazy(() => MessageContact$outboundSchema)),
+      contacts: z.array(z.lazy(() => Contact$outboundSchema)),
       id: z.string(),
       object: z.literal("message"),
       chat: z.string(),
       direction: MessageDirection$outboundSchema,
       status: MessageStatus$outboundSchema,
-      errors: z.array(MessageError$outboundSchema),
       context: z.nullable(MessageContext$outboundSchema),
       from: z.nullable(MessageSender$outboundSchema),
       mentions: z.array(z.string()),
-      broadcast: z.nullable(z.string()),
-      pricing: z.nullable(MessagePricing$outboundSchema),
       whatsappMessageId: z.nullable(z.string()),
       created: z.int(),
     }),
@@ -1935,12 +1652,9 @@ export const MessageLocationMessage$inboundSchema: z.ZodMiniType<
       chat: types.string(),
       direction: MessageDirection$inboundSchema,
       status: MessageStatus$inboundSchema,
-      errors: z.array(MessageError$inboundSchema),
       context: types.nullable(MessageContext$inboundSchema),
       from: types.nullable(MessageSender$inboundSchema),
       mentions: z.array(types.string()),
-      broadcast: types.nullable(types.string()),
-      pricing: types.nullable(MessagePricing$inboundSchema),
       whatsapp_message_id: types.nullable(types.string()),
       created: types.number(),
     }),
@@ -1960,12 +1674,9 @@ export type MessageLocationMessage$Outbound = {
   chat: string;
   direction: string;
   status: string;
-  errors: Array<MessageError$Outbound>;
   context: MessageContext$Outbound | null;
   from: MessageSender$Outbound | null;
   mentions: Array<string>;
-  broadcast: string | null;
-  pricing: MessagePricing$Outbound | null;
   whatsapp_message_id: string | null;
   created: number;
 };
@@ -1984,12 +1695,9 @@ export const MessageLocationMessage$outboundSchema: z.ZodMiniType<
       chat: z.string(),
       direction: MessageDirection$outboundSchema,
       status: MessageStatus$outboundSchema,
-      errors: z.array(MessageError$outboundSchema),
       context: z.nullable(MessageContext$outboundSchema),
       from: z.nullable(MessageSender$outboundSchema),
       mentions: z.array(z.string()),
-      broadcast: z.nullable(z.string()),
-      pricing: z.nullable(MessagePricing$outboundSchema),
       whatsappMessageId: z.nullable(z.string()),
       created: z.int(),
     }),
@@ -2032,12 +1740,9 @@ export const StickerMessageOutput$inboundSchema: z.ZodMiniType<
       chat: types.string(),
       direction: MessageDirection$inboundSchema,
       status: MessageStatus$inboundSchema,
-      errors: z.array(MessageError$inboundSchema),
       context: types.nullable(MessageContext$inboundSchema),
       from: types.nullable(MessageSender$inboundSchema),
       mentions: z.array(types.string()),
-      broadcast: types.nullable(types.string()),
-      pricing: types.nullable(MessagePricing$inboundSchema),
       whatsapp_message_id: types.nullable(types.string()),
       created: types.number(),
     }),
@@ -2095,12 +1800,9 @@ export const DocumentMessageOutput$inboundSchema: z.ZodMiniType<
       chat: types.string(),
       direction: MessageDirection$inboundSchema,
       status: MessageStatus$inboundSchema,
-      errors: z.array(MessageError$inboundSchema),
       context: types.nullable(MessageContext$inboundSchema),
       from: types.nullable(MessageSender$inboundSchema),
       mentions: z.array(types.string()),
-      broadcast: types.nullable(types.string()),
-      pricing: types.nullable(MessagePricing$inboundSchema),
       whatsapp_message_id: types.nullable(types.string()),
       created: types.number(),
     }),
@@ -2136,12 +1838,9 @@ export const AudioMessageOutput$inboundSchema: z.ZodMiniType<
       chat: types.string(),
       direction: MessageDirection$inboundSchema,
       status: MessageStatus$inboundSchema,
-      errors: z.array(MessageError$inboundSchema),
       context: types.nullable(MessageContext$inboundSchema),
       from: types.nullable(MessageSender$inboundSchema),
       mentions: z.array(types.string()),
-      broadcast: types.nullable(types.string()),
-      pricing: types.nullable(MessagePricing$inboundSchema),
       whatsapp_message_id: types.nullable(types.string()),
       created: types.number(),
     }),
@@ -2196,12 +1895,9 @@ export const VideoMessageOutput$inboundSchema: z.ZodMiniType<
       chat: types.string(),
       direction: MessageDirection$inboundSchema,
       status: MessageStatus$inboundSchema,
-      errors: z.array(MessageError$inboundSchema),
       context: types.nullable(MessageContext$inboundSchema),
       from: types.nullable(MessageSender$inboundSchema),
       mentions: z.array(types.string()),
-      broadcast: types.nullable(types.string()),
-      pricing: types.nullable(MessagePricing$inboundSchema),
       whatsapp_message_id: types.nullable(types.string()),
       created: types.number(),
     }),
@@ -2256,12 +1952,9 @@ export const ImageMessageOutput$inboundSchema: z.ZodMiniType<
       chat: types.string(),
       direction: MessageDirection$inboundSchema,
       status: MessageStatus$inboundSchema,
-      errors: z.array(MessageError$inboundSchema),
       context: types.nullable(MessageContext$inboundSchema),
       from: types.nullable(MessageSender$inboundSchema),
       mentions: z.array(types.string()),
-      broadcast: types.nullable(types.string()),
-      pricing: types.nullable(MessagePricing$inboundSchema),
       whatsapp_message_id: types.nullable(types.string()),
       created: types.number(),
     }),
@@ -2315,12 +2008,9 @@ export const TextMessageOutput$inboundSchema: z.ZodMiniType<
       chat: types.string(),
       direction: MessageDirection$inboundSchema,
       status: MessageStatus$inboundSchema,
-      errors: z.array(MessageError$inboundSchema),
       context: types.nullable(MessageContext$inboundSchema),
       from: types.nullable(MessageSender$inboundSchema),
       mentions: z.array(types.string()),
-      broadcast: types.nullable(types.string()),
-      pricing: types.nullable(MessagePricing$inboundSchema),
       whatsapp_message_id: types.nullable(types.string()),
       created: types.number(),
     }),
@@ -2431,12 +2121,9 @@ export const MessageTemplateMessageInput$inboundSchema: z.ZodMiniType<
       chat: types.string(),
       direction: MessageDirection$inboundSchema,
       status: MessageStatus$inboundSchema,
-      errors: z.array(MessageError$inboundSchema),
       context: types.nullable(MessageContext$inboundSchema),
       from: types.nullable(MessageSender$inboundSchema),
       mentions: z.array(types.string()),
-      broadcast: types.nullable(types.string()),
-      pricing: types.nullable(MessagePricing$inboundSchema),
       whatsapp_message_id: types.nullable(types.string()),
       created: types.number(),
     }),
@@ -2456,12 +2143,9 @@ export type MessageTemplateMessageInput$Outbound = {
   chat: string;
   direction: string;
   status: string;
-  errors: Array<MessageError$Outbound>;
   context: MessageContext$Outbound | null;
   from: MessageSender$Outbound | null;
   mentions: Array<string>;
-  broadcast: string | null;
-  pricing: MessagePricing$Outbound | null;
   whatsapp_message_id: string | null;
   created: number;
 };
@@ -2480,12 +2164,9 @@ export const MessageTemplateMessageInput$outboundSchema: z.ZodMiniType<
       chat: z.string(),
       direction: MessageDirection$outboundSchema,
       status: MessageStatus$outboundSchema,
-      errors: z.array(MessageError$outboundSchema),
       context: z.nullable(MessageContext$outboundSchema),
       from: z.nullable(MessageSender$outboundSchema),
       mentions: z.array(z.string()),
-      broadcast: z.nullable(z.string()),
-      pricing: z.nullable(MessagePricing$outboundSchema),
       whatsappMessageId: z.nullable(z.string()),
       created: z.int(),
     }),
@@ -2530,12 +2211,9 @@ export const MessageStickerMessage$inboundSchema: z.ZodMiniType<
       chat: types.string(),
       direction: MessageDirection$inboundSchema,
       status: MessageStatus$inboundSchema,
-      errors: z.array(MessageError$inboundSchema),
       context: types.nullable(MessageContext$inboundSchema),
       from: types.nullable(MessageSender$inboundSchema),
       mentions: z.array(types.string()),
-      broadcast: types.nullable(types.string()),
-      pricing: types.nullable(MessagePricing$inboundSchema),
       whatsapp_message_id: types.nullable(types.string()),
       created: types.number(),
     }),
@@ -2555,12 +2233,9 @@ export type MessageStickerMessage$Outbound = {
   chat: string;
   direction: string;
   status: string;
-  errors: Array<MessageError$Outbound>;
   context: MessageContext$Outbound | null;
   from: MessageSender$Outbound | null;
   mentions: Array<string>;
-  broadcast: string | null;
-  pricing: MessagePricing$Outbound | null;
   whatsapp_message_id: string | null;
   created: number;
 };
@@ -2579,12 +2254,9 @@ export const MessageStickerMessage$outboundSchema: z.ZodMiniType<
       chat: z.string(),
       direction: MessageDirection$outboundSchema,
       status: MessageStatus$outboundSchema,
-      errors: z.array(MessageError$outboundSchema),
       context: z.nullable(MessageContext$outboundSchema),
       from: z.nullable(MessageSender$outboundSchema),
       mentions: z.array(z.string()),
-      broadcast: z.nullable(z.string()),
-      pricing: z.nullable(MessagePricing$outboundSchema),
       whatsappMessageId: z.nullable(z.string()),
       created: z.int(),
     }),
@@ -2675,12 +2347,9 @@ export const MessageDocumentMessage$inboundSchema: z.ZodMiniType<
       chat: types.string(),
       direction: MessageDirection$inboundSchema,
       status: MessageStatus$inboundSchema,
-      errors: z.array(MessageError$inboundSchema),
       context: types.nullable(MessageContext$inboundSchema),
       from: types.nullable(MessageSender$inboundSchema),
       mentions: z.array(types.string()),
-      broadcast: types.nullable(types.string()),
-      pricing: types.nullable(MessagePricing$inboundSchema),
       whatsapp_message_id: types.nullable(types.string()),
       created: types.number(),
     }),
@@ -2700,12 +2369,9 @@ export type MessageDocumentMessage$Outbound = {
   chat: string;
   direction: string;
   status: string;
-  errors: Array<MessageError$Outbound>;
   context: MessageContext$Outbound | null;
   from: MessageSender$Outbound | null;
   mentions: Array<string>;
-  broadcast: string | null;
-  pricing: MessagePricing$Outbound | null;
   whatsapp_message_id: string | null;
   created: number;
 };
@@ -2724,12 +2390,9 @@ export const MessageDocumentMessage$outboundSchema: z.ZodMiniType<
       chat: z.string(),
       direction: MessageDirection$outboundSchema,
       status: MessageStatus$outboundSchema,
-      errors: z.array(MessageError$outboundSchema),
       context: z.nullable(MessageContext$outboundSchema),
       from: z.nullable(MessageSender$outboundSchema),
       mentions: z.array(z.string()),
-      broadcast: z.nullable(z.string()),
-      pricing: z.nullable(MessagePricing$outboundSchema),
       whatsappMessageId: z.nullable(z.string()),
       created: z.int(),
     }),
@@ -2772,12 +2435,9 @@ export const MessageAudioMessage$inboundSchema: z.ZodMiniType<
       chat: types.string(),
       direction: MessageDirection$inboundSchema,
       status: MessageStatus$inboundSchema,
-      errors: z.array(MessageError$inboundSchema),
       context: types.nullable(MessageContext$inboundSchema),
       from: types.nullable(MessageSender$inboundSchema),
       mentions: z.array(types.string()),
-      broadcast: types.nullable(types.string()),
-      pricing: types.nullable(MessagePricing$inboundSchema),
       whatsapp_message_id: types.nullable(types.string()),
       created: types.number(),
     }),
@@ -2797,12 +2457,9 @@ export type MessageAudioMessage$Outbound = {
   chat: string;
   direction: string;
   status: string;
-  errors: Array<MessageError$Outbound>;
   context: MessageContext$Outbound | null;
   from: MessageSender$Outbound | null;
   mentions: Array<string>;
-  broadcast: string | null;
-  pricing: MessagePricing$Outbound | null;
   whatsapp_message_id: string | null;
   created: number;
 };
@@ -2821,12 +2478,9 @@ export const MessageAudioMessage$outboundSchema: z.ZodMiniType<
       chat: z.string(),
       direction: MessageDirection$outboundSchema,
       status: MessageStatus$outboundSchema,
-      errors: z.array(MessageError$outboundSchema),
       context: z.nullable(MessageContext$outboundSchema),
       from: z.nullable(MessageSender$outboundSchema),
       mentions: z.array(z.string()),
-      broadcast: z.nullable(z.string()),
-      pricing: z.nullable(MessagePricing$outboundSchema),
       whatsappMessageId: z.nullable(z.string()),
       created: z.int(),
     }),
@@ -2927,12 +2581,9 @@ export const MessageVideoMessage$inboundSchema: z.ZodMiniType<
       chat: types.string(),
       direction: MessageDirection$inboundSchema,
       status: MessageStatus$inboundSchema,
-      errors: z.array(MessageError$inboundSchema),
       context: types.nullable(MessageContext$inboundSchema),
       from: types.nullable(MessageSender$inboundSchema),
       mentions: z.array(types.string()),
-      broadcast: types.nullable(types.string()),
-      pricing: types.nullable(MessagePricing$inboundSchema),
       whatsapp_message_id: types.nullable(types.string()),
       created: types.number(),
     }),
@@ -2952,12 +2603,9 @@ export type MessageVideoMessage$Outbound = {
   chat: string;
   direction: string;
   status: string;
-  errors: Array<MessageError$Outbound>;
   context: MessageContext$Outbound | null;
   from: MessageSender$Outbound | null;
   mentions: Array<string>;
-  broadcast: string | null;
-  pricing: MessagePricing$Outbound | null;
   whatsapp_message_id: string | null;
   created: number;
 };
@@ -2976,12 +2624,9 @@ export const MessageVideoMessage$outboundSchema: z.ZodMiniType<
       chat: z.string(),
       direction: MessageDirection$outboundSchema,
       status: MessageStatus$outboundSchema,
-      errors: z.array(MessageError$outboundSchema),
       context: z.nullable(MessageContext$outboundSchema),
       from: z.nullable(MessageSender$outboundSchema),
       mentions: z.array(z.string()),
-      broadcast: z.nullable(z.string()),
-      pricing: z.nullable(MessagePricing$outboundSchema),
       whatsappMessageId: z.nullable(z.string()),
       created: z.int(),
     }),
@@ -3082,12 +2727,9 @@ export const MessageImageMessage$inboundSchema: z.ZodMiniType<
       chat: types.string(),
       direction: MessageDirection$inboundSchema,
       status: MessageStatus$inboundSchema,
-      errors: z.array(MessageError$inboundSchema),
       context: types.nullable(MessageContext$inboundSchema),
       from: types.nullable(MessageSender$inboundSchema),
       mentions: z.array(types.string()),
-      broadcast: types.nullable(types.string()),
-      pricing: types.nullable(MessagePricing$inboundSchema),
       whatsapp_message_id: types.nullable(types.string()),
       created: types.number(),
     }),
@@ -3107,12 +2749,9 @@ export type MessageImageMessage$Outbound = {
   chat: string;
   direction: string;
   status: string;
-  errors: Array<MessageError$Outbound>;
   context: MessageContext$Outbound | null;
   from: MessageSender$Outbound | null;
   mentions: Array<string>;
-  broadcast: string | null;
-  pricing: MessagePricing$Outbound | null;
   whatsapp_message_id: string | null;
   created: number;
 };
@@ -3131,12 +2770,9 @@ export const MessageImageMessage$outboundSchema: z.ZodMiniType<
       chat: z.string(),
       direction: MessageDirection$outboundSchema,
       status: MessageStatus$outboundSchema,
-      errors: z.array(MessageError$outboundSchema),
       context: z.nullable(MessageContext$outboundSchema),
       from: z.nullable(MessageSender$outboundSchema),
       mentions: z.array(z.string()),
-      broadcast: z.nullable(z.string()),
-      pricing: z.nullable(MessagePricing$outboundSchema),
       whatsappMessageId: z.nullable(z.string()),
       created: z.int(),
     }),
@@ -3231,12 +2867,9 @@ export const MessageTextMessage$inboundSchema: z.ZodMiniType<
       chat: types.string(),
       direction: MessageDirection$inboundSchema,
       status: MessageStatus$inboundSchema,
-      errors: z.array(MessageError$inboundSchema),
       context: types.nullable(MessageContext$inboundSchema),
       from: types.nullable(MessageSender$inboundSchema),
       mentions: z.array(types.string()),
-      broadcast: types.nullable(types.string()),
-      pricing: types.nullable(MessagePricing$inboundSchema),
       whatsapp_message_id: types.nullable(types.string()),
       created: types.number(),
     }),
@@ -3256,12 +2889,9 @@ export type MessageTextMessage$Outbound = {
   chat: string;
   direction: string;
   status: string;
-  errors: Array<MessageError$Outbound>;
   context: MessageContext$Outbound | null;
   from: MessageSender$Outbound | null;
   mentions: Array<string>;
-  broadcast: string | null;
-  pricing: MessagePricing$Outbound | null;
   whatsapp_message_id: string | null;
   created: number;
 };
@@ -3280,12 +2910,9 @@ export const MessageTextMessage$outboundSchema: z.ZodMiniType<
       chat: z.string(),
       direction: MessageDirection$outboundSchema,
       status: MessageStatus$outboundSchema,
-      errors: z.array(MessageError$outboundSchema),
       context: z.nullable(MessageContext$outboundSchema),
       from: z.nullable(MessageSender$outboundSchema),
       mentions: z.array(z.string()),
-      broadcast: z.nullable(z.string()),
-      pricing: z.nullable(MessagePricing$outboundSchema),
       whatsappMessageId: z.nullable(z.string()),
       created: z.int(),
     }),

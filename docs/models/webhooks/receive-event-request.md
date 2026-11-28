@@ -12,21 +12,17 @@ let value: ReceiveEventRequest = {
     id: "evt_5Tq0",
     object: "event",
     type: "message.received",
-    phoneNumber: "1-290-279-5896",
+    phoneNumber: "1-309-207-9589",
     apiVersion: "2026-10-11",
     data: {
       object: {
-        type: "reaction",
-        reaction: {
-          messageId: "<id>",
-          emoji: "<value>",
-        },
+        type: "unsupported",
+        unsupported: {},
         id: "msg_3EB0C431C26A1916E2",
         object: "message",
         chat: "<value>",
-        direction: "outbound",
-        status: "received",
-        errors: [],
+        direction: "inbound",
+        status: "sent",
         context: {
           messageId: "<id>",
         },
@@ -38,11 +34,6 @@ let value: ReceiveEventRequest = {
           "<value 1>",
           "<value 2>",
         ],
-        broadcast: null,
-        pricing: {
-          billable: true,
-          category: "marketing",
-        },
         whatsappMessageId: "<id>",
         created: 1760190012,
       },

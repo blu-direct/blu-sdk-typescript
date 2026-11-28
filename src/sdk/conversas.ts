@@ -4,13 +4,9 @@
  * SPDX-License-Identifier: AGPL-3.0-only
  */
 
-import { conversasCancelScheduledMessage } from "../funcs/conversas-cancel-scheduled-message.js";
 import { conversasCreateChat } from "../funcs/conversas-create-chat.js";
-import { conversasDeleteMemory } from "../funcs/conversas-delete-memory.js";
 import { conversasGetChat } from "../funcs/conversas-get-chat.js";
 import { conversasListChats } from "../funcs/conversas-list-chats.js";
-import { conversasListMemories } from "../funcs/conversas-list-memories.js";
-import { conversasListScheduledMessages } from "../funcs/conversas-list-scheduled-messages.js";
 import { conversasUpdateChat } from "../funcs/conversas-update-chat.js";
 import { ClientSDK, RequestOptions } from "../lib/sdks.js";
 import * as operations from "../models/operations/index.js";
@@ -96,79 +92,6 @@ export class Conversas extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.UpdateChatResponse> {
     return unwrapAsync(conversasUpdateChat(
-      this,
-      request,
-      options,
-    ));
-  }
-
-  /**
-   * Listar as memórias de uma conversa
-   *
-   * @remarks
-   * Permissão: `inbox:read`.
-   *
-   * O que o agente de IA guardou sobre o contato desta conversa. A lista vem completa, sem paginação.
-   */
-  async listMemories(
-    request: operations.ListMemoriesRequest,
-    options?: RequestOptions,
-  ): Promise<operations.ListMemoriesResponse> {
-    return unwrapAsync(conversasListMemories(
-      this,
-      request,
-      options,
-    ));
-  }
-
-  /**
-   * Excluir uma memória
-   *
-   * @remarks
-   * Permissão: `inbox:write`.
-   */
-  async deleteMemory(
-    request: operations.DeleteMemoryRequest,
-    options?: RequestOptions,
-  ): Promise<operations.DeleteMemoryResponse | undefined> {
-    return unwrapAsync(conversasDeleteMemory(
-      this,
-      request,
-      options,
-    ));
-  }
-
-  /**
-   * Listar as mensagens agendadas de uma conversa
-   *
-   * @remarks
-   * Permissão: `inbox:read`.
-   *
-   * As mensagens que o agente de IA agendou para enviar nesta conversa e
-   * ainda não enviou. A lista vem completa, sem paginação.
-   */
-  async listScheduledMessages(
-    request: operations.ListScheduledMessagesRequest,
-    options?: RequestOptions,
-  ): Promise<operations.ListScheduledMessagesResponse> {
-    return unwrapAsync(conversasListScheduledMessages(
-      this,
-      request,
-      options,
-    ));
-  }
-
-  /**
-   * Cancelar uma mensagem agendada
-   *
-   * @remarks
-   * Permissão: `inbox:write`.
-   */
-  async cancelScheduledMessage(
-    request: operations.CancelScheduledMessageRequest,
-    options?: RequestOptions,
-  ): Promise<operations.CancelScheduledMessageResponse | undefined> {
-    return unwrapAsync(conversasCancelScheduledMessage(
       this,
       request,
       options,

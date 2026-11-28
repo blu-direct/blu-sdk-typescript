@@ -45,42 +45,6 @@ const numerosGetPhoneNumber =
       })).then((module) => module.numerosGetPhoneNumber(...args).$inspect()),
     )) as typeof import("../funcs/numeros-get-phone-number.js").numerosGetPhoneNumber;
 
-let numerosUpdatePhoneNumber$module:
-  | Promise<typeof import("../funcs/numeros-update-phone-number.js")>
-  | undefined;
-const numerosUpdatePhoneNumber =
-  ((
-    ...args: Parameters<
-      typeof import("../funcs/numeros-update-phone-number.js").numerosUpdatePhoneNumber
-    >
-  ) =>
-    new APIPromise(
-      (numerosUpdatePhoneNumber$module ??= import(
-        "../funcs/numeros-update-phone-number.js"
-      ).catch((error: unknown) => {
-        numerosUpdatePhoneNumber$module = undefined;
-        throw error;
-      })).then((module) => module.numerosUpdatePhoneNumber(...args).$inspect()),
-    )) as typeof import("../funcs/numeros-update-phone-number.js").numerosUpdatePhoneNumber;
-
-let numerosGetCampaignRisk$module:
-  | Promise<typeof import("../funcs/numeros-get-campaign-risk.js")>
-  | undefined;
-const numerosGetCampaignRisk =
-  ((
-    ...args: Parameters<
-      typeof import("../funcs/numeros-get-campaign-risk.js").numerosGetCampaignRisk
-    >
-  ) =>
-    new APIPromise(
-      (numerosGetCampaignRisk$module ??= import(
-        "../funcs/numeros-get-campaign-risk.js"
-      ).catch((error: unknown) => {
-        numerosGetCampaignRisk$module = undefined;
-        throw error;
-      })).then((module) => module.numerosGetCampaignRisk(...args).$inspect()),
-    )) as typeof import("../funcs/numeros-get-campaign-risk.js").numerosGetCampaignRisk;
-
 export class Numeros extends ClientSDK {
   /**
    * Listar números
@@ -112,48 +76,6 @@ export class Numeros extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.GetPhoneNumberResponse> {
     return unwrapAsync(numerosGetPhoneNumber(
-      this,
-      request,
-      options,
-    ));
-  }
-
-  /**
-   * Atualizar um número
-   *
-   * @remarks
-   * Permissão: `phone_numbers:write`.
-   *
-   * Um número que passa a ter um agente ou um fluxo ocupa uma vaga do seu
-   * plano, como no painel. Trocar o agente de um número que já tem um não
-   * ocupa outra vaga.
-   */
-  async updatePhoneNumber(
-    request: operations.UpdatePhoneNumberRequest,
-    options?: RequestOptions,
-  ): Promise<operations.UpdatePhoneNumberResponse> {
-    return unwrapAsync(numerosUpdatePhoneNumber(
-      this,
-      request,
-      options,
-    ));
-  }
-
-  /**
-   * Estimar o risco de uma campanha
-   *
-   * @remarks
-   * Permissão: `phone_numbers:read`.
-   *
-   * A chance de uma campanha por QR code com `recipients` destinatários
-   * fazer o WhatsApp desconectar o número, como o painel mostra antes de
-   * iniciar uma campanha.
-   */
-  async getCampaignRisk(
-    request: operations.GetCampaignRiskRequest,
-    options?: RequestOptions,
-  ): Promise<operations.GetCampaignRiskResponse> {
-    return unwrapAsync(numerosGetCampaignRisk(
       this,
       request,
       options,

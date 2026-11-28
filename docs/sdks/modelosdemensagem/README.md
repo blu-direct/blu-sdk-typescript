@@ -8,7 +8,6 @@ Mensagens aprovadas pela Meta, da conta do WhatsApp Business de um número `clou
 
 * [listMessageTemplates](#listmessagetemplates) - Listar os modelos de mensagem de um número
 * [createMessageTemplate](#createmessagetemplate) - Criar um modelo de mensagem
-* [syncMessageTemplates](#syncmessagetemplates) - Sincronizar os modelos com a Meta
 * [getMessageTemplate](#getmessagetemplate) - Consultar um modelo de mensagem
 * [deleteMessageTemplate](#deletemessagetemplate) - Excluir um modelo de mensagem
 
@@ -178,84 +177,6 @@ run();
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
 | errors.ErrorResponse | 409, 422, 4XX        | application/json     |
-| errors.ErrorResponse | 5XX                  | application/json     |
-
-## syncMessageTemplates
-
-Permissão: `campaigns:write`.
-
-Atualiza os modelos da conta do WhatsApp Business do número com a Meta,
-trazendo os criados fora do blü.
-
-
-### Example Usage
-
-<!-- UsageSnippet language="typescript" operationID="syncMessageTemplates" method="post" path="/v1/phone_numbers/{phone_number}/message_templates/sync" -->
-```typescript
-import { Blu } from "@blu-direct/sdk";
-
-const blu = new Blu({
-  secretKey: "<YOUR_BEARER_TOKEN_HERE>",
-});
-
-async function run() {
-  const result = await blu.modelosDeMensagem.syncMessageTemplates({
-    phoneNumber: "pn_8f3aK1",
-  });
-
-  console.log(result);
-}
-
-run();
-```
-
-### Standalone function
-
-The standalone function version of this method:
-
-```typescript
-import { BluCore } from "@blu-direct/sdk/core.js";
-import { modelosDeMensagemSyncMessageTemplates } from "@blu-direct/sdk/funcs/modelos-de-mensagem-sync-message-templates.js";
-
-// Use `BluCore` for best tree-shaking performance.
-// You can create one instance of it to use across an application.
-const blu = new BluCore({
-  secretKey: "<YOUR_BEARER_TOKEN_HERE>",
-});
-
-async function run() {
-  const res = await modelosDeMensagemSyncMessageTemplates(blu, {
-    phoneNumber: "pn_8f3aK1",
-  });
-  if (res.ok) {
-    const { value: result } = res;
-    console.log(result);
-  } else {
-    console.log("modelosDeMensagemSyncMessageTemplates failed:", res.error);
-  }
-}
-
-run();
-```
-
-### Parameters
-
-| Parameter                                                                                                                                                                      | Type                                                                                                                                                                           | Required                                                                                                                                                                       | Description                                                                                                                                                                    |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `request`                                                                                                                                                                      | [operations.SyncMessageTemplatesRequest](../../models/operations/sync-message-templates-request.md)                                                                            | :heavy_check_mark:                                                                                                                                                             | The request object to use for the request.                                                                                                                                     |
-| `options`                                                                                                                                                                      | RequestOptions                                                                                                                                                                 | :heavy_minus_sign:                                                                                                                                                             | Used to set various options for making HTTP requests.                                                                                                                          |
-| `options.fetchOptions`                                                                                                                                                         | [RequestInit](https://developer.mozilla.org/en-US/docs/Web/API/Request/Request#options)                                                                                        | :heavy_minus_sign:                                                                                                                                                             | Options that are passed to the underlying HTTP request. This can be used to inject extra headers for examples. All `Request` options, except `method` and `body`, are allowed. |
-| `options.retries`                                                                                                                                                              | [RetryConfig](../../lib/utils/retryconfig.md)                                                                                                                                  | :heavy_minus_sign:                                                                                                                                                             | Enables retrying HTTP requests under certain failure conditions.                                                                                                               |
-
-### Response
-
-**Promise\<[operations.SyncMessageTemplatesResponse](../../models/operations/sync-message-templates-response.md)\>**
-
-### Errors
-
-| Error Type           | Status Code          | Content Type         |
-| -------------------- | -------------------- | -------------------- |
-| errors.ErrorResponse | 422, 4XX             | application/json     |
 | errors.ErrorResponse | 5XX                  | application/json     |
 
 ## getMessageTemplate

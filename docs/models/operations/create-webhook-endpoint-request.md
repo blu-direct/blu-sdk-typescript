@@ -10,7 +10,7 @@ let value: CreateWebhookEndpointRequest = {
   body: {
     url: "https://example.com/blu/webhooks",
     enabledEvents: [
-      "broadcast.completed",
+      "message.received",
     ],
   },
 };

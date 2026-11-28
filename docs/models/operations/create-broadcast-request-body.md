@@ -9,7 +9,7 @@ let value: CreateBroadcastRequestBody = {
   template: "<value>",
   recipients: [
     {
-      phone: "(980) 907-6818",
+      phone: "288-290-7681 x828",
     },
   ],
 };
@@ -17,7 +17,7 @@ let value: CreateBroadcastRequestBody = {
 
 ## Fields
 
-| Field                                                       | Type                                                        | Required                                                    | Description                                                 |
-| ----------------------------------------------------------- | ----------------------------------------------------------- | ----------------------------------------------------------- | ----------------------------------------------------------- |
-| `template`                                                  | *string*                                                    | :heavy_check_mark:                                          | Um modelo aprovado da conta do WhatsApp Business do número. |
-| `recipients`                                                | *models.BroadcastRecipientsParamsUnion*[]                   | :heavy_check_mark:                                          | Os destinatários. Um número não pode se repetir.            |
+| Field                                                                             | Type                                                                              | Required                                                                          | Description                                                                       |
+| --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- |
+| `template`                                                                        | *string*                                                                          | :heavy_check_mark:                                                                | Um modelo aprovado da conta do WhatsApp Business do número.                       |
+| `recipients`                                                                      | [models.BroadcastRecipientsParams](../../models/broadcast-recipients-params.md)[] | :heavy_check_mark:                                                                | Os destinatários. Um número não pode se repetir.                                  |

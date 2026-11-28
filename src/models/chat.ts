@@ -35,10 +35,6 @@ export type Chat = {
    * O nome do contato, o nome de perfil no WhatsApp ou o assunto do grupo.
    */
   name: string | null;
-  /**
-   * Reservado para o contato deste `wa_id`. Hoje, sempre nulo.
-   */
-  contact: string | null;
   lastMessageAt: number | null;
   /**
    * Até quando a equipe leu a conversa.
@@ -77,7 +73,6 @@ export const Chat$inboundSchema: z.ZodMiniType<Chat, unknown> =
         wa_id: types.string(),
         type: ChatType$inboundSchema,
         name: types.nullable(types.string()),
-        contact: types.nullable(types.string()),
         last_message_at: types.nullable(types.number()),
         last_read_at: types.nullable(types.number()),
         ai_paused: types.boolean(),

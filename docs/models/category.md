@@ -1,11 +1,11 @@
-# MessageTemplateCategory
+# Category
 
 ## Example Usage
 
 ```typescript
-import { MessageTemplateCategory } from "@blu-direct/sdk/models";
+import { Category } from "@blu-direct/sdk/models";
 
-let value: MessageTemplateCategory = "authentication";
+let value: Category = "authentication";
 
 // Open enum: unrecognized values are captured as Unrecognized<string>
 ```

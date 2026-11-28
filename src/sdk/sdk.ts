@@ -10,14 +10,10 @@ import * as webhooks from "../models/webhooks/index.js";
 import { unwrapAsync } from "../types/fp.js";
 import { Agentes } from "./agentes.js";
 import { Campanhas } from "./campanhas.js";
-import { CamposPersonalizados } from "./campos-personalizados.js";
-import { Cards } from "./cards.js";
 import { Conta } from "./conta.js";
-import { Contatos } from "./contatos.js";
 import { Conversas } from "./conversas.js";
 import { Custos } from "./custos.js";
 import { EndpointsDeWebhook } from "./endpoints-de-webhook.js";
-import { Funis } from "./funis.js";
 import { Mensagens } from "./mensagens.js";
 import { Midia } from "./midia.js";
 import { ModelosDeMensagem } from "./modelos-de-mensagem.js";
@@ -47,28 +43,6 @@ export class Blu extends ClientSDK {
   private _midia?: Midia;
   get midia(): Midia {
     return (this._midia ??= new Midia(this._options));
-  }
-
-  private _contatos?: Contatos;
-  get contatos(): Contatos {
-    return (this._contatos ??= new Contatos(this._options));
-  }
-
-  private _camposPersonalizados?: CamposPersonalizados;
-  get camposPersonalizados(): CamposPersonalizados {
-    return (this._camposPersonalizados ??= new CamposPersonalizados(
-      this._options,
-    ));
-  }
-
-  private _funis?: Funis;
-  get funis(): Funis {
-    return (this._funis ??= new Funis(this._options));
-  }
-
-  private _cards?: Cards;
-  get cards(): Cards {
-    return (this._cards ??= new Cards(this._options));
   }
 
   private _agentes?: Agentes;

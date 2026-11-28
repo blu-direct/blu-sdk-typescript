@@ -9,7 +9,6 @@ Mensagens enviadas e recebidas em uma conversa.
 * [listMessages](#listmessages) - Listar as mensagens de uma conversa
 * [sendMessage](#sendmessage) - Enviar uma mensagem
 * [getMessage](#getmessage) - Consultar uma mensagem
-* [deleteMessage](#deletemessage) - Apagar uma mensagem para todos
 
 ## listMessages
 
@@ -396,84 +395,4 @@ run();
 | Error Type           | Status Code          | Content Type         |
 | -------------------- | -------------------- | -------------------- |
 | errors.ErrorResponse | 4XX                  | application/json     |
-| errors.ErrorResponse | 5XX                  | application/json     |
-
-## deleteMessage
-
-Permissão: `inbox:write`.
-
-Apaga uma mensagem enviada pelo seu número para todos na conversa, como no
-WhatsApp. Apagar uma mensagem que já foi apagada também devolve `204`.
-
-
-### Example Usage
-
-<!-- UsageSnippet language="typescript" operationID="deleteMessage" method="delete" path="/v1/chats/{chat}/messages/{message}" -->
-```typescript
-import { Blu } from "@blu-direct/sdk";
-
-const blu = new Blu({
-  secretKey: "<YOUR_BEARER_TOKEN_HERE>",
-});
-
-async function run() {
-  const result = await blu.mensagens.deleteMessage({
-    chat: "chat_Q8x2",
-    message: "msg_3EB0C431C26A1916E2",
-  });
-
-  console.log(result);
-}
-
-run();
-```
-
-### Standalone function
-
-The standalone function version of this method:
-
-```typescript
-import { BluCore } from "@blu-direct/sdk/core.js";
-import { mensagensDeleteMessage } from "@blu-direct/sdk/funcs/mensagens-delete-message.js";
-
-// Use `BluCore` for best tree-shaking performance.
-// You can create one instance of it to use across an application.
-const blu = new BluCore({
-  secretKey: "<YOUR_BEARER_TOKEN_HERE>",
-});
-
-async function run() {
-  const res = await mensagensDeleteMessage(blu, {
-    chat: "chat_Q8x2",
-    message: "msg_3EB0C431C26A1916E2",
-  });
-  if (res.ok) {
-    const { value: result } = res;
-    console.log(result);
-  } else {
-    console.log("mensagensDeleteMessage failed:", res.error);
-  }
-}
-
-run();
-```
-
-### Parameters
-
-| Parameter                                                                                                                                                                      | Type                                                                                                                                                                           | Required                                                                                                                                                                       | Description                                                                                                                                                                    |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| `request`                                                                                                                                                                      | [operations.DeleteMessageRequest](../../models/operations/delete-message-request.md)                                                                                           | :heavy_check_mark:                                                                                                                                                             | The request object to use for the request.                                                                                                                                     |
-| `options`                                                                                                                                                                      | RequestOptions                                                                                                                                                                 | :heavy_minus_sign:                                                                                                                                                             | Used to set various options for making HTTP requests.                                                                                                                          |
-| `options.fetchOptions`                                                                                                                                                         | [RequestInit](https://developer.mozilla.org/en-US/docs/Web/API/Request/Request#options)                                                                                        | :heavy_minus_sign:                                                                                                                                                             | Options that are passed to the underlying HTTP request. This can be used to inject extra headers for examples. All `Request` options, except `method` and `body`, are allowed. |
-| `options.retries`                                                                                                                                                              | [RetryConfig](../../lib/utils/retryconfig.md)                                                                                                                                  | :heavy_minus_sign:                                                                                                                                                             | Enables retrying HTTP requests under certain failure conditions.                                                                                                               |
-
-### Response
-
-**Promise\<[operations.DeleteMessageResponse](../../models/operations/delete-message-response.md)\>**
-
-### Errors
-
-| Error Type           | Status Code          | Content Type         |
-| -------------------- | -------------------- | -------------------- |
-| errors.ErrorResponse | 422, 4XX             | application/json     |
 | errors.ErrorResponse | 5XX                  | application/json     |

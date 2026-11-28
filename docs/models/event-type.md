@@ -1,18 +1,13 @@
 # EventType
 
-- `message.received`: chegou uma mensagem. `data.object` é a mensagem.
-
-Também podem ser assinados, mas ainda não são enviados:
-`message.updated`, `phone_number.connected`,
-`phone_number.disconnected`, `broadcast.completed` e `broadcast.failed`.
-
+`message.received`: chegou uma mensagem. `data.object` é a mensagem.
 
 ## Example Usage
 
 ```typescript
 import { EventType } from "@blu-direct/sdk/models";
 
-let value: EventType = "phone_number.connected";
+let value: EventType = "message.received";
 
 // Open enum: unrecognized values are captured as Unrecognized<string>
 ```
@@ -20,5 +15,5 @@ let value: EventType = "phone_number.connected";
 ## Values
 
 ```typescript
-"message.received" | "message.updated" | "phone_number.connected" | "phone_number.disconnected" | "broadcast.completed" | "broadcast.failed" | Unrecognized<string>
+"message.received" | Unrecognized<string>
 ```

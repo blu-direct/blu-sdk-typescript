@@ -4,7 +4,6 @@
  * SPDX-License-Identifier: AGPL-3.0-only
  */
 
-import { mensagensDeleteMessage } from "../funcs/mensagens-delete-message.js";
 import { mensagensGetMessage } from "../funcs/mensagens-get-message.js";
 import { mensagensListMessages } from "../funcs/mensagens-list-messages.js";
 import { mensagensSendMessage } from "../funcs/mensagens-send-message.js";
@@ -67,26 +66,6 @@ export class Mensagens extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.GetMessageResponse> {
     return unwrapAsync(mensagensGetMessage(
-      this,
-      request,
-      options,
-    ));
-  }
-
-  /**
-   * Apagar uma mensagem para todos
-   *
-   * @remarks
-   * Permissão: `inbox:write`.
-   *
-   * Apaga uma mensagem enviada pelo seu número para todos na conversa, como no
-   * WhatsApp. Apagar uma mensagem que já foi apagada também devolve `204`.
-   */
-  async deleteMessage(
-    request: operations.DeleteMessageRequest,
-    options?: RequestOptions,
-  ): Promise<operations.DeleteMessageResponse | undefined> {
-    return unwrapAsync(mensagensDeleteMessage(
       this,
       request,
       options,

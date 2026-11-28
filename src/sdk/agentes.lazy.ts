@@ -26,23 +26,6 @@ const agentesListAgents =
         })).then((module) => module.agentesListAgents(...args).$inspect()),
     )) as typeof import("../funcs/agentes-list-agents.js").agentesListAgents;
 
-let agentesCreateAgent$module:
-  | Promise<typeof import("../funcs/agentes-create-agent.js")>
-  | undefined;
-const agentesCreateAgent =
-  ((
-    ...args: Parameters<
-      typeof import("../funcs/agentes-create-agent.js").agentesCreateAgent
-    >
-  ) =>
-    new APIPromise(
-      (agentesCreateAgent$module ??= import("../funcs/agentes-create-agent.js")
-        .catch((error: unknown) => {
-          agentesCreateAgent$module = undefined;
-          throw error;
-        })).then((module) => module.agentesCreateAgent(...args).$inspect()),
-    )) as typeof import("../funcs/agentes-create-agent.js").agentesCreateAgent;
-
 let agentesGetAgent$module:
   | Promise<typeof import("../funcs/agentes-get-agent.js")>
   | undefined;
@@ -78,61 +61,6 @@ const agentesUpdateAgent =
         })).then((module) => module.agentesUpdateAgent(...args).$inspect()),
     )) as typeof import("../funcs/agentes-update-agent.js").agentesUpdateAgent;
 
-let agentesDeleteAgent$module:
-  | Promise<typeof import("../funcs/agentes-delete-agent.js")>
-  | undefined;
-const agentesDeleteAgent =
-  ((
-    ...args: Parameters<
-      typeof import("../funcs/agentes-delete-agent.js").agentesDeleteAgent
-    >
-  ) =>
-    new APIPromise(
-      (agentesDeleteAgent$module ??= import("../funcs/agentes-delete-agent.js")
-        .catch((error: unknown) => {
-          agentesDeleteAgent$module = undefined;
-          throw error;
-        })).then((module) => module.agentesDeleteAgent(...args).$inspect()),
-    )) as typeof import("../funcs/agentes-delete-agent.js").agentesDeleteAgent;
-
-let agentesSimulateAgent$module:
-  | Promise<typeof import("../funcs/agentes-simulate-agent.js")>
-  | undefined;
-const agentesSimulateAgent =
-  ((
-    ...args: Parameters<
-      typeof import("../funcs/agentes-simulate-agent.js").agentesSimulateAgent
-    >
-  ) =>
-    new APIPromise(
-      (agentesSimulateAgent$module ??= import(
-        "../funcs/agentes-simulate-agent.js"
-      ).catch((error: unknown) => {
-        agentesSimulateAgent$module = undefined;
-        throw error;
-      })).then((module) => module.agentesSimulateAgent(...args).$inspect()),
-    )) as typeof import("../funcs/agentes-simulate-agent.js").agentesSimulateAgent;
-
-let agentesSuggestAgentInstructions$module:
-  | Promise<typeof import("../funcs/agentes-suggest-agent-instructions.js")>
-  | undefined;
-const agentesSuggestAgentInstructions =
-  ((
-    ...args: Parameters<
-      typeof import("../funcs/agentes-suggest-agent-instructions.js").agentesSuggestAgentInstructions
-    >
-  ) =>
-    new APIPromise(
-      (agentesSuggestAgentInstructions$module ??= import(
-        "../funcs/agentes-suggest-agent-instructions.js"
-      ).catch((error: unknown) => {
-        agentesSuggestAgentInstructions$module = undefined;
-        throw error;
-      })).then((module) =>
-        module.agentesSuggestAgentInstructions(...args).$inspect()
-      ),
-    )) as typeof import("../funcs/agentes-suggest-agent-instructions.js").agentesSuggestAgentInstructions;
-
 export class Agentes extends ClientSDK {
   /**
    * Listar agentes
@@ -147,26 +75,6 @@ export class Agentes extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.ListAgentsResponse> {
     return unwrapAsync(agentesListAgents(
-      this,
-      request,
-      options,
-    ));
-  }
-
-  /**
-   * Criar um agente
-   *
-   * @remarks
-   * Permissão: `agents:write`.
-   *
-   * Para o agente responder às conversas de um número, atualize o número com
-   * `agent`.
-   */
-  async createAgent(
-    request: operations.CreateAgentRequest,
-    options?: RequestOptions,
-  ): Promise<operations.CreateAgentResponse> {
-    return unwrapAsync(agentesCreateAgent(
       this,
       request,
       options,
@@ -203,67 +111,6 @@ export class Agentes extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.UpdateAgentResponse> {
     return unwrapAsync(agentesUpdateAgent(
-      this,
-      request,
-      options,
-    ));
-  }
-
-  /**
-   * Excluir um agente
-   *
-   * @remarks
-   * Permissão: `agents:write`.
-   *
-   * Os números que usavam o agente ficam sem agente.
-   */
-  async deleteAgent(
-    request: operations.DeleteAgentRequest,
-    options?: RequestOptions,
-  ): Promise<operations.DeleteAgentResponse | undefined> {
-    return unwrapAsync(agentesDeleteAgent(
-      this,
-      request,
-      options,
-    ));
-  }
-
-  /**
-   * Simular um agente
-   *
-   * @remarks
-   * Permissão: `agents:read`.
-   *
-   * A próxima resposta do agente a uma conversa, como ele responderia no
-   * WhatsApp, sem enviar nem salvar nada. Os campos de configuração enviados
-   * substituem os salvos, para testar mudanças antes de salvá-las.
-   */
-  async simulateAgent(
-    request: operations.SimulateAgentRequest,
-    options?: RequestOptions,
-  ): Promise<operations.SimulateAgentResponse> {
-    return unwrapAsync(agentesSimulateAgent(
-      this,
-      request,
-      options,
-    ));
-  }
-
-  /**
-   * Sugerir instruções
-   *
-   * @remarks
-   * Permissão: `agents:read`.
-   *
-   * Tópicos para acrescentar às instruções salvas do agente, a partir do que
-   * os contatos de todos os números da conta perguntam nas conversas
-   * recentes. Nada é salvo.
-   */
-  async suggestAgentInstructions(
-    request: operations.SuggestAgentInstructionsRequest,
-    options?: RequestOptions,
-  ): Promise<operations.SuggestAgentInstructionsResponse> {
-    return unwrapAsync(agentesSuggestAgentInstructions(
       this,
       request,
       options,

@@ -6,7 +6,10 @@
 import { CreateChatResponse } from "@blu-direct/sdk/models/operations";
 
 let value: CreateChatResponse = {
-  headers: {},
+  headers: {
+    "key": [],
+    "key1": [],
+  },
   result: {
     id: "chat_Q8x2",
     object: "chat",
@@ -14,11 +17,10 @@ let value: CreateChatResponse = {
     waId: "5511988887777",
     type: "group",
     name: "<value>",
-    contact: "<value>",
-    lastMessageAt: 955349,
-    lastReadAt: 805563,
+    lastMessageAt: 329698,
+    lastReadAt: 947846,
     aiPaused: false,
-    serviceWindowExpiresAt: 684366,
+    serviceWindowExpiresAt: 479788,
     created: 1760190012,
   },
 };

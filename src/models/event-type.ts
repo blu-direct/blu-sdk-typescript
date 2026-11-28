@@ -10,30 +10,13 @@ import * as openEnums from "../types/enums.js";
 import { OpenEnum } from "../types/enums.js";
 
 /**
- * - `message.received`: chegou uma mensagem. `data.object` é a mensagem.
- *
- * @remarks
- *
- * Também podem ser assinados, mas ainda não são enviados:
- * `message.updated`, `phone_number.connected`,
- * `phone_number.disconnected`, `broadcast.completed` e `broadcast.failed`.
+ * `message.received`: chegou uma mensagem. `data.object` é a mensagem.
  */
 export const EventType = {
   MessageReceived: "message.received",
-  MessageUpdated: "message.updated",
-  PhoneNumberConnected: "phone_number.connected",
-  PhoneNumberDisconnected: "phone_number.disconnected",
-  BroadcastCompleted: "broadcast.completed",
-  BroadcastFailed: "broadcast.failed",
 } as const;
 /**
- * - `message.received`: chegou uma mensagem. `data.object` é a mensagem.
- *
- * @remarks
- *
- * Também podem ser assinados, mas ainda não são enviados:
- * `message.updated`, `phone_number.connected`,
- * `phone_number.disconnected`, `broadcast.completed` e `broadcast.failed`.
+ * `message.received`: chegou uma mensagem. `data.object` é a mensagem.
  */
 export type EventType = OpenEnum<typeof EventType>;
 

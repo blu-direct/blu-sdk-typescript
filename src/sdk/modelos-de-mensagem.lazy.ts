@@ -53,28 +53,6 @@ const modelosDeMensagemCreateMessageTemplate =
       ),
     )) as typeof import("../funcs/modelos-de-mensagem-create-message-template.js").modelosDeMensagemCreateMessageTemplate;
 
-let modelosDeMensagemSyncMessageTemplates$module:
-  | Promise<
-    typeof import("../funcs/modelos-de-mensagem-sync-message-templates.js")
-  >
-  | undefined;
-const modelosDeMensagemSyncMessageTemplates =
-  ((
-    ...args: Parameters<
-      typeof import("../funcs/modelos-de-mensagem-sync-message-templates.js").modelosDeMensagemSyncMessageTemplates
-    >
-  ) =>
-    new APIPromise(
-      (modelosDeMensagemSyncMessageTemplates$module ??= import(
-        "../funcs/modelos-de-mensagem-sync-message-templates.js"
-      ).catch((error: unknown) => {
-        modelosDeMensagemSyncMessageTemplates$module = undefined;
-        throw error;
-      })).then((module) =>
-        module.modelosDeMensagemSyncMessageTemplates(...args).$inspect()
-      ),
-    )) as typeof import("../funcs/modelos-de-mensagem-sync-message-templates.js").modelosDeMensagemSyncMessageTemplates;
-
 let modelosDeMensagemGetMessageTemplate$module:
   | Promise<
     typeof import("../funcs/modelos-de-mensagem-get-message-template.js")
@@ -156,26 +134,6 @@ export class ModelosDeMensagem extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.CreateMessageTemplateResponse> {
     return unwrapAsync(modelosDeMensagemCreateMessageTemplate(
-      this,
-      request,
-      options,
-    ));
-  }
-
-  /**
-   * Sincronizar os modelos com a Meta
-   *
-   * @remarks
-   * Permissão: `campaigns:write`.
-   *
-   * Atualiza os modelos da conta do WhatsApp Business do número com a Meta,
-   * trazendo os criados fora do blü.
-   */
-  async syncMessageTemplates(
-    request: operations.SyncMessageTemplatesRequest,
-    options?: RequestOptions,
-  ): Promise<operations.SyncMessageTemplatesResponse> {
-    return unwrapAsync(modelosDeMensagemSyncMessageTemplates(
       this,
       request,
       options,

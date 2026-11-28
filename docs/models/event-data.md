@@ -16,26 +16,14 @@ let value: EventData = {
     chat: "<value>",
     direction: "inbound",
     status: "sent",
-    errors: [
-      {
-        code: "<value>",
-        message: "<value>",
-      },
-    ],
     context: {
       messageId: "<id>",
     },
-    from: null,
-    mentions: [
-      "<value 1>",
-      "<value 2>",
-      "<value 3>",
-    ],
-    broadcast: "<value>",
-    pricing: {
-      billable: true,
-      category: "marketing",
+    from: {
+      waId: "5511988887777",
+      name: "<value>",
     },
+    mentions: [],
     whatsappMessageId: "<id>",
     created: 1760190012,
   },

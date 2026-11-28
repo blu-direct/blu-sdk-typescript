@@ -32,7 +32,7 @@ export type UpdateBroadcastRequestBody = {
   /**
    * Os destinatários. Um número não pode se repetir.
    */
-  recipients?: Array<models.BroadcastRecipientsParamsUnion> | undefined;
+  recipients?: Array<models.BroadcastRecipientsParams> | undefined;
   status?: UpdateBroadcastStatus | undefined;
   /**
    * Confirma que os destinatários aceitaram receber estas mensagens.
@@ -58,9 +58,7 @@ export const UpdateBroadcastStatus$outboundSchema: z.ZodMiniEnum<
 /** @internal */
 export type UpdateBroadcastRequestBody$Outbound = {
   template?: string | undefined;
-  recipients?:
-    | Array<models.BroadcastRecipientsParamsUnion$Outbound>
-    | undefined;
+  recipients?: Array<models.BroadcastRecipientsParams$Outbound> | undefined;
   status?: string | undefined;
   consent_confirmed?: boolean | undefined;
 };
@@ -74,7 +72,7 @@ export const UpdateBroadcastRequestBody$outboundSchema: z.ZodMiniType<
     z.object({
       template: z.optional(z.string()),
       recipients: z.optional(
-        z.array(models.BroadcastRecipientsParamsUnion$outboundSchema),
+        z.array(models.BroadcastRecipientsParams$outboundSchema),
       ),
       status: z.optional(UpdateBroadcastStatus$outboundSchema),
       consentConfirmed: z.optional(z.boolean()),

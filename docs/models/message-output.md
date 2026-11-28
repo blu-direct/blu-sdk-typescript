@@ -18,20 +18,11 @@ const value: models.TextMessageOutput = {
   chat: "<value>",
   direction: "outbound",
   status: "sent",
-  errors: [],
-  context: null,
-  from: {
-    waId: "5511988887777",
-    name: "<value>",
+  context: {
+    messageId: "<id>",
   },
-  mentions: [
-    "<value 1>",
-  ],
-  broadcast: "<value>",
-  pricing: {
-    billable: true,
-    category: "marketing",
-  },
+  from: null,
+  mentions: [],
   whatsappMessageId: "<id>",
   created: 1760190012,
 };
@@ -48,27 +39,14 @@ const value: models.ImageMessageOutput = {
   chat: "<value>",
   direction: "inbound",
   status: "accepted",
-  errors: [
-    {
-      code: "<value>",
-      message: "<value>",
-    },
-  ],
-  context: null,
-  from: {
-    waId: "5511988887777",
-    name: "<value>",
+  context: {
+    messageId: "<id>",
   },
+  from: null,
   mentions: [
     "<value 1>",
     "<value 2>",
-    "<value 3>",
   ],
-  broadcast: "<value>",
-  pricing: {
-    billable: true,
-    category: "marketing",
-  },
   whatsappMessageId: "<id>",
   created: 1760190012,
 };
@@ -85,21 +63,14 @@ const value: models.VideoMessageOutput = {
   chat: "<value>",
   direction: "inbound",
   status: "accepted",
-  errors: [],
   context: {
     messageId: "<id>",
   },
-  from: null,
-  mentions: [
-    "<value 1>",
-    "<value 2>",
-    "<value 3>",
-  ],
-  broadcast: "<value>",
-  pricing: {
-    billable: true,
-    category: "marketing",
+  from: {
+    waId: "5511988887777",
+    name: "<value>",
   },
+  mentions: [],
   whatsappMessageId: "<id>",
   created: 1760190012,
 };
@@ -116,12 +87,6 @@ const value: models.AudioMessageOutput = {
   chat: "<value>",
   direction: "outbound",
   status: "sent",
-  errors: [
-    {
-      code: "<value>",
-      message: "<value>",
-    },
-  ],
   context: {
     messageId: "<id>",
   },
@@ -132,12 +97,8 @@ const value: models.AudioMessageOutput = {
   mentions: [
     "<value 1>",
     "<value 2>",
+    "<value 3>",
   ],
-  broadcast: "<value>",
-  pricing: {
-    billable: true,
-    category: "marketing",
-  },
   whatsappMessageId: "<id>",
   created: 1760190012,
 };
@@ -154,22 +115,15 @@ const value: models.DocumentMessageOutput = {
   chat: "<value>",
   direction: "outbound",
   status: "received",
-  errors: [],
-  context: {
-    messageId: "<id>",
-  },
+  context: null,
   from: {
     waId: "5511988887777",
     name: "<value>",
   },
   mentions: [
     "<value 1>",
+    "<value 2>",
   ],
-  broadcast: "<value>",
-  pricing: {
-    billable: true,
-    category: "marketing",
-  },
   whatsappMessageId: "<id>",
   created: 1760190012,
 };
@@ -186,7 +140,6 @@ const value: models.StickerMessageOutput = {
   chat: "<value>",
   direction: "inbound",
   status: "accepted",
-  errors: [],
   context: {
     messageId: "<id>",
   },
@@ -196,12 +149,8 @@ const value: models.StickerMessageOutput = {
   },
   mentions: [
     "<value 1>",
+    "<value 2>",
   ],
-  broadcast: "<value>",
-  pricing: {
-    billable: true,
-    category: "marketing",
-  },
   whatsappMessageId: "<id>",
   created: 1760190012,
 };
@@ -221,12 +170,6 @@ const value: models.MessageLocationMessage = {
   chat: "<value>",
   direction: "inbound",
   status: "accepted",
-  errors: [
-    {
-      code: "<value>",
-      message: "<value>",
-    },
-  ],
   context: {
     messageId: "<id>",
   },
@@ -234,13 +177,7 @@ const value: models.MessageLocationMessage = {
     waId: "5511988887777",
     name: "<value>",
   },
-  mentions: [
-    "<value 1>",
-    "<value 2>",
-    "<value 3>",
-  ],
-  broadcast: null,
-  pricing: null,
+  mentions: [],
   whatsappMessageId: "<id>",
   created: 1760190012,
 };
@@ -257,22 +194,14 @@ const value: models.ContactsMessage = {
   chat: "<value>",
   direction: "outbound",
   status: "received",
-  errors: [
-    {
-      code: "<value>",
-      message: "<value>",
-    },
-  ],
   context: {
     messageId: "<id>",
   },
-  from: null,
-  mentions: [],
-  broadcast: "<value>",
-  pricing: {
-    billable: true,
-    category: "marketing",
+  from: {
+    waId: "5511988887777",
+    name: "<value>",
   },
+  mentions: [],
   whatsappMessageId: "<id>",
   created: 1760190012,
 };
@@ -292,7 +221,6 @@ const value: models.MessageReactionMessage = {
   chat: "<value>",
   direction: "outbound",
   status: "received",
-  errors: [],
   context: {
     messageId: "<id>",
   },
@@ -300,10 +228,11 @@ const value: models.MessageReactionMessage = {
     waId: "5511988887777",
     name: "<value>",
   },
-  mentions: [],
-  broadcast: "<value>",
-  pricing: null,
-  whatsappMessageId: null,
+  mentions: [
+    "<value 1>",
+    "<value 2>",
+  ],
+  whatsappMessageId: "<id>",
   created: 1760190012,
 };
 ```
@@ -315,18 +244,13 @@ const value: models.MessagePollMessage = {
   type: "poll",
   poll: {
     name: "<value>",
-    options: [
-      "<value 1>",
-      "<value 2>",
-      "<value 3>",
-    ],
+    options: [],
   },
   id: "msg_3EB0C431C26A1916E2",
   object: "message",
   chat: "<value>",
   direction: "inbound",
   status: "accepted",
-  errors: [],
   context: {
     messageId: "<id>",
   },
@@ -337,12 +261,7 @@ const value: models.MessagePollMessage = {
   mentions: [
     "<value 1>",
   ],
-  broadcast: null,
-  pricing: {
-    billable: true,
-    category: "marketing",
-  },
-  whatsappMessageId: "<id>",
+  whatsappMessageId: null,
   created: 1760190012,
 };
 ```
@@ -361,24 +280,15 @@ const value: models.MessageTemplateMessage = {
   chat: "<value>",
   direction: "outbound",
   status: "received",
-  errors: [
-    {
-      code: "<value>",
-      message: "<value>",
-    },
+  context: {
+    messageId: "<id>",
+  },
+  from: null,
+  mentions: [
+    "<value 1>",
+    "<value 2>",
   ],
-  context: null,
-  from: {
-    waId: "5511988887777",
-    name: "<value>",
-  },
-  mentions: [],
-  broadcast: "<value>",
-  pricing: {
-    billable: true,
-    category: "marketing",
-  },
-  whatsappMessageId: "<id>",
+  whatsappMessageId: null,
   created: 1760190012,
 };
 ```
@@ -394,7 +304,6 @@ const value: models.UnsupportedMessage = {
   chat: "<value>",
   direction: "outbound",
   status: "accepted",
-  errors: [],
   context: {
     messageId: "<id>",
   },
@@ -402,13 +311,12 @@ const value: models.UnsupportedMessage = {
     waId: "5511988887777",
     name: "<value>",
   },
-  mentions: [],
-  broadcast: "<value>",
-  pricing: {
-    billable: true,
-    category: "marketing",
-  },
-  whatsappMessageId: "<id>",
+  mentions: [
+    "<value 1>",
+    "<value 2>",
+    "<value 3>",
+  ],
+  whatsappMessageId: null,
   created: 1760190012,
 };
 ```

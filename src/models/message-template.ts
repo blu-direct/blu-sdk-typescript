@@ -13,12 +13,12 @@ import { Result as SafeParseResult } from "../types/fp.js";
 import * as types from "../types/primitives.js";
 import { SDKValidationError } from "./errors/sdk-validation-error.js";
 
-export const MessageTemplateCategory = {
+export const Category = {
   Marketing: "marketing",
   Utility: "utility",
   Authentication: "authentication",
 } as const;
-export type MessageTemplateCategory = OpenEnum<typeof MessageTemplateCategory>;
+export type Category = OpenEnum<typeof Category>;
 
 /**
  * O status da análise da Meta. Só modelos `approved` podem ser enviados.
@@ -70,7 +70,7 @@ export type MessageTemplate = {
    */
   metaName: string | null;
   language: string | null;
-  category: MessageTemplateCategory | null;
+  category: Category | null;
   /**
    * O status da análise da Meta. Só modelos `approved` podem ser enviados.
    */
@@ -113,12 +113,8 @@ export type MessageTemplate = {
 };
 
 /** @internal */
-export const MessageTemplateCategory$inboundSchema: z.ZodMiniType<
-  MessageTemplateCategory,
-  unknown
-> = /* @__PURE__ */ lazySchema$(() =>
-  openEnums.inboundSchema(MessageTemplateCategory)
-);
+export const Category$inboundSchema: z.ZodMiniType<Category, unknown> =
+  /* @__PURE__ */ lazySchema$(() => openEnums.inboundSchema(Category));
 
 /** @internal */
 export const MessageTemplateStatus$inboundSchema: z.ZodMiniType<
@@ -175,7 +171,7 @@ export const MessageTemplate$inboundSchema: z.ZodMiniType<
       name: types.string(),
       meta_name: types.nullable(types.string()),
       language: types.nullable(types.string()),
-      category: types.nullable(MessageTemplateCategory$inboundSchema),
+      category: types.nullable(Category$inboundSchema),
       status: types.nullable(MessageTemplateStatus$inboundSchema),
       quality: types.nullable(types.string()),
       rejected_reason: types.nullable(types.string()),
