@@ -34,9 +34,10 @@ export class Custos extends ClientSDK {
    * @remarks
    * Permissão: `campaigns:read`.
    *
-   * O que a Meta cobrou por dia, número e categoria de preço, como a página
-   * de custos do painel. Uma chave restrita a alguns números, ou o filtro
-   * `phone_number`, vê só as cobranças desses números.
+   * O custo na Meta por dia, número e categoria de preço, estimado pela tabela
+   * de preços da Meta, sem impostos, como a página de custos do painel. A
+   * cobrança oficial está no WhatsApp Manager. Uma chave restrita a alguns
+   * números, ou o filtro `phone_number`, vê só os custos desses números.
    */
   async getCosts(
     request: operations.GetCostsRequest,

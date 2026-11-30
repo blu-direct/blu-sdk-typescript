@@ -30,11 +30,11 @@ export type CostsData = {
    */
   category: string | null;
   /**
-   * Quantas mensagens foram cobradas.
+   * Quantas mensagens foram entregues. As gratuitas vêm em linhas com `cost` 0.
    */
   volume: number;
   /**
-   * O valor cobrado, na moeda da conta.
+   * O custo estimado pela tabela de preços da Meta, sem impostos, na moeda da conta.
    */
   cost: number;
 };

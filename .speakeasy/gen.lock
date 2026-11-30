@@ -1,7 +1,7 @@
 lockVersion: 2.0.0
 id: 80928c16-3a50-4d7c-a1eb-44bc9ceca463
 management:
-  docChecksum: f4fd75cd820c4ad63840ae3e5d983d1f
+  docChecksum: c80059cd734552f6c7eff2c8203fd06c
   docVersion: "2026-10-11"
   speakeasyVersion: internal
   generationVersion: internal
@@ -110,7 +110,7 @@ trackedFiles:
   docs/models/costs-account.md:
     last_write_checksum: sha1:d030a8a79a1f7f69e704efb5228699c079da74d0
   docs/models/costs-data.md:
-    last_write_checksum: sha1:871e8d23b40c878adffbcf74a06251be3a578738
+    last_write_checksum: sha1:58e833787c69cf97a1aae618e48c8ec913a7aecb
   docs/models/costs.md:
     last_write_checksum: sha1:9c97d60ad4c1726a879a5667c20107673ee3573c
   docs/models/document-message-output.md:
@@ -436,7 +436,7 @@ trackedFiles:
   docs/sdks/conversas/README.md:
     last_write_checksum: sha1:f00c3349cebfbf6cbb12875b6cc357e33a8b158a
   docs/sdks/custos/README.md:
-    last_write_checksum: sha1:5737f6f0c0ea1ccb98c3122059a58bafa2ddc4b2
+    last_write_checksum: sha1:bc72dcc1db2f34e4562eef69cd28d1136e16fcc2
   docs/sdks/endpointsdewebhook/README.md:
     last_write_checksum: sha1:4a7448280fa9719a7da7f4a6e09d26c1cce97714
   docs/sdks/mensagens/README.md:
@@ -488,7 +488,7 @@ trackedFiles:
   src/funcs/conversas-update-chat.ts:
     last_write_checksum: sha1:8fe2114b7354d47eebd1b503e9cda7a9a45e7042
   src/funcs/custos-get-costs.ts:
-    last_write_checksum: sha1:2f7cda2c3af310eaf9880ba1700f7c012fa3bd74
+    last_write_checksum: sha1:ad4aa248b4ba8c067b94b1f70b6d48da59051db4
   src/funcs/endpoints-de-webhook-create-webhook-endpoint.ts:
     last_write_checksum: sha1:2777877071800f5a88a8523fe6ba1c8f210c99ab
   src/funcs/endpoints-de-webhook-delete-webhook-endpoint.ts:
@@ -596,7 +596,7 @@ trackedFiles:
   src/models/chat.ts:
     last_write_checksum: sha1:80ef7c0cfe59171860ed5b34041469633f9e8606
   src/models/costs.ts:
-    last_write_checksum: sha1:e984ce9cda1fd207fbdb383823bfa3fcdab3a909
+    last_write_checksum: sha1:abe02ff89685e1507aac6ae2918d227a1cf30576
   src/models/enabled-events.ts:
     last_write_checksum: sha1:2d1e52137f599307870fc05d2334fc22f09eccab
   src/models/error.ts:
@@ -748,9 +748,9 @@ trackedFiles:
   src/sdk/conversas.ts:
     last_write_checksum: sha1:97a98d7c70cb371abbdc8aec1a39f8f24355b76b
   src/sdk/custos.lazy.ts:
-    last_write_checksum: sha1:b065ec9e7b702f19ed99dd190fd5f0a043052143
+    last_write_checksum: sha1:0332a8eedc7e6d9275667d90078cd19245e00fda
   src/sdk/custos.ts:
-    last_write_checksum: sha1:4c059746d218ed6afbc80f77fa1f315fda2a7e19
+    last_write_checksum: sha1:d767bbd9b3b47f6e5361e5fc0643e5cce013e3ba
   src/sdk/endpoints-de-webhook.lazy.ts:
     last_write_checksum: sha1:2b49dceae6030d14e09a00c4931ad8816f1bb4c0
   src/sdk/endpoints-de-webhook.ts:
