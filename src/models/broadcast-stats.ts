@@ -20,6 +20,10 @@ export type BroadcastStats = {
   delivered: number;
   read: number;
   /**
+   * Destinatários que enviaram uma mensagem nos 30 dias depois da campanha.
+   */
+  replied: number;
+  /**
    * Mensagens que falharam, incluindo `not_sent`.
    */
   failed: number;
@@ -44,6 +48,7 @@ export const BroadcastStats$inboundSchema: z.ZodMiniType<
       sent: types.number(),
       delivered: types.number(),
       read: types.number(),
+      replied: types.number(),
       failed: types.number(),
       not_sent: types.number(),
       skipped: types.number(),

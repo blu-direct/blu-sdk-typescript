@@ -1,7 +1,7 @@
 lockVersion: 2.0.0
 id: 80928c16-3a50-4d7c-a1eb-44bc9ceca463
 management:
-  docChecksum: c80059cd734552f6c7eff2c8203fd06c
+  docChecksum: 653d364357b92af361d68cf699f8ed31
   docVersion: "2026-10-11"
   speakeasyVersion: internal
   generationVersion: internal
@@ -74,7 +74,7 @@ trackedFiles:
   docs/models/audio-message-output.md:
     last_write_checksum: sha1:2879428923a45cb5881f7b1c0849cdbf4864f8ca
   docs/models/broadcast-list.md:
-    last_write_checksum: sha1:27572a6065822175ea5d6e48694a728774d28822
+    last_write_checksum: sha1:f8ccfb36939fce98e81f1522075858e0a441b4cf
   docs/models/broadcast-recipient-list.md:
     last_write_checksum: sha1:12fd02a086528b1a85b3075935d6bfb863132210
   docs/models/broadcast-recipient-status.md:
@@ -84,13 +84,13 @@ trackedFiles:
   docs/models/broadcast-recipients-params.md:
     last_write_checksum: sha1:7665c0b2efa2f7654adf54b062707f4e27e126a9
   docs/models/broadcast-stats.md:
-    last_write_checksum: sha1:7d38efbe4f0b4e0d6047143f83f9e61ece9f385a
+    last_write_checksum: sha1:41640bc05b12501c8505e93f6e9e85cd77120047
   docs/models/broadcast-status.md:
     last_write_checksum: sha1:e56190359eee2469164d4f1e6c79675e88fc5e52
   docs/models/broadcast-transport.md:
     last_write_checksum: sha1:e054c796d188effb3403b41b437db0347ecf4bfe
   docs/models/broadcast.md:
-    last_write_checksum: sha1:c4cfacfe363e78877e881851e91e0bf363495581
+    last_write_checksum: sha1:2e99642f5bf391f58649ec63a510a626bdf795ee
   docs/models/button.md:
     last_write_checksum: sha1:387da3a854e37c85ac2646e756ddfe2c4cd972bf
   docs/models/can-send.md:
@@ -250,7 +250,7 @@ trackedFiles:
   docs/models/operations/create-broadcast-request.md:
     last_write_checksum: sha1:0a1f154881be1ec7da882476272712642b40c8a4
   docs/models/operations/create-broadcast-response.md:
-    last_write_checksum: sha1:298ef2198f91293cf9a926c2e0767a49d4a1724a
+    last_write_checksum: sha1:76c24e0dde48b8788a7dc9c17767997f392bf7d1
   docs/models/operations/create-chat-request-body.md:
     last_write_checksum: sha1:22181d3f71ec065f03ff0f6143bc657c9430e91e
   docs/models/operations/create-chat-request.md:
@@ -292,7 +292,7 @@ trackedFiles:
   docs/models/operations/get-broadcast-request.md:
     last_write_checksum: sha1:a4f8252d5d4f367c2ee40abe74b2552f19204025
   docs/models/operations/get-broadcast-response.md:
-    last_write_checksum: sha1:f9dd6023598094704230b89e76116766558a98be
+    last_write_checksum: sha1:4bfe63f8dbad507b97f1d890775bc17c146c4df6
   docs/models/operations/get-chat-request.md:
     last_write_checksum: sha1:9092449a2dfac7212f384a706e36bf8667264956
   docs/models/operations/get-chat-response.md:
@@ -332,7 +332,7 @@ trackedFiles:
   docs/models/operations/list-broadcasts-request.md:
     last_write_checksum: sha1:4c73ccaf3e90a55bcb7b3764005f61dc3c0b7d1f
   docs/models/operations/list-broadcasts-response.md:
-    last_write_checksum: sha1:0fedf13f402915b5dc3ed039a8932b910dcf8a60
+    last_write_checksum: sha1:9538d95b2df4c8cc30cec1a3c14b1c7c771d04a6
   docs/models/operations/list-chats-request.md:
     last_write_checksum: sha1:c0572fc23a56353ad348228f3c83f75c5c433281
   docs/models/operations/list-chats-response.md:
@@ -370,7 +370,7 @@ trackedFiles:
   docs/models/operations/update-broadcast-request.md:
     last_write_checksum: sha1:103cbc61e9315c8e7a32cab6b45a1e61f9d9f848
   docs/models/operations/update-broadcast-response.md:
-    last_write_checksum: sha1:823a4c7fbf496817d3ad85a7fe7c0920514b32fb
+    last_write_checksum: sha1:799d7543e1bab6d26645f2d99fa24c62fa857db6
   docs/models/operations/update-broadcast-status.md:
     last_write_checksum: sha1:b62a73f4c4209fc534df636967a9677b0cc1eedd
   docs/models/operations/update-chat-request-body.md:
@@ -584,7 +584,7 @@ trackedFiles:
   src/models/broadcast-recipients-params.ts:
     last_write_checksum: sha1:cf3206840ba70fe878e75a118988f038a180c054
   src/models/broadcast-stats.ts:
-    last_write_checksum: sha1:5160adf5aa2d48e3fe99aa61d230abafdedd92b4
+    last_write_checksum: sha1:ed1ee0fe873408c5070db326003f1257d1536c53
   src/models/broadcast-status.ts:
     last_write_checksum: sha1:bdb52f4f9ba8af894626cbd22666f58f28ccc33e
   src/models/broadcast-transport.ts:
@@ -1566,7 +1566,7 @@ examples:
           limit: 20
       responses:
         "200":
-          application/json: {"object": "list", "data": [{"id": "bcast_9c2M", "object": "broadcast", "phone_number": "1-210-408-0086", "transport": "official", "status": "canceled", "template": "<value>", "text": "<value>", "consent_confirmed": true, "stats": {"total": 491606, "sent": 26628, "delivered": 743097, "read": 611842, "failed": 668949, "not_sent": 29283, "skipped": 206002}, "failure_reasons": {"key": 464470}, "failure_reason": "<value>", "created": 1760190012}], "has_more": false, "url": "/v1/chats"}
+          application/json: {"object": "list", "data": [{"id": "bcast_9c2M", "object": "broadcast", "phone_number": "1-210-408-0086", "transport": "official", "status": "canceled", "template": "<value>", "text": "<value>", "consent_confirmed": true, "stats": {"total": 491606, "sent": 26628, "delivered": 743097, "read": 611842, "replied": 764222, "failed": 668949, "not_sent": 29283, "skipped": 206002}, "failure_reasons": {"key": 464470}, "failure_reason": "<value>", "created": 1760190012}], "has_more": false, "url": "/v1/chats"}
         4XX:
           application/json: {"error": {"type": "whatsapp_error", "code": "outside_service_window", "message": "<value>", "param": "text.body", "request_id": "<id>"}}
         5XX:
@@ -1580,7 +1580,7 @@ examples:
         application/json: {"template": "<value>", "recipients": [{"phone": "1-914-835-5979 x8637"}]}
       responses:
         "201":
-          application/json: {"id": "bcast_9c2M", "object": "broadcast", "phone_number": "(720) 318-4074 x753", "transport": "official", "status": "sending", "template": "<value>", "text": "<value>", "consent_confirmed": false, "stats": {"total": 366465, "sent": 935411, "delivered": 146429, "read": 810673, "failed": 390934, "not_sent": 601855, "skipped": 659259}, "failure_reasons": {"key": 853837, "key1": 84185}, "failure_reason": "<value>", "created": 1760190012}
+          application/json: {"id": "bcast_9c2M", "object": "broadcast", "phone_number": "(720) 318-4074 x753", "transport": "official", "status": "sending", "template": "<value>", "text": "<value>", "consent_confirmed": false, "stats": {"total": 366465, "sent": 935411, "delivered": 146429, "read": 810673, "replied": 631637, "failed": 390934, "not_sent": 601855, "skipped": 659259}, "failure_reasons": {"key": 853837, "key1": 84185}, "failure_reason": "<value>", "created": 1760190012}
         "422":
           application/json: {"error": {"type": "whatsapp_error", "code": "outside_service_window", "message": "<value>", "param": "text.body", "request_id": "<id>"}}
         5XX:
@@ -1592,7 +1592,7 @@ examples:
           broadcast: "bcast_"
       responses:
         "200":
-          application/json: {"id": "bcast_9c2M", "object": "broadcast", "phone_number": "(358) 261-9565 x623", "transport": "session", "status": "canceled", "template": "<value>", "text": "<value>", "consent_confirmed": false, "stats": {"total": 613554, "sent": 906306, "delivered": 107360, "read": 694487, "failed": 169701, "not_sent": 945189, "skipped": 612368}, "failure_reasons": {"key": 926086, "key1": 464733, "key2": 522647}, "failure_reason": "<value>", "created": 1760190012}
+          application/json: {"id": "bcast_9c2M", "object": "broadcast", "phone_number": "(358) 261-9565 x623", "transport": "session", "status": "canceled", "template": "<value>", "text": "<value>", "consent_confirmed": false, "stats": {"total": 613554, "sent": 906306, "delivered": 107360, "read": 694487, "replied": 325883, "failed": 169701, "not_sent": 945189, "skipped": 612368}, "failure_reasons": {"key": 926086, "key1": 464733, "key2": 522647}, "failure_reason": "<value>", "created": 1760190012}
         4XX:
           application/json: {"error": {"type": "rate_limit_error", "code": "outside_service_window", "message": "<value>", "param": "text.body", "request_id": "<id>"}}
         5XX:
@@ -1606,7 +1606,7 @@ examples:
         application/json: {"status": "sending", "consent_confirmed": true}
       responses:
         "200":
-          application/json: {"id": "bcast_9c2M", "object": "broadcast", "phone_number": "(300) 609-0370 x9508", "transport": "session", "status": "canceled", "template": "<value>", "text": "<value>", "consent_confirmed": true, "stats": {"total": 572778, "sent": 221299, "delivered": 233668, "read": 712025, "failed": 718506, "not_sent": 173765, "skipped": 229758}, "failure_reasons": {}, "failure_reason": "<value>", "created": 1760190012}
+          application/json: {"id": "bcast_9c2M", "object": "broadcast", "phone_number": "(300) 609-0370 x9508", "transport": "session", "status": "canceled", "template": "<value>", "text": "<value>", "consent_confirmed": true, "stats": {"total": 572778, "sent": 221299, "delivered": 233668, "read": 712025, "replied": 615075, "failed": 718506, "not_sent": 173765, "skipped": 229758}, "failure_reasons": {}, "failure_reason": "<value>", "created": 1760190012}
         "400":
           application/json: {"error": {"type": "invalid_request_error", "code": "outside_service_window", "message": "<value>", "param": "text.body", "request_id": "<id>"}}
         5XX:
@@ -1619,7 +1619,7 @@ examples:
         application/json: {"status": "canceled"}
       responses:
         "200":
-          application/json: {"id": "bcast_9c2M", "object": "broadcast", "phone_number": "(300) 609-0370 x9508", "transport": "session", "status": "canceled", "template": "<value>", "text": "<value>", "consent_confirmed": true, "stats": {"total": 572778, "sent": 221299, "delivered": 233668, "read": 712025, "failed": 718506, "not_sent": 173765, "skipped": 229758}, "failure_reasons": {}, "failure_reason": "<value>", "created": 1760190012}
+          application/json: {"id": "bcast_9c2M", "object": "broadcast", "phone_number": "(300) 609-0370 x9508", "transport": "session", "status": "canceled", "template": "<value>", "text": "<value>", "consent_confirmed": true, "stats": {"total": 572778, "sent": 221299, "delivered": 233668, "read": 712025, "replied": 615075, "failed": 718506, "not_sent": 173765, "skipped": 229758}, "failure_reasons": {}, "failure_reason": "<value>", "created": 1760190012}
         "400":
           application/json: {"error": {"type": "invalid_request_error", "code": "outside_service_window", "message": "<value>", "param": "text.body", "request_id": "<id>"}}
         5XX:
@@ -1632,7 +1632,7 @@ examples:
         application/json: {}
       responses:
         "200":
-          application/json: {"id": "bcast_9c2M", "object": "broadcast", "phone_number": "(300) 609-0370 x9508", "transport": "session", "status": "canceled", "template": "<value>", "text": "<value>", "consent_confirmed": true, "stats": {"total": 572778, "sent": 221299, "delivered": 233668, "read": 712025, "failed": 718506, "not_sent": 173765, "skipped": 229758}, "failure_reasons": {}, "failure_reason": "<value>", "created": 1760190012}
+          application/json: {"id": "bcast_9c2M", "object": "broadcast", "phone_number": "(300) 609-0370 x9508", "transport": "session", "status": "canceled", "template": "<value>", "text": "<value>", "consent_confirmed": true, "stats": {"total": 572778, "sent": 221299, "delivered": 233668, "read": 712025, "replied": 615075, "failed": 718506, "not_sent": 173765, "skipped": 229758}, "failure_reasons": {}, "failure_reason": "<value>", "created": 1760190012}
         "400":
           application/json: {"error": {"type": "invalid_request_error", "code": "outside_service_window", "message": "<value>", "param": "text.body", "request_id": "<id>"}}
         5XX:

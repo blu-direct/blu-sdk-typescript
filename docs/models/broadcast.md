@@ -19,9 +19,10 @@ let value: Broadcast = {
     sent: 832032,
     delivered: 825863,
     read: 692328,
-    failed: 312292,
-    notSent: 490401,
-    skipped: 655010,
+    replied: 312292,
+    failed: 490401,
+    notSent: 655010,
+    skipped: 146817,
   },
   failureReasons: {
     "key": 975595,

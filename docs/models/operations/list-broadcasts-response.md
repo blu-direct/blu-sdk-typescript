@@ -9,13 +9,9 @@ let value: ListBroadcastsResponse = {
   headers: {
     "key": [
       "<value 1>",
-    ],
-    "key1": [
-      "<value 1>",
       "<value 2>",
       "<value 3>",
     ],
-    "key2": [],
   },
   result: {
     object: "list",
@@ -34,9 +30,10 @@ let value: ListBroadcastsResponse = {
           sent: 832032,
           delivered: 825863,
           read: 692328,
-          failed: 312292,
-          notSent: 490401,
-          skipped: 655010,
+          replied: 312292,
+          failed: 490401,
+          notSent: 655010,
+          skipped: 146817,
         },
         failureReasons: {},
         failureReason: "<value>",
