@@ -92,13 +92,78 @@ run();
 Permissão: `inbox:write`.
 
 Modelos de mensagem são sempre enviados pela API do WhatsApp Cloud. Números
-`cloud_api` enviam só `text` e `template`, sem `context`, e mensagens
-livres só dentro da janela de atendimento (veja
+`cloud_api` enviam só `text` e `template`, sem `context` nem `follow_up`,
+e mensagens livres só dentro da janela de atendimento (veja
 `service_window_expires_at` da conversa). As mensagens enviadas pela API
 do WhatsApp Cloud não podem ser consultadas depois por
 `GET /v1/chats/{chat}/messages/{message}`.
 
 
+### Example Usage: follow_up
+
+<!-- UsageSnippet language="typescript" operationID="sendMessage" method="post" path="/v1/chats/{chat}/messages" example="follow_up" -->
+```typescript
+import { Blu } from "@blu-direct/sdk";
+
+const blu = new Blu({
+  secretKey: "<YOUR_BEARER_TOKEN_HERE>",
+});
+
+async function run() {
+  const result = await blu.mensagens.sendMessage({
+    chat: "chat_Q8x2",
+    body: {
+      type: "text",
+      text: {
+        body: "Oi, Ana! Vi que sua compra não foi concluída. Posso ajudar?",
+        previewUrl: false,
+      },
+      followUp: true,
+    },
+  });
+
+  console.log(result);
+}
+
+run();
+```
+
+### Standalone function
+
+The standalone function version of this method:
+
+```typescript
+import { BluCore } from "@blu-direct/sdk/core.js";
+import { mensagensSendMessage } from "@blu-direct/sdk/funcs/mensagens-send-message.js";
+
+// Use `BluCore` for best tree-shaking performance.
+// You can create one instance of it to use across an application.
+const blu = new BluCore({
+  secretKey: "<YOUR_BEARER_TOKEN_HERE>",
+});
+
+async function run() {
+  const res = await mensagensSendMessage(blu, {
+    chat: "chat_Q8x2",
+    body: {
+      type: "text",
+      text: {
+        body: "Oi, Ana! Vi que sua compra não foi concluída. Posso ajudar?",
+        previewUrl: false,
+      },
+      followUp: true,
+    },
+  });
+  if (res.ok) {
+    const { value: result } = res;
+    console.log(result);
+  } else {
+    console.log("mensagensSendMessage failed:", res.error);
+  }
+}
+
+run();
+```
 ### Example Usage: reply
 
 <!-- UsageSnippet language="typescript" operationID="sendMessage" method="post" path="/v1/chats/{chat}/messages" example="reply" -->
@@ -122,6 +187,7 @@ async function run() {
       context: {
         messageId: "msg_3EB0C431C26A1916E2",
       },
+      followUp: false,
     },
   });
 
@@ -158,6 +224,7 @@ async function run() {
       context: {
         messageId: "msg_3EB0C431C26A1916E2",
       },
+      followUp: false,
     },
   });
   if (res.ok) {
@@ -191,6 +258,7 @@ async function run() {
           "name": "Ana",
         },
       },
+      followUp: false,
     },
   });
 
@@ -225,6 +293,7 @@ async function run() {
           "name": "Ana",
         },
       },
+      followUp: false,
     },
   });
   if (res.ok) {
@@ -256,6 +325,7 @@ async function run() {
         body: "Oi! Seu pedido saiu para entrega.",
         previewUrl: false,
       },
+      followUp: false,
     },
   });
 
@@ -288,6 +358,7 @@ async function run() {
         body: "Oi! Seu pedido saiu para entrega.",
         previewUrl: false,
       },
+      followUp: false,
     },
   });
   if (res.ok) {

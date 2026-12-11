@@ -37,6 +37,13 @@ export type MessageCreateParamsTemplateMessage = {
   type: "template";
   template: MessageCreateParamsTemplate;
   context?: MessageContext | undefined;
+  /**
+   * `true` envia como mensagem do agente de IA do número: ela não pausa o agente,
+   *
+   * @remarks
+   * e ele faz o acompanhamento (follow-up) configurado se o contato não responder.
+   */
+  followUp?: boolean | undefined;
 };
 
 export type MessageCreateParamsPoll = {
@@ -54,6 +61,13 @@ export type MessageCreateParamsPollMessage = {
   type: "poll";
   poll: MessageCreateParamsPoll;
   context?: MessageContext | undefined;
+  /**
+   * `true` envia como mensagem do agente de IA do número: ela não pausa o agente,
+   *
+   * @remarks
+   * e ele faz o acompanhamento (follow-up) configurado se o contato não responder.
+   */
+  followUp?: boolean | undefined;
 };
 
 export type MessageCreateParamsReaction = {
@@ -71,6 +85,13 @@ export type MessageCreateParamsReactionMessage = {
   type: "reaction";
   reaction: MessageCreateParamsReaction;
   context?: MessageContext | undefined;
+  /**
+   * `true` envia como mensagem do agente de IA do número: ela não pausa o agente,
+   *
+   * @remarks
+   * e ele faz o acompanhamento (follow-up) configurado se o contato não responder.
+   */
+  followUp?: boolean | undefined;
 };
 
 export type MessageCreateParamsLocation = {
@@ -84,6 +105,13 @@ export type MessageCreateParamsLocationMessage = {
   type: "location";
   location: MessageCreateParamsLocation;
   context?: MessageContext | undefined;
+  /**
+   * `true` envia como mensagem do agente de IA do número: ela não pausa o agente,
+   *
+   * @remarks
+   * e ele faz o acompanhamento (follow-up) configurado se o contato não responder.
+   */
+  followUp?: boolean | undefined;
 };
 
 export type MessageCreateParamsStickerMessage = {
@@ -96,6 +124,13 @@ export type MessageCreateParamsStickerMessage = {
    */
   sticker: MediaSource;
   context?: MessageContext | undefined;
+  /**
+   * `true` envia como mensagem do agente de IA do número: ela não pausa o agente,
+   *
+   * @remarks
+   * e ele faz o acompanhamento (follow-up) configurado se o contato não responder.
+   */
+  followUp?: boolean | undefined;
 };
 
 /**
@@ -115,6 +150,13 @@ export type MessageCreateParamsDocumentMessage = {
   type: "document";
   document: MessageCreateParamsDocument;
   context?: MessageContext | undefined;
+  /**
+   * `true` envia como mensagem do agente de IA do número: ela não pausa o agente,
+   *
+   * @remarks
+   * e ele faz o acompanhamento (follow-up) configurado se o contato não responder.
+   */
+  followUp?: boolean | undefined;
 };
 
 export type MessageCreateParamsAudioMessage = {
@@ -127,6 +169,13 @@ export type MessageCreateParamsAudioMessage = {
    */
   audio: MediaSource;
   context?: MessageContext | undefined;
+  /**
+   * `true` envia como mensagem do agente de IA do número: ela não pausa o agente,
+   *
+   * @remarks
+   * e ele faz o acompanhamento (follow-up) configurado se o contato não responder.
+   */
+  followUp?: boolean | undefined;
 };
 
 /**
@@ -149,6 +198,13 @@ export type MessageCreateParamsVideoMessage = {
   type: "video";
   video: MessageCreateParamsVideo;
   context?: MessageContext | undefined;
+  /**
+   * `true` envia como mensagem do agente de IA do número: ela não pausa o agente,
+   *
+   * @remarks
+   * e ele faz o acompanhamento (follow-up) configurado se o contato não responder.
+   */
+  followUp?: boolean | undefined;
 };
 
 /**
@@ -171,6 +227,13 @@ export type MessageCreateParamsImageMessage = {
   type: "image";
   image: MessageCreateParamsImage;
   context?: MessageContext | undefined;
+  /**
+   * `true` envia como mensagem do agente de IA do número: ela não pausa o agente,
+   *
+   * @remarks
+   * e ele faz o acompanhamento (follow-up) configurado se o contato não responder.
+   */
+  followUp?: boolean | undefined;
 };
 
 export type MessageCreateParamsText = {
@@ -185,6 +248,13 @@ export type MessageCreateParamsTextMessage = {
   type: "text";
   text: MessageCreateParamsText;
   context?: MessageContext | undefined;
+  /**
+   * `true` envia como mensagem do agente de IA do número: ela não pausa o agente,
+   *
+   * @remarks
+   * e ele faz o acompanhamento (follow-up) configurado se o contato não responder.
+   */
+  followUp?: boolean | undefined;
 };
 
 /**
@@ -234,6 +304,7 @@ export type MessageCreateParamsTemplateMessage$Outbound = {
   type: "template";
   template: MessageCreateParamsTemplate$Outbound;
   context?: MessageContext$Outbound | undefined;
+  follow_up: boolean;
 };
 
 /** @internal */
@@ -241,11 +312,19 @@ export const MessageCreateParamsTemplateMessage$outboundSchema: z.ZodMiniType<
   MessageCreateParamsTemplateMessage$Outbound,
   MessageCreateParamsTemplateMessage
 > = /* @__PURE__ */ lazySchema$(() =>
-  z.object({
-    type: z.literal("template"),
-    template: z.lazy(() => MessageCreateParamsTemplate$outboundSchema),
-    context: z.optional(MessageContext$outboundSchema),
-  })
+  z.pipe(
+    z.object({
+      type: z.literal("template"),
+      template: z.lazy(() => MessageCreateParamsTemplate$outboundSchema),
+      context: z.optional(MessageContext$outboundSchema),
+      followUp: z._default(z.boolean(), false),
+    }),
+    z.transform((v) => {
+      return remap$(v, {
+        followUp: "follow_up",
+      });
+    }),
+  )
 );
 
 export function messageCreateParamsTemplateMessageToJSON(
@@ -288,6 +367,7 @@ export type MessageCreateParamsPollMessage$Outbound = {
   type: "poll";
   poll: MessageCreateParamsPoll$Outbound;
   context?: MessageContext$Outbound | undefined;
+  follow_up: boolean;
 };
 
 /** @internal */
@@ -295,11 +375,19 @@ export const MessageCreateParamsPollMessage$outboundSchema: z.ZodMiniType<
   MessageCreateParamsPollMessage$Outbound,
   MessageCreateParamsPollMessage
 > = /* @__PURE__ */ lazySchema$(() =>
-  z.object({
-    type: z.literal("poll"),
-    poll: z.lazy(() => MessageCreateParamsPoll$outboundSchema),
-    context: z.optional(MessageContext$outboundSchema),
-  })
+  z.pipe(
+    z.object({
+      type: z.literal("poll"),
+      poll: z.lazy(() => MessageCreateParamsPoll$outboundSchema),
+      context: z.optional(MessageContext$outboundSchema),
+      followUp: z._default(z.boolean(), false),
+    }),
+    z.transform((v) => {
+      return remap$(v, {
+        followUp: "follow_up",
+      });
+    }),
+  )
 );
 
 export function messageCreateParamsPollMessageToJSON(
@@ -351,6 +439,7 @@ export type MessageCreateParamsReactionMessage$Outbound = {
   type: "reaction";
   reaction: MessageCreateParamsReaction$Outbound;
   context?: MessageContext$Outbound | undefined;
+  follow_up: boolean;
 };
 
 /** @internal */
@@ -358,11 +447,19 @@ export const MessageCreateParamsReactionMessage$outboundSchema: z.ZodMiniType<
   MessageCreateParamsReactionMessage$Outbound,
   MessageCreateParamsReactionMessage
 > = /* @__PURE__ */ lazySchema$(() =>
-  z.object({
-    type: z.literal("reaction"),
-    reaction: z.lazy(() => MessageCreateParamsReaction$outboundSchema),
-    context: z.optional(MessageContext$outboundSchema),
-  })
+  z.pipe(
+    z.object({
+      type: z.literal("reaction"),
+      reaction: z.lazy(() => MessageCreateParamsReaction$outboundSchema),
+      context: z.optional(MessageContext$outboundSchema),
+      followUp: z._default(z.boolean(), false),
+    }),
+    z.transform((v) => {
+      return remap$(v, {
+        followUp: "follow_up",
+      });
+    }),
+  )
 );
 
 export function messageCreateParamsReactionMessageToJSON(
@@ -411,6 +508,7 @@ export type MessageCreateParamsLocationMessage$Outbound = {
   type: "location";
   location: MessageCreateParamsLocation$Outbound;
   context?: MessageContext$Outbound | undefined;
+  follow_up: boolean;
 };
 
 /** @internal */
@@ -418,11 +516,19 @@ export const MessageCreateParamsLocationMessage$outboundSchema: z.ZodMiniType<
   MessageCreateParamsLocationMessage$Outbound,
   MessageCreateParamsLocationMessage
 > = /* @__PURE__ */ lazySchema$(() =>
-  z.object({
-    type: z.literal("location"),
-    location: z.lazy(() => MessageCreateParamsLocation$outboundSchema),
-    context: z.optional(MessageContext$outboundSchema),
-  })
+  z.pipe(
+    z.object({
+      type: z.literal("location"),
+      location: z.lazy(() => MessageCreateParamsLocation$outboundSchema),
+      context: z.optional(MessageContext$outboundSchema),
+      followUp: z._default(z.boolean(), false),
+    }),
+    z.transform((v) => {
+      return remap$(v, {
+        followUp: "follow_up",
+      });
+    }),
+  )
 );
 
 export function messageCreateParamsLocationMessageToJSON(
@@ -440,6 +546,7 @@ export type MessageCreateParamsStickerMessage$Outbound = {
   type: "sticker";
   sticker: MediaSource$Outbound;
   context?: MessageContext$Outbound | undefined;
+  follow_up: boolean;
 };
 
 /** @internal */
@@ -447,11 +554,19 @@ export const MessageCreateParamsStickerMessage$outboundSchema: z.ZodMiniType<
   MessageCreateParamsStickerMessage$Outbound,
   MessageCreateParamsStickerMessage
 > = /* @__PURE__ */ lazySchema$(() =>
-  z.object({
-    type: z.literal("sticker"),
-    sticker: MediaSource$outboundSchema,
-    context: z.optional(MessageContext$outboundSchema),
-  })
+  z.pipe(
+    z.object({
+      type: z.literal("sticker"),
+      sticker: MediaSource$outboundSchema,
+      context: z.optional(MessageContext$outboundSchema),
+      followUp: z._default(z.boolean(), false),
+    }),
+    z.transform((v) => {
+      return remap$(v, {
+        followUp: "follow_up",
+      });
+    }),
+  )
 );
 
 export function messageCreateParamsStickerMessageToJSON(
@@ -500,6 +615,7 @@ export type MessageCreateParamsDocumentMessage$Outbound = {
   type: "document";
   document: MessageCreateParamsDocument$Outbound;
   context?: MessageContext$Outbound | undefined;
+  follow_up: boolean;
 };
 
 /** @internal */
@@ -507,11 +623,19 @@ export const MessageCreateParamsDocumentMessage$outboundSchema: z.ZodMiniType<
   MessageCreateParamsDocumentMessage$Outbound,
   MessageCreateParamsDocumentMessage
 > = /* @__PURE__ */ lazySchema$(() =>
-  z.object({
-    type: z.literal("document"),
-    document: z.lazy(() => MessageCreateParamsDocument$outboundSchema),
-    context: z.optional(MessageContext$outboundSchema),
-  })
+  z.pipe(
+    z.object({
+      type: z.literal("document"),
+      document: z.lazy(() => MessageCreateParamsDocument$outboundSchema),
+      context: z.optional(MessageContext$outboundSchema),
+      followUp: z._default(z.boolean(), false),
+    }),
+    z.transform((v) => {
+      return remap$(v, {
+        followUp: "follow_up",
+      });
+    }),
+  )
 );
 
 export function messageCreateParamsDocumentMessageToJSON(
@@ -529,6 +653,7 @@ export type MessageCreateParamsAudioMessage$Outbound = {
   type: "audio";
   audio: MediaSource$Outbound;
   context?: MessageContext$Outbound | undefined;
+  follow_up: boolean;
 };
 
 /** @internal */
@@ -536,11 +661,19 @@ export const MessageCreateParamsAudioMessage$outboundSchema: z.ZodMiniType<
   MessageCreateParamsAudioMessage$Outbound,
   MessageCreateParamsAudioMessage
 > = /* @__PURE__ */ lazySchema$(() =>
-  z.object({
-    type: z.literal("audio"),
-    audio: MediaSource$outboundSchema,
-    context: z.optional(MessageContext$outboundSchema),
-  })
+  z.pipe(
+    z.object({
+      type: z.literal("audio"),
+      audio: MediaSource$outboundSchema,
+      context: z.optional(MessageContext$outboundSchema),
+      followUp: z._default(z.boolean(), false),
+    }),
+    z.transform((v) => {
+      return remap$(v, {
+        followUp: "follow_up",
+      });
+    }),
+  )
 );
 
 export function messageCreateParamsAudioMessageToJSON(
@@ -594,6 +727,7 @@ export type MessageCreateParamsVideoMessage$Outbound = {
   type: "video";
   video: MessageCreateParamsVideo$Outbound;
   context?: MessageContext$Outbound | undefined;
+  follow_up: boolean;
 };
 
 /** @internal */
@@ -601,11 +735,19 @@ export const MessageCreateParamsVideoMessage$outboundSchema: z.ZodMiniType<
   MessageCreateParamsVideoMessage$Outbound,
   MessageCreateParamsVideoMessage
 > = /* @__PURE__ */ lazySchema$(() =>
-  z.object({
-    type: z.literal("video"),
-    video: z.lazy(() => MessageCreateParamsVideo$outboundSchema),
-    context: z.optional(MessageContext$outboundSchema),
-  })
+  z.pipe(
+    z.object({
+      type: z.literal("video"),
+      video: z.lazy(() => MessageCreateParamsVideo$outboundSchema),
+      context: z.optional(MessageContext$outboundSchema),
+      followUp: z._default(z.boolean(), false),
+    }),
+    z.transform((v) => {
+      return remap$(v, {
+        followUp: "follow_up",
+      });
+    }),
+  )
 );
 
 export function messageCreateParamsVideoMessageToJSON(
@@ -659,6 +801,7 @@ export type MessageCreateParamsImageMessage$Outbound = {
   type: "image";
   image: MessageCreateParamsImage$Outbound;
   context?: MessageContext$Outbound | undefined;
+  follow_up: boolean;
 };
 
 /** @internal */
@@ -666,11 +809,19 @@ export const MessageCreateParamsImageMessage$outboundSchema: z.ZodMiniType<
   MessageCreateParamsImageMessage$Outbound,
   MessageCreateParamsImageMessage
 > = /* @__PURE__ */ lazySchema$(() =>
-  z.object({
-    type: z.literal("image"),
-    image: z.lazy(() => MessageCreateParamsImage$outboundSchema),
-    context: z.optional(MessageContext$outboundSchema),
-  })
+  z.pipe(
+    z.object({
+      type: z.literal("image"),
+      image: z.lazy(() => MessageCreateParamsImage$outboundSchema),
+      context: z.optional(MessageContext$outboundSchema),
+      followUp: z._default(z.boolean(), false),
+    }),
+    z.transform((v) => {
+      return remap$(v, {
+        followUp: "follow_up",
+      });
+    }),
+  )
 );
 
 export function messageCreateParamsImageMessageToJSON(
@@ -720,6 +871,7 @@ export type MessageCreateParamsTextMessage$Outbound = {
   type: "text";
   text: MessageCreateParamsText$Outbound;
   context?: MessageContext$Outbound | undefined;
+  follow_up: boolean;
 };
 
 /** @internal */
@@ -727,11 +879,19 @@ export const MessageCreateParamsTextMessage$outboundSchema: z.ZodMiniType<
   MessageCreateParamsTextMessage$Outbound,
   MessageCreateParamsTextMessage
 > = /* @__PURE__ */ lazySchema$(() =>
-  z.object({
-    type: z.literal("text"),
-    text: z.lazy(() => MessageCreateParamsText$outboundSchema),
-    context: z.optional(MessageContext$outboundSchema),
-  })
+  z.pipe(
+    z.object({
+      type: z.literal("text"),
+      text: z.lazy(() => MessageCreateParamsText$outboundSchema),
+      context: z.optional(MessageContext$outboundSchema),
+      followUp: z._default(z.boolean(), false),
+    }),
+    z.transform((v) => {
+      return remap$(v, {
+        followUp: "follow_up",
+      });
+    }),
+  )
 );
 
 export function messageCreateParamsTextMessageToJSON(

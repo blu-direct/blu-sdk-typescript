@@ -90,8 +90,8 @@ export class Mensagens extends ClientSDK {
    * Permissão: `inbox:write`.
    *
    * Modelos de mensagem são sempre enviados pela API do WhatsApp Cloud. Números
-   * `cloud_api` enviam só `text` e `template`, sem `context`, e mensagens
-   * livres só dentro da janela de atendimento (veja
+   * `cloud_api` enviam só `text` e `template`, sem `context` nem `follow_up`,
+   * e mensagens livres só dentro da janela de atendimento (veja
    * `service_window_expires_at` da conversa). As mensagens enviadas pela API
    * do WhatsApp Cloud não podem ser consultadas depois por
    * `GET /v1/chats/{chat}/messages/{message}`.

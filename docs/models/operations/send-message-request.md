@@ -12,6 +12,7 @@ let value: SendMessageRequest = {
     template: {
       id: "<id>",
     },
+    followUp: false,
   },
 };
 ```

@@ -1,7 +1,7 @@
 lockVersion: 2.0.0
 id: 80928c16-3a50-4d7c-a1eb-44bc9ceca463
 management:
-  docChecksum: 653d364357b92af361d68cf699f8ed31
+  docChecksum: 222272f5f6f6d7a7f01fe890534c4804
   docVersion: "2026-10-11"
   speakeasyVersion: internal
   generationVersion: internal
@@ -146,39 +146,39 @@ trackedFiles:
   docs/models/message-context.md:
     last_write_checksum: sha1:eec313794f4d78ff6a8ace98e5d40452dde71f68
   docs/models/message-create-params-audio-message.md:
-    last_write_checksum: sha1:c5559ee3e2b08df1c5e64c0e9da13f5c49166e93
+    last_write_checksum: sha1:ffea47fd0351a2f3da3ffb47ca82725677e5b0f7
   docs/models/message-create-params-document-message.md:
-    last_write_checksum: sha1:e5157755845ea37ecfea1423990672ece729c73f
+    last_write_checksum: sha1:990006d4fc09bb000724fe35d1c185947cb3182c
   docs/models/message-create-params-document.md:
     last_write_checksum: sha1:1499861cd910d0c955943222a230b2c85bafa9db
   docs/models/message-create-params-image-message.md:
-    last_write_checksum: sha1:4a2b94db5fb7ffd25b33b9c7dfb362203688dd23
+    last_write_checksum: sha1:2a0c4fad55bd7f110e7dfccf4c22cddf07a56a32
   docs/models/message-create-params-image.md:
     last_write_checksum: sha1:0d716e4adc440252cbec1b4dff4b77693af361b0
   docs/models/message-create-params-location-message.md:
-    last_write_checksum: sha1:3fcba5df19db36f3cb30a9772215472bcd55c19e
+    last_write_checksum: sha1:4d0e5a23cec9b1a4dd8d7c391cfa47c4ce05094a
   docs/models/message-create-params-location.md:
     last_write_checksum: sha1:d513312b3d03dd1c3a6b40c721efe274f24d8680
   docs/models/message-create-params-poll-message.md:
-    last_write_checksum: sha1:4fe1e7bb9518b173d6741441527a1728569b7709
+    last_write_checksum: sha1:a734c6ca4137075f73d2c354c73834c1b7726844
   docs/models/message-create-params-poll.md:
     last_write_checksum: sha1:88545c2bd37b84d13541ad2534b7fa5ff9ac5c96
   docs/models/message-create-params-reaction-message.md:
-    last_write_checksum: sha1:aaff0e6d40da7a00b7d080b0d8d9abe7210d4eea
+    last_write_checksum: sha1:2b8a7c6d6ccf17ff3f13638f99b0be372c5dc885
   docs/models/message-create-params-reaction.md:
     last_write_checksum: sha1:922cf3a627915cea1a2a19d419a8d992bc8c341a
   docs/models/message-create-params-sticker-message.md:
-    last_write_checksum: sha1:c18d5bb1f3206c0b3c39cf9a50a0c827a5640c57
+    last_write_checksum: sha1:0fd14ead2b1cf7dbdfaa114925b79708f94a947d
   docs/models/message-create-params-template-message.md:
-    last_write_checksum: sha1:b784564d063c0dfe63da4f12b7780895d1c2e60f
+    last_write_checksum: sha1:ceeb9b04e2644d0b672e4edc60e6db257a19329a
   docs/models/message-create-params-template.md:
     last_write_checksum: sha1:5bbae61090c70a1eb2655bedd05d4dd6e7e02459
   docs/models/message-create-params-text-message.md:
-    last_write_checksum: sha1:bb4a36a8b6ca7a59fdc74977af53dac1d17b69ee
+    last_write_checksum: sha1:77e28f6f2bfd756770ab482a4566e16624a7751f
   docs/models/message-create-params-text.md:
     last_write_checksum: sha1:e1c30bf3f968eb7d5e4e51f41edf86dc7596c6b1
   docs/models/message-create-params-video-message.md:
-    last_write_checksum: sha1:08ec3b62ecdbbf55f3885ddf3f98fbfe74d092ff
+    last_write_checksum: sha1:527426ff30af6e89635235fa7f2919eed1e8855c
   docs/models/message-create-params-video.md:
     last_write_checksum: sha1:c0505f1e04266d5fd2ab58e076dd52fcef6b2cbc
   docs/models/message-create-params.md:
@@ -356,7 +356,7 @@ trackedFiles:
   docs/models/operations/list-webhook-endpoints-response.md:
     last_write_checksum: sha1:00ae18d84a99e339101b8f2fbc2496d13bfed8ba
   docs/models/operations/send-message-request.md:
-    last_write_checksum: sha1:d952f1d7ce4570a8681926213695404d2d2e74ee
+    last_write_checksum: sha1:7261161eed8e45da0ae4eb0c8e9232c21748c06f
   docs/models/operations/send-message-response.md:
     last_write_checksum: sha1:5388368e4cf30490e3b317d6ecc63de40923344c
   docs/models/operations/update-agent-request-body.md:
@@ -440,7 +440,7 @@ trackedFiles:
   docs/sdks/endpointsdewebhook/README.md:
     last_write_checksum: sha1:4a7448280fa9719a7da7f4a6e09d26c1cce97714
   docs/sdks/mensagens/README.md:
-    last_write_checksum: sha1:dc187a607c3ea85af85be5b330a15eedcce2a8c8
+    last_write_checksum: sha1:5a341c5e8fb1fb5a84a63ed16d44e6a9ccb14a6f
   docs/sdks/midia/README.md:
     last_write_checksum: sha1:86154078c0c32be988fd870d47e71d2d7d351a37
   docs/sdks/modelosdemensagem/README.md:
@@ -504,7 +504,7 @@ trackedFiles:
   src/funcs/mensagens-list-messages.ts:
     last_write_checksum: sha1:5811b76d8debe0b58a86df146a3a2bb6d8869a8f
   src/funcs/mensagens-send-message.ts:
-    last_write_checksum: sha1:ff9a24d858a35810f6d1b08d6251a65a847d8975
+    last_write_checksum: sha1:776bd1ba90150ba9eea1156e1b19b3291e63b027
   src/funcs/midia-create-media.ts:
     last_write_checksum: sha1:8f0eb44325c5407778948e1c1a8438538848d7c8
   src/funcs/midia-get-media.ts:
@@ -630,7 +630,7 @@ trackedFiles:
   src/models/message-context.ts:
     last_write_checksum: sha1:35d22afff5c9154568d92aaebb5f1c9990ed306c
   src/models/message-create-params.ts:
-    last_write_checksum: sha1:4071788245ceaa2b199cc7afaeb02b7b462d16e7
+    last_write_checksum: sha1:6b4e64166c6a3c875fc074f1ddad8c60846a9cfd
   src/models/message-direction.ts:
     last_write_checksum: sha1:0364545666272392c507175d5f2408ed0cca1dd2
   src/models/message-list.ts:
@@ -758,9 +758,9 @@ trackedFiles:
   src/sdk/index.ts:
     last_write_checksum: sha1:e5ca30005d13eacba6a30e23c841b8a7f87040f5
   src/sdk/mensagens.lazy.ts:
-    last_write_checksum: sha1:3acebb8c69ed6a2f3e82d8ca59ef4ac9c54200fe
+    last_write_checksum: sha1:2d5ee013aabacdd3712dd28195be1e4bd8c702c2
   src/sdk/mensagens.ts:
-    last_write_checksum: sha1:01d7d5c24fd3621b1bd1984d1d46c0f3f11812b2
+    last_write_checksum: sha1:303e79515a3bfe9d03e4be6c8dfdafe16bd379d6
   src/sdk/midia.lazy.ts:
     last_write_checksum: sha1:35d6166d1a0c7aaa4a6f2d720ef2f612a359beb9
   src/sdk/midia.ts:
@@ -991,7 +991,7 @@ examples:
         path:
           chat: "chat_"
       requestBody:
-        application/json: {"type": "text", "text": {"body": "Oi! Seu pedido saiu para entrega.", "preview_url": false}}
+        application/json: {"type": "text", "text": {"body": "Oi! Seu pedido saiu para entrega.", "preview_url": false}, "follow_up": false}
       responses:
         "201":
           application/json: {"type": "audio", "audio": {}, "id": "msg_3EB0C431C26A1916E2", "object": "message", "chat": "<value>", "direction": "outbound", "status": "received", "context": {"message_id": "<id>"}, "from": {"wa_id": "5511988887777", "name": "<value>"}, "mentions": ["<value 1>", "<value 2>", "<value 3>"], "whatsapp_message_id": "<id>", "created": 1760190012}
@@ -1004,7 +1004,7 @@ examples:
         path:
           chat: "chat_"
       requestBody:
-        application/json: {"type": "image", "image": {"link": "https://example.com/comprovante.jpg", "caption": "Segue o comprovante.", "view_once": false}, "context": {"message_id": "msg_3EB0C431C26A1916E2"}}
+        application/json: {"type": "image", "image": {"link": "https://example.com/comprovante.jpg", "caption": "Segue o comprovante.", "view_once": false}, "context": {"message_id": "msg_3EB0C431C26A1916E2"}, "follow_up": false}
       responses:
         "201":
           application/json: {"type": "contacts", "contacts": [{"name": {"formatted_name": "<value>"}, "phones": []}], "id": "msg_3EB0C431C26A1916E2", "object": "message", "chat": "<value>", "direction": "inbound", "status": "received", "context": null, "from": null, "mentions": ["<value 1>", "<value 2>"], "whatsapp_message_id": "<id>", "created": 1760190012}
@@ -1017,7 +1017,7 @@ examples:
         path:
           chat: "chat_"
       requestBody:
-        application/json: {"type": "template", "template": {"id": "tmpl_4Ld8", "parameters": {"name": "Ana"}}}
+        application/json: {"type": "template", "template": {"id": "tmpl_4Ld8", "parameters": {"name": "Ana"}}, "follow_up": false}
       responses:
         "201":
           application/json: {"type": "location", "location": {"latitude": 5416.96, "longitude": 6522.86}, "id": "msg_3EB0C431C26A1916E2", "object": "message", "chat": "<value>", "direction": "outbound", "status": "received", "context": {"message_id": "<id>"}, "from": {"wa_id": "5511988887777", "name": "<value>"}, "mentions": ["<value 1>"], "whatsapp_message_id": "<id>", "created": 1760190012}
@@ -1030,10 +1030,23 @@ examples:
         path:
           chat: "chat_"
       requestBody:
-        application/json: {"type": "document", "document": {}}
+        application/json: {"type": "document", "document": {}, "follow_up": false}
       responses:
         "201":
           application/json: {"type": "text", "text": {"body": "<value>"}, "id": "msg_3EB0C431C26A1916E2", "object": "message", "chat": "<value>", "direction": "inbound", "status": "received", "context": {"message_id": "<id>"}, "from": null, "mentions": ["<value 1>", "<value 2>", "<value 3>"], "whatsapp_message_id": "<id>", "created": 1760190012}
+        "422":
+          application/json: {"error": {"type": "whatsapp_error", "code": "outside_service_window", "message": "<value>", "param": "text.body", "request_id": "<id>"}}
+        5XX:
+          application/json: {"error": {"type": "whatsapp_error", "code": "outside_service_window", "message": "<value>", "param": "text.body", "request_id": "<id>"}}
+    follow_up:
+      parameters:
+        path:
+          chat: "chat_Q8x2"
+      requestBody:
+        application/json: {"type": "text", "text": {"body": "Oi, Ana! Vi que sua compra não foi concluída. Posso ajudar?", "preview_url": false}, "follow_up": true}
+      responses:
+        "201":
+          application/json: {"type": "audio", "audio": {}, "id": "msg_3EB0C431C26A1916E2", "object": "message", "chat": "<value>", "direction": "outbound", "status": "received", "context": {"message_id": "<id>"}, "from": {"wa_id": "5511988887777", "name": "<value>"}, "mentions": ["<value 1>", "<value 2>"], "whatsapp_message_id": "<id>", "created": 1760190012}
         "422":
           application/json: {"error": {"type": "whatsapp_error", "code": "outside_service_window", "message": "<value>", "param": "text.body", "request_id": "<id>"}}
         5XX:
