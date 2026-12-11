@@ -63,6 +63,44 @@ const mensagensGetMessage =
       })).then((module) => module.mensagensGetMessage(...args).$inspect()),
     )) as typeof import("../funcs/mensagens-get-message.js").mensagensGetMessage;
 
+let mensagensCreateAgentMessage$module:
+  | Promise<typeof import("../funcs/mensagens-create-agent-message.js")>
+  | undefined;
+const mensagensCreateAgentMessage =
+  ((
+    ...args: Parameters<
+      typeof import("../funcs/mensagens-create-agent-message.js").mensagensCreateAgentMessage
+    >
+  ) =>
+    new APIPromise(
+      (mensagensCreateAgentMessage$module ??= import(
+        "../funcs/mensagens-create-agent-message.js"
+      ).catch((error: unknown) => {
+        mensagensCreateAgentMessage$module = undefined;
+        throw error;
+      })).then((module) =>
+        module.mensagensCreateAgentMessage(...args).$inspect()
+      ),
+    )) as typeof import("../funcs/mensagens-create-agent-message.js").mensagensCreateAgentMessage;
+
+let mensagensGetAgentMessage$module:
+  | Promise<typeof import("../funcs/mensagens-get-agent-message.js")>
+  | undefined;
+const mensagensGetAgentMessage =
+  ((
+    ...args: Parameters<
+      typeof import("../funcs/mensagens-get-agent-message.js").mensagensGetAgentMessage
+    >
+  ) =>
+    new APIPromise(
+      (mensagensGetAgentMessage$module ??= import(
+        "../funcs/mensagens-get-agent-message.js"
+      ).catch((error: unknown) => {
+        mensagensGetAgentMessage$module = undefined;
+        throw error;
+      })).then((module) => module.mensagensGetAgentMessage(...args).$inspect()),
+    )) as typeof import("../funcs/mensagens-get-agent-message.js").mensagensGetAgentMessage;
+
 export class Mensagens extends ClientSDK {
   /**
    * Listar as mensagens de uma conversa
@@ -118,6 +156,49 @@ export class Mensagens extends ClientSDK {
     options?: RequestOptions,
   ): Promise<operations.GetMessageResponse> {
     return unwrapAsync(mensagensGetMessage(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * Pedir uma mensagem ao agente de IA
+   *
+   * @remarks
+   * Permissão: `inbox:write`.
+   *
+   * O agente de IA do número escreve e envia a mensagem a partir da
+   * `instruction`, lendo as mensagens recentes da conversa. Ele adapta o texto ao
+   * que está acontecendo, ou não envia quando a mensagem não cabe mais. A
+   * resposta chega na hora, com `status` `pending`; consulte o resultado em
+   * `GET /v1/agent_messages/{agent_message}`. Números `cloud_api` e grupos não
+   * são aceitos.
+   */
+  async createAgentMessage(
+    request: operations.CreateAgentMessageRequest,
+    options?: RequestOptions,
+  ): Promise<operations.CreateAgentMessageResponse> {
+    return unwrapAsync(mensagensCreateAgentMessage(
+      this,
+      request,
+      options,
+    ));
+  }
+
+  /**
+   * Consultar uma mensagem pedida ao agente
+   *
+   * @remarks
+   * Permissão: `inbox:read`.
+   *
+   * Ficam disponíveis por 30 dias.
+   */
+  async getAgentMessage(
+    request: operations.GetAgentMessageRequest,
+    options?: RequestOptions,
+  ): Promise<operations.GetAgentMessageResponse> {
+    return unwrapAsync(mensagensGetAgentMessage(
       this,
       request,
       options,

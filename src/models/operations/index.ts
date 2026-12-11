@@ -4,6 +4,7 @@
  * SPDX-License-Identifier: AGPL-3.0-only
  */
 
+export * from "./create-agent-message.js";
 export * from "./create-broadcast.js";
 export * from "./create-chat.js";
 export * from "./create-media.js";
@@ -12,6 +13,7 @@ export * from "./create-webhook-endpoint.js";
 export * from "./delete-message-template.js";
 export * from "./delete-webhook-endpoint.js";
 export * from "./get-account.js";
+export * from "./get-agent-message.js";
 export * from "./get-agent.js";
 export * from "./get-broadcast.js";
 export * from "./get-chat.js";

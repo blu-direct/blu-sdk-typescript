@@ -255,6 +255,8 @@ run();
 * [listMessages](docs/sdks/mensagens/README.md#listmessages) - Listar as mensagens de uma conversa
 * [sendMessage](docs/sdks/mensagens/README.md#sendmessage) - Enviar uma mensagem
 * [getMessage](docs/sdks/mensagens/README.md#getmessage) - Consultar uma mensagem
+* [createAgentMessage](docs/sdks/mensagens/README.md#createagentmessage) - Pedir uma mensagem ao agente de IA
+* [getAgentMessage](docs/sdks/mensagens/README.md#getagentmessage) - Consultar uma mensagem pedida ao agente
 
 ### [Midia](docs/sdks/midia/README.md)
 
@@ -310,6 +312,8 @@ To read more about standalone functions, check [FUNCTIONS.md](./FUNCTIONS.md).
 - [`endpointsDeWebhookGetWebhookEndpoint`](docs/sdks/endpointsdewebhook/README.md#getwebhookendpoint) - Consultar um endpoint de webhook
 - [`endpointsDeWebhookListWebhookEndpoints`](docs/sdks/endpointsdewebhook/README.md#listwebhookendpoints) - Listar os endpoints de webhook de um número
 - [`endpointsDeWebhookUpdateWebhookEndpoint`](docs/sdks/endpointsdewebhook/README.md#updatewebhookendpoint) - Atualizar um endpoint de webhook
+- [`mensagensCreateAgentMessage`](docs/sdks/mensagens/README.md#createagentmessage) - Pedir uma mensagem ao agente de IA
+- [`mensagensGetAgentMessage`](docs/sdks/mensagens/README.md#getagentmessage) - Consultar uma mensagem pedida ao agente
 - [`mensagensGetMessage`](docs/sdks/mensagens/README.md#getmessage) - Consultar uma mensagem
 - [`mensagensListMessages`](docs/sdks/mensagens/README.md#listmessages) - Listar as mensagens de uma conversa
 - [`mensagensSendMessage`](docs/sdks/mensagens/README.md#sendmessage) - Enviar uma mensagem

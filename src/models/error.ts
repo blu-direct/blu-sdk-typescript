@@ -33,7 +33,7 @@ export type ErrorT = {
    * - `invalid_request_error`: `parameter_missing`, `parameter_invalid`,
    *   `resource_missing`, `resource_limit_exceeded`,
    *   `template_name_exists`, `template_disabled`,
-   *   `broadcast_not_draft`, `consent_required`.
+   *   `broadcast_not_draft`, `consent_required`, `agent_not_active`.
    * - `whatsapp_error`: `phone_number_disconnected`, `not_on_whatsapp`,
    *   `outside_service_window`, `unsupported_for_platform_type`,
    *   `recipient_opted_out`, `template_not_approved`,

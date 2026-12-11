@@ -9,6 +9,8 @@ Mensagens enviadas e recebidas em uma conversa.
 * [listMessages](#listmessages) - Listar as mensagens de uma conversa
 * [sendMessage](#sendmessage) - Enviar uma mensagem
 * [getMessage](#getmessage) - Consultar uma mensagem
+* [createAgentMessage](#createagentmessage) - Pedir uma mensagem ao agente de IA
+* [getAgentMessage](#getagentmessage) - Consultar uma mensagem pedida ao agente
 
 ## listMessages
 
@@ -460,6 +462,181 @@ run();
 ### Response
 
 **Promise\<[operations.GetMessageResponse](../../models/operations/get-message-response.md)\>**
+
+### Errors
+
+| Error Type           | Status Code          | Content Type         |
+| -------------------- | -------------------- | -------------------- |
+| errors.ErrorResponse | 4XX                  | application/json     |
+| errors.ErrorResponse | 5XX                  | application/json     |
+
+## createAgentMessage
+
+Permissão: `inbox:write`.
+
+O agente de IA do número escreve e envia a mensagem a partir da
+`instruction`, lendo as mensagens recentes da conversa. Ele adapta o texto ao
+que está acontecendo, ou não envia quando a mensagem não cabe mais. A
+resposta chega na hora, com `status` `pending`; consulte o resultado em
+`GET /v1/agent_messages/{agent_message}`. Números `cloud_api` e grupos não
+são aceitos.
+
+
+### Example Usage
+
+<!-- UsageSnippet language="typescript" operationID="createAgentMessage" method="post" path="/v1/chats/{chat}/agent_messages" example="recovery" -->
+```typescript
+import { Blu } from "@blu-direct/sdk";
+
+const blu = new Blu({
+  secretKey: "<YOUR_BEARER_TOKEN_HERE>",
+});
+
+async function run() {
+  const result = await blu.mensagens.createAgentMessage({
+    chat: "chat_Q8x2",
+    body: {
+      instruction: "O checkout do plano Plus expirou sem pagamento. Ofereça ajuda para concluir e envie o link.",
+      verbatim: {
+        "recovery_url": "https://checkout.example.com/r/c_9f2",
+      },
+      followUp: true,
+      fallbackText: "Oi! Seu pagamento não foi concluído. Para continuar: https://checkout.example.com/r/c_9f2",
+    },
+  });
+
+  console.log(result);
+}
+
+run();
+```
+
+### Standalone function
+
+The standalone function version of this method:
+
+```typescript
+import { BluCore } from "@blu-direct/sdk/core.js";
+import { mensagensCreateAgentMessage } from "@blu-direct/sdk/funcs/mensagens-create-agent-message.js";
+
+// Use `BluCore` for best tree-shaking performance.
+// You can create one instance of it to use across an application.
+const blu = new BluCore({
+  secretKey: "<YOUR_BEARER_TOKEN_HERE>",
+});
+
+async function run() {
+  const res = await mensagensCreateAgentMessage(blu, {
+    chat: "chat_Q8x2",
+    body: {
+      instruction: "O checkout do plano Plus expirou sem pagamento. Ofereça ajuda para concluir e envie o link.",
+      verbatim: {
+        "recovery_url": "https://checkout.example.com/r/c_9f2",
+      },
+      followUp: true,
+      fallbackText: "Oi! Seu pagamento não foi concluído. Para continuar: https://checkout.example.com/r/c_9f2",
+    },
+  });
+  if (res.ok) {
+    const { value: result } = res;
+    console.log(result);
+  } else {
+    console.log("mensagensCreateAgentMessage failed:", res.error);
+  }
+}
+
+run();
+```
+
+### Parameters
+
+| Parameter                                                                                                                                                                      | Type                                                                                                                                                                           | Required                                                                                                                                                                       | Description                                                                                                                                                                    |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `request`                                                                                                                                                                      | [operations.CreateAgentMessageRequest](../../models/operations/create-agent-message-request.md)                                                                                | :heavy_check_mark:                                                                                                                                                             | The request object to use for the request.                                                                                                                                     |
+| `options`                                                                                                                                                                      | RequestOptions                                                                                                                                                                 | :heavy_minus_sign:                                                                                                                                                             | Used to set various options for making HTTP requests.                                                                                                                          |
+| `options.fetchOptions`                                                                                                                                                         | [RequestInit](https://developer.mozilla.org/en-US/docs/Web/API/Request/Request#options)                                                                                        | :heavy_minus_sign:                                                                                                                                                             | Options that are passed to the underlying HTTP request. This can be used to inject extra headers for examples. All `Request` options, except `method` and `body`, are allowed. |
+| `options.retries`                                                                                                                                                              | [RetryConfig](../../lib/utils/retryconfig.md)                                                                                                                                  | :heavy_minus_sign:                                                                                                                                                             | Enables retrying HTTP requests under certain failure conditions.                                                                                                               |
+
+### Response
+
+**Promise\<[operations.CreateAgentMessageResponse](../../models/operations/create-agent-message-response.md)\>**
+
+### Errors
+
+| Error Type           | Status Code          | Content Type         |
+| -------------------- | -------------------- | -------------------- |
+| errors.ErrorResponse | 409, 422, 4XX        | application/json     |
+| errors.ErrorResponse | 5XX                  | application/json     |
+
+## getAgentMessage
+
+Permissão: `inbox:read`.
+
+Ficam disponíveis por 30 dias.
+
+
+### Example Usage
+
+<!-- UsageSnippet language="typescript" operationID="getAgentMessage" method="get" path="/v1/agent_messages/{agent_message}" -->
+```typescript
+import { Blu } from "@blu-direct/sdk";
+
+const blu = new Blu({
+  secretKey: "<YOUR_BEARER_TOKEN_HERE>",
+});
+
+async function run() {
+  const result = await blu.mensagens.getAgentMessage({
+    agentMessage: "amsg_3f9c0d2a1b4e5f6a7b8c9d0e",
+  });
+
+  console.log(result);
+}
+
+run();
+```
+
+### Standalone function
+
+The standalone function version of this method:
+
+```typescript
+import { BluCore } from "@blu-direct/sdk/core.js";
+import { mensagensGetAgentMessage } from "@blu-direct/sdk/funcs/mensagens-get-agent-message.js";
+
+// Use `BluCore` for best tree-shaking performance.
+// You can create one instance of it to use across an application.
+const blu = new BluCore({
+  secretKey: "<YOUR_BEARER_TOKEN_HERE>",
+});
+
+async function run() {
+  const res = await mensagensGetAgentMessage(blu, {
+    agentMessage: "amsg_3f9c0d2a1b4e5f6a7b8c9d0e",
+  });
+  if (res.ok) {
+    const { value: result } = res;
+    console.log(result);
+  } else {
+    console.log("mensagensGetAgentMessage failed:", res.error);
+  }
+}
+
+run();
+```
+
+### Parameters
+
+| Parameter                                                                                                                                                                      | Type                                                                                                                                                                           | Required                                                                                                                                                                       | Description                                                                                                                                                                    |
+| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| `request`                                                                                                                                                                      | [operations.GetAgentMessageRequest](../../models/operations/get-agent-message-request.md)                                                                                      | :heavy_check_mark:                                                                                                                                                             | The request object to use for the request.                                                                                                                                     |
+| `options`                                                                                                                                                                      | RequestOptions                                                                                                                                                                 | :heavy_minus_sign:                                                                                                                                                             | Used to set various options for making HTTP requests.                                                                                                                          |
+| `options.fetchOptions`                                                                                                                                                         | [RequestInit](https://developer.mozilla.org/en-US/docs/Web/API/Request/Request#options)                                                                                        | :heavy_minus_sign:                                                                                                                                                             | Options that are passed to the underlying HTTP request. This can be used to inject extra headers for examples. All `Request` options, except `method` and `body`, are allowed. |
+| `options.retries`                                                                                                                                                              | [RetryConfig](../../lib/utils/retryconfig.md)                                                                                                                                  | :heavy_minus_sign:                                                                                                                                                             | Enables retrying HTTP requests under certain failure conditions.                                                                                                               |
+
+### Response
+
+**Promise\<[operations.GetAgentMessageResponse](../../models/operations/get-agent-message-response.md)\>**
 
 ### Errors
 

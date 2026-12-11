@@ -10,6 +10,7 @@ export * from "./agent-file.js";
 export * from "./agent-follow-up.js";
 export * from "./agent-list.js";
 export * from "./agent-media.js";
+export * from "./agent-message.js";
 export * from "./agent-schedule-message.js";
 export * from "./agent.js";
 export * from "./broadcast-list.js";
