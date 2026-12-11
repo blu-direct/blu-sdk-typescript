@@ -14,24 +14,18 @@ import * as types from "../types/primitives.js";
 import { SDKValidationError } from "./errors/sdk-validation-error.js";
 
 /**
- * `pending` até o agente escrever e enviar; `sent` enviada; `skipped` o
+ * `sent` enviada; `skipped` o agente não enviou (veja `skip_reason`).
  *
  * @remarks
- * agente não enviou (veja `skip_reason`); `failed` não foi possível enviar
- * (veja `failure_reason`).
  */
 export const AgentMessageStatus = {
-  Pending: "pending",
   Sent: "sent",
   Skipped: "skipped",
-  Failed: "failed",
 } as const;
 /**
- * `pending` até o agente escrever e enviar; `sent` enviada; `skipped` o
+ * `sent` enviada; `skipped` o agente não enviou (veja `skip_reason`).
  *
  * @remarks
- * agente não enviou (veja `skip_reason`); `failed` não foi possível enviar
- * (veja `failure_reason`).
  */
 export type AgentMessageStatus = OpenEnum<typeof AgentMessageStatus>;
 
@@ -39,67 +33,40 @@ export type AgentMessageStatus = OpenEnum<typeof AgentMessageStatus>;
  * `agent_declined`: pela conversa, o agente decidiu não enviar.
  *
  * @remarks
- * `agent_off` / `plan_feature_disabled`: o agente do número está desligado ou o
- * plano não inclui mensagens agendadas, sem `fallback_text`.
  * `operator_answering` / `lane_override` / `label_paused`: uma pessoa está
  * atendendo a conversa, ficou com ela ou uma etiqueta pausa a IA.
- * `subscription_inactive`: a assinatura da conta ficou inativa. `canceled`:
- * cancelada no painel.
  */
 export const SkipReason = {
   AgentDeclined: "agent_declined",
-  AgentOff: "agent_off",
-  PlanFeatureDisabled: "plan_feature_disabled",
-  SubscriptionInactive: "subscription_inactive",
   OperatorAnswering: "operator_answering",
   LabelPaused: "label_paused",
   LaneOverride: "lane_override",
-  Canceled: "canceled",
 } as const;
 /**
  * `agent_declined`: pela conversa, o agente decidiu não enviar.
  *
  * @remarks
- * `agent_off` / `plan_feature_disabled`: o agente do número está desligado ou o
- * plano não inclui mensagens agendadas, sem `fallback_text`.
  * `operator_answering` / `lane_override` / `label_paused`: uma pessoa está
  * atendendo a conversa, ficou com ela ou uma etiqueta pausa a IA.
- * `subscription_inactive`: a assinatura da conta ficou inativa. `canceled`:
- * cancelada no painel.
  */
 export type SkipReason = OpenEnum<typeof SkipReason>;
 
-export const FailureReason = {
-  VerbatimMissing: "verbatim_missing",
-  EmptyResponse: "empty_response",
-  PhoneNumberDisconnected: "phone_number_disconnected",
-  Error: "error",
-} as const;
-export type FailureReason = OpenEnum<typeof FailureReason>;
-
 /**
- * Uma mensagem que o agente de IA do número escreve a partir de uma
+ * Uma mensagem que o agente de IA do número escreveu a partir de uma
  *
  * @remarks
- * instrução, lendo a conversa na hora do envio.
+ * instrução, lendo a conversa, ou o motivo de não ter enviado.
  */
 export type AgentMessage = {
-  id: string;
   object: "agent_message";
   chat: string;
   phoneNumber: string;
   /**
-   * `pending` até o agente escrever e enviar; `sent` enviada; `skipped` o
+   * `sent` enviada; `skipped` o agente não enviou (veja `skip_reason`).
    *
    * @remarks
-   * agente não enviou (veja `skip_reason`); `failed` não foi possível enviar
-   * (veja `failure_reason`).
    */
   status: AgentMessageStatus;
-  instruction: string;
-  verbatim: { [k: string]: string };
-  followUp: boolean;
-  fallbackText: string | null;
   /**
    * O texto enviado, quando `sent`.
    */
@@ -116,21 +83,10 @@ export type AgentMessage = {
    * `agent_declined`: pela conversa, o agente decidiu não enviar.
    *
    * @remarks
-   * `agent_off` / `plan_feature_disabled`: o agente do número está desligado ou o
-   * plano não inclui mensagens agendadas, sem `fallback_text`.
    * `operator_answering` / `lane_override` / `label_paused`: uma pessoa está
    * atendendo a conversa, ficou com ela ou uma etiqueta pausa a IA.
-   * `subscription_inactive`: a assinatura da conta ficou inativa. `canceled`:
-   * cancelada no painel.
    */
   skipReason: SkipReason | null;
-  failureReason: FailureReason | null;
-  sendAt: number;
-  sentAt: number | null;
-  /**
-   * Horário Unix em segundos.
-   */
-  created: number;
 };
 
 /** @internal */
@@ -146,44 +102,24 @@ export const SkipReason$inboundSchema: z.ZodMiniType<SkipReason, unknown> =
   /* @__PURE__ */ lazySchema$(() => openEnums.inboundSchema(SkipReason));
 
 /** @internal */
-export const FailureReason$inboundSchema: z.ZodMiniType<
-  FailureReason,
-  unknown
-> = /* @__PURE__ */ lazySchema$(() => openEnums.inboundSchema(FailureReason));
-
-/** @internal */
 export const AgentMessage$inboundSchema: z.ZodMiniType<AgentMessage, unknown> =
   /* @__PURE__ */ lazySchema$(() =>
     z.pipe(
       z.object({
-        id: types.string(),
         object: types.literal("agent_message"),
         chat: types.string(),
         phone_number: types.string(),
         status: AgentMessageStatus$inboundSchema,
-        instruction: types.string(),
-        verbatim: z.record(z.string(), types.string()),
-        follow_up: types.boolean(),
-        fallback_text: types.nullable(types.string()),
         text: types.nullable(types.string()),
         messages: z.array(types.string()),
         used_fallback: types.boolean(),
         skip_reason: types.nullable(SkipReason$inboundSchema),
-        failure_reason: types.nullable(FailureReason$inboundSchema),
-        send_at: types.number(),
-        sent_at: types.nullable(types.number()),
-        created: types.number(),
       }),
       z.transform((v) => {
         return remap$(v, {
           "phone_number": "phoneNumber",
-          "follow_up": "followUp",
-          "fallback_text": "fallbackText",
           "used_fallback": "usedFallback",
           "skip_reason": "skipReason",
-          "failure_reason": "failureReason",
-          "send_at": "sendAt",
-          "sent_at": "sentAt",
         });
       }),
     )

@@ -10,37 +10,23 @@ let value: CreateAgentMessageResponse = {
     "key": [
       "<value 1>",
       "<value 2>",
+      "<value 3>",
     ],
-    "key1": [
-      "<value 1>",
-      "<value 2>",
-    ],
-    "key2": [
-      "<value 1>",
-    ],
+    "key1": [],
+    "key2": [],
   },
   result: {
-    id: "amsg_3f9c0d2a1b4e5f6a7b8c9d0e",
     object: "agent_message",
     chat: "<value>",
     phoneNumber: "338.785.8952 x89272",
-    status: "pending",
-    instruction: "<value>",
-    verbatim: {
-      "key": "<value>",
-    },
-    followUp: false,
-    fallbackText: "<value>",
+    status: "sent",
     text: "<value>",
     messages: [
       "<value 1>",
+      "<value 2>",
     ],
     usedFallback: false,
-    skipReason: "agent_off",
-    failureReason: "phone_number_disconnected",
-    sendAt: 1760190012,
-    sentAt: 1760190012,
-    created: 1760190012,
+    skipReason: "operator_answering",
   },
 };
 ```

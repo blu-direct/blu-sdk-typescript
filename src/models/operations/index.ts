@@ -13,7 +13,6 @@ export * from "./create-webhook-endpoint.js";
 export * from "./delete-message-template.js";
 export * from "./delete-webhook-endpoint.js";
 export * from "./get-account.js";
-export * from "./get-agent-message.js";
 export * from "./get-agent.js";
 export * from "./get-broadcast.js";
 export * from "./get-chat.js";

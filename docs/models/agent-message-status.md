@@ -1,8 +1,6 @@
 # AgentMessageStatus
 
-`pending` até o agente escrever e enviar; `sent` enviada; `skipped` o
-agente não enviou (veja `skip_reason`); `failed` não foi possível enviar
-(veja `failure_reason`).
+`sent` enviada; `skipped` o agente não enviou (veja `skip_reason`).
 
 
 ## Example Usage
@@ -10,7 +8,7 @@ agente não enviou (veja `skip_reason`); `failed` não foi possível enviar
 ```typescript
 import { AgentMessageStatus } from "@blu-direct/sdk/models";
 
-let value: AgentMessageStatus = "failed";
+let value: AgentMessageStatus = "skipped";
 
 // Open enum: unrecognized values are captured as Unrecognized<string>
 ```
@@ -18,5 +16,5 @@ let value: AgentMessageStatus = "failed";
 ## Values
 
 ```typescript
-"pending" | "sent" | "skipped" | "failed" | Unrecognized<string>
+"sent" | "skipped" | Unrecognized<string>
 ```

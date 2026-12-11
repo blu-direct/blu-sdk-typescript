@@ -26,8 +26,9 @@ export type CreateAgentMessageRequestBody = {
    * Valores que a mensagem precisa conter exatamente como estão, pelo nome, como
    *
    * @remarks
-   * um link de pagamento. Se a mensagem escrita não tiver algum deles, nada é
-   * enviado e o resultado é `failed`, com `verbatim_missing`.
+   * um link de pagamento. Se a mensagem escrita não tiver algum deles, o envio é
+   * o `fallback_text`; sem ele, nada é enviado e a resposta é `422
+   * verbatim_missing`.
    */
   verbatim?: { [k: string]: string } | undefined;
   /**
@@ -38,11 +39,11 @@ export type CreateAgentMessageRequestBody = {
    */
   followUp?: boolean | undefined;
   /**
-   * O texto enviado quando o número está sem agente ativo ou o plano não inclui
+   * O texto enviado quando o número está sem agente ativo, o plano não inclui
    *
    * @remarks
-   * mensagens agendadas. Sem ele, a requisição é recusada com `409
-   * agent_not_active`.
+   * mensagens agendadas ou o texto do agente não serve. Sem ele, a requisição é
+   * recusada com `409 agent_not_active` ou `422`.
    */
   fallbackText?: string | undefined;
 };

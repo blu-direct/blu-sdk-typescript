@@ -37,9 +37,8 @@ import { Result } from "../types/fp.js";
  * O agente de IA do número escreve e envia a mensagem a partir da
  * `instruction`, lendo as mensagens recentes da conversa. Ele adapta o texto ao
  * que está acontecendo, ou não envia quando a mensagem não cabe mais. A
- * resposta chega na hora, com `status` `pending`; consulte o resultado em
- * `GET /v1/agent_messages/{agent_message}`. Números `cloud_api` e grupos não
- * são aceitos.
+ * resposta chega depois do envio, com o resultado. Números `cloud_api` e
+ * grupos não são aceitos.
  */
 export function mensagensCreateAgentMessage(
   client: BluCore,
@@ -178,7 +177,7 @@ async function $do(
     | UnexpectedClientError
     | SDKValidationError
   >(
-    M.json(201, operations.CreateAgentMessageResponse$inboundSchema, {
+    M.json(200, operations.CreateAgentMessageResponse$inboundSchema, {
       key: "Result",
     }),
     M.jsonErr([409, 422, "4XX"], errors.ErrorResponse$inboundSchema, {

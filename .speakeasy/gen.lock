@@ -1,7 +1,7 @@
 lockVersion: 2.0.0
 id: 80928c16-3a50-4d7c-a1eb-44bc9ceca463
 management:
-  docChecksum: ef4dd9fc5d1fe24a6bb12d8fcecf3bf3
+  docChecksum: 0c2a846e53f8ac691d347506ea32664c
   docVersion: "2026-10-11"
   speakeasyVersion: internal
   generationVersion: internal
@@ -66,9 +66,9 @@ trackedFiles:
   docs/models/agent-media.md:
     last_write_checksum: sha1:1d44cfb4f1b84d53d8453cd9f3efa6095a0bce02
   docs/models/agent-message-status.md:
-    last_write_checksum: sha1:6d60e7a19543429ded52fdf5d52e1adf6187d493
+    last_write_checksum: sha1:b414e3031d4851f202aad047196a34e5789de16b
   docs/models/agent-message.md:
-    last_write_checksum: sha1:c3ce271992f110e23e86a060afb73af3eb8cbe48
+    last_write_checksum: sha1:bf692d8d90257f855fcf70d820bc7abccf513a0f
   docs/models/agent-schedule-message.md:
     last_write_checksum: sha1:c6f2f575b4a2bb0b282809f5b40374d9b70bd1a1
   docs/models/agent.md:
@@ -124,7 +124,7 @@ trackedFiles:
   docs/models/enabled-events.md:
     last_write_checksum: sha1:875dae3732d79e8bbaa6f27c1baa0fb4c2ff202c
   docs/models/error-t.md:
-    last_write_checksum: sha1:5ebb43fc06f3c415c15f378240e4e6f5f67fd4bd
+    last_write_checksum: sha1:7cc719dd985f55bc9f126bc401a22920d0259b48
   docs/models/error-type.md:
     last_write_checksum: sha1:8438b4609eaad5010a92ff4886ec9904e63b2a86
   docs/models/errors/error-response.md:
@@ -135,8 +135,6 @@ trackedFiles:
     last_write_checksum: sha1:4c810b4df1465554d6b88acdc72bada52aa5bb31
   docs/models/event.md:
     last_write_checksum: sha1:bc27243779a280e7b152b1ba49232ad35b3e17f1
-  docs/models/failure-reason.md:
-    last_write_checksum: sha1:5e91798ce63c0de3dfd2bf1140783abb6bc5575e
   docs/models/image-message-output.md:
     last_write_checksum: sha1:f24ff85a4263dd40affbe299519aa615e2effa90
   docs/models/image-output.md:
@@ -252,11 +250,11 @@ trackedFiles:
   docs/models/operations/category.md:
     last_write_checksum: sha1:9cb5e8d115f55a1072a82c93384c9d7b0ab9971d
   docs/models/operations/create-agent-message-request-body.md:
-    last_write_checksum: sha1:236be565c36d020e3efca6b487cd4586b6ca219b
+    last_write_checksum: sha1:b37f6869e4ba64a4301a455430139c8504848497
   docs/models/operations/create-agent-message-request.md:
     last_write_checksum: sha1:525da453a92ef99d47cc28a1a7bef60f8e44a530
   docs/models/operations/create-agent-message-response.md:
-    last_write_checksum: sha1:7aaaa9ff746859a2ae23fd9cd4aef16b0fd247db
+    last_write_checksum: sha1:579a61e3ec29d17dcdcc92b7179d39001574e078
   docs/models/operations/create-broadcast-request-body.md:
     last_write_checksum: sha1:b0aa6d46096789deb8754e8eeec99357d1f2d59d
   docs/models/operations/create-broadcast-request.md:
@@ -297,10 +295,6 @@ trackedFiles:
     last_write_checksum: sha1:e0f7ec4ea4b1170acfba37d6cc50554b626a4417
   docs/models/operations/get-account-response.md:
     last_write_checksum: sha1:7ae9fbe6d217985ea7cd184500ba00eebea46e77
-  docs/models/operations/get-agent-message-request.md:
-    last_write_checksum: sha1:8e3216ab2ff3a6c54887d60329292b946df4ee42
-  docs/models/operations/get-agent-message-response.md:
-    last_write_checksum: sha1:bcaafa8d3104145dca9138bc23c76cf4e9fd246e
   docs/models/operations/get-agent-request.md:
     last_write_checksum: sha1:19766bfa5a48c89b1ae7506f6cc0941597925685
   docs/models/operations/get-agent-response.md:
@@ -422,7 +416,7 @@ trackedFiles:
   docs/models/security.md:
     last_write_checksum: sha1:b553771d799ff024af0c831f3888eccad337e6b0
   docs/models/skip-reason.md:
-    last_write_checksum: sha1:e5d480288539deb02948099bb4b9b4758ae5ff9d
+    last_write_checksum: sha1:1bb8b3bf71fa1550d61b1f52b95eb24849972aed
   docs/models/sticker-message-output.md:
     last_write_checksum: sha1:afc954f26c2b5f15f79cc40e8052cff6d1df6942
   docs/models/text-message-output.md:
@@ -458,7 +452,7 @@ trackedFiles:
   docs/sdks/endpointsdewebhook/README.md:
     last_write_checksum: sha1:4a7448280fa9719a7da7f4a6e09d26c1cce97714
   docs/sdks/mensagens/README.md:
-    last_write_checksum: sha1:1f21507dd9607bebe7a7f8284f274229de349751
+    last_write_checksum: sha1:c6aa4bd1c599de45be726509682250c444bb37ab
   docs/sdks/midia/README.md:
     last_write_checksum: sha1:86154078c0c32be988fd870d47e71d2d7d351a37
   docs/sdks/modelosdemensagem/README.md:
@@ -518,9 +512,7 @@ trackedFiles:
   src/funcs/endpoints-de-webhook-update-webhook-endpoint.ts:
     last_write_checksum: sha1:a83a01c77313e63958fdb72c68dd96dfa43bbfdf
   src/funcs/mensagens-create-agent-message.ts:
-    last_write_checksum: sha1:9dac57d81b9ba20c53584773445d788b4af1e436
-  src/funcs/mensagens-get-agent-message.ts:
-    last_write_checksum: sha1:179dcd60611638b0efbd14769667b46d382ce9b3
+    last_write_checksum: sha1:a35b1e6c36207d0e4e54c1b8198b2579fa2f6a0e
   src/funcs/mensagens-get-message.ts:
     last_write_checksum: sha1:0e593e0cffcf9e8fee6461e280cf7408aae4bfd7
   src/funcs/mensagens-list-messages.ts:
@@ -592,7 +584,7 @@ trackedFiles:
   src/models/agent-media.ts:
     last_write_checksum: sha1:4126e0d3fb61631055fa400a61f5089d3e63f6fa
   src/models/agent-message.ts:
-    last_write_checksum: sha1:396341b9d0aece941dccc8e7212f5af954118c22
+    last_write_checksum: sha1:9b31004a97bbdb5e6e143526718ca3def90e6c91
   src/models/agent-schedule-message.ts:
     last_write_checksum: sha1:71f3593cd4e3e194cf403f202fda14f3ca2d4968
   src/models/agent.ts:
@@ -624,7 +616,7 @@ trackedFiles:
   src/models/enabled-events.ts:
     last_write_checksum: sha1:2d1e52137f599307870fc05d2334fc22f09eccab
   src/models/error.ts:
-    last_write_checksum: sha1:680bc8017217465d53dedd0e40a667da42262c80
+    last_write_checksum: sha1:7e258fd71d3f88d50d8df8fcb57aac6aad8017a8
   src/models/errors/blu-default-error.ts:
     last_write_checksum: sha1:946835869c080966a8b99dab72ebfce16ba55fa2
   src/models/errors/blu-error.ts:
@@ -670,7 +662,7 @@ trackedFiles:
   src/models/message-template.ts:
     last_write_checksum: sha1:a9570ee00a43fbea49c60c58ff2aa4e8ac98e1ae
   src/models/operations/create-agent-message.ts:
-    last_write_checksum: sha1:b2f09e36b593685d3d7c6a0502a9ca59efa8f086
+    last_write_checksum: sha1:a0eda1a8feebf1ab8b2abfc4e22082974b5b2afd
   src/models/operations/create-broadcast.ts:
     last_write_checksum: sha1:d6e13a112aed736a49acd9ed188a1b59171b4205
   src/models/operations/create-chat.ts:
@@ -687,8 +679,6 @@ trackedFiles:
     last_write_checksum: sha1:30a223e4f4843ba068921b1c2e17c928ad04f199
   src/models/operations/get-account.ts:
     last_write_checksum: sha1:9dd44890c0ef551a96453727d4a4aeb9f756708f
-  src/models/operations/get-agent-message.ts:
-    last_write_checksum: sha1:26fb6c5893b3a4962e4502b187b784c5e1488409
   src/models/operations/get-agent.ts:
     last_write_checksum: sha1:0087e9d58b9ae1a65ab7e081f4b88781ca2bce3d
   src/models/operations/get-broadcast.ts:
@@ -708,7 +698,7 @@ trackedFiles:
   src/models/operations/get-webhook-endpoint.ts:
     last_write_checksum: sha1:f212230b3c8d97ae9d675f5460b6d2ef540be18e
   src/models/operations/index.ts:
-    last_write_checksum: sha1:93ab61ed65b9049dc3a5a80bcea295f3eeb9be61
+    last_write_checksum: sha1:0edbed2ba44be7b11b2353dafb37e2f9128b527b
   src/models/operations/list-agents.ts:
     last_write_checksum: sha1:48dc3a4fa9c1bdb9d51d8a08e7abc07569f9496d
   src/models/operations/list-broadcast-recipients.ts:
@@ -786,9 +776,9 @@ trackedFiles:
   src/sdk/index.ts:
     last_write_checksum: sha1:e5ca30005d13eacba6a30e23c841b8a7f87040f5
   src/sdk/mensagens.lazy.ts:
-    last_write_checksum: sha1:cf425ba6b07fcae5d33890b70bc8a72c7aff08ba
+    last_write_checksum: sha1:e6adb069e4ba53f1079565ccb600ffa6f7a4ba1e
   src/sdk/mensagens.ts:
-    last_write_checksum: sha1:021bcb26181528f9d393a82fb1d8cd4b82b58571
+    last_write_checksum: sha1:25c9eba91356b137b854cac56305b704c36f12f7
   src/sdk/midia.lazy.ts:
     last_write_checksum: sha1:35d6166d1a0c7aaa4a6f2d720ef2f612a359beb9
   src/sdk/midia.ts:
@@ -1784,6 +1774,8 @@ examples:
           application/json: {"error": {"type": "whatsapp_error", "code": "outside_service_window", "message": "<value>", "param": "text.body", "request_id": "<id>"}}
         5XX:
           application/json: {"error": {"type": "whatsapp_error", "code": "outside_service_window", "message": "<value>", "param": "text.body", "request_id": "<id>"}}
+        "200":
+          application/json: {"object": "agent_message", "chat": "<value>", "phone_number": "578-547-6457", "status": "skipped", "text": "<value>", "messages": [], "used_fallback": true, "skip_reason": "operator_answering"}
     speakeasy-default-create-agent-message:
       parameters:
         path:
@@ -1797,6 +1789,8 @@ examples:
           application/json: {"error": {"type": "whatsapp_error", "code": "outside_service_window", "message": "<value>", "param": "text.body", "request_id": "<id>"}}
         5XX:
           application/json: {"error": {"type": "whatsapp_error", "code": "outside_service_window", "message": "<value>", "param": "text.body", "request_id": "<id>"}}
+        "200":
+          application/json: {"object": "agent_message", "chat": "<value>", "phone_number": "578-547-6457", "status": "skipped", "text": "<value>", "messages": [], "used_fallback": true, "skip_reason": "operator_answering"}
   getAgentMessage:
     speakeasy-default-get-agent-message:
       parameters:
