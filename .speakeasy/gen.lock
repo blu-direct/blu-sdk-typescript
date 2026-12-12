@@ -1,7 +1,7 @@
 lockVersion: 2.0.0
 id: 80928c16-3a50-4d7c-a1eb-44bc9ceca463
 management:
-  docChecksum: 0c2a846e53f8ac691d347506ea32664c
+  docChecksum: 0adcdf860dde74fdb66a9c8473759481
   docVersion: "2026-10-11"
   speakeasyVersion: internal
   generationVersion: internal
@@ -68,7 +68,7 @@ trackedFiles:
   docs/models/agent-message-status.md:
     last_write_checksum: sha1:b414e3031d4851f202aad047196a34e5789de16b
   docs/models/agent-message.md:
-    last_write_checksum: sha1:bf692d8d90257f855fcf70d820bc7abccf513a0f
+    last_write_checksum: sha1:8a288bb13b7c9db17fd02fc84c8a21fe9a0c41e0
   docs/models/agent-schedule-message.md:
     last_write_checksum: sha1:c6f2f575b4a2bb0b282809f5b40374d9b70bd1a1
   docs/models/agent.md:
@@ -416,7 +416,7 @@ trackedFiles:
   docs/models/security.md:
     last_write_checksum: sha1:b553771d799ff024af0c831f3888eccad337e6b0
   docs/models/skip-reason.md:
-    last_write_checksum: sha1:1bb8b3bf71fa1550d61b1f52b95eb24849972aed
+    last_write_checksum: sha1:a77f676564d83ff81c86bb11c80c9080ef4272ba
   docs/models/sticker-message-output.md:
     last_write_checksum: sha1:afc954f26c2b5f15f79cc40e8052cff6d1df6942
   docs/models/text-message-output.md:
@@ -584,7 +584,7 @@ trackedFiles:
   src/models/agent-media.ts:
     last_write_checksum: sha1:4126e0d3fb61631055fa400a61f5089d3e63f6fa
   src/models/agent-message.ts:
-    last_write_checksum: sha1:9b31004a97bbdb5e6e143526718ca3def90e6c91
+    last_write_checksum: sha1:862cdf3a648ce12b45cc0b188d41fbd3dfad5e18
   src/models/agent-schedule-message.ts:
     last_write_checksum: sha1:71f3593cd4e3e194cf403f202fda14f3ca2d4968
   src/models/agent.ts:

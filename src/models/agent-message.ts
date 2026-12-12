@@ -33,21 +33,20 @@ export type AgentMessageStatus = OpenEnum<typeof AgentMessageStatus>;
  * `agent_declined`: pela conversa, o agente decidiu não enviar.
  *
  * @remarks
- * `operator_answering` / `lane_override` / `label_paused`: uma pessoa está
- * atendendo a conversa, ficou com ela ou uma etiqueta pausa a IA.
+ * `operator_answering` / `label_paused`: uma pessoa está atendendo a
+ * conversa ou uma etiqueta pausa a IA.
  */
 export const SkipReason = {
   AgentDeclined: "agent_declined",
   OperatorAnswering: "operator_answering",
   LabelPaused: "label_paused",
-  LaneOverride: "lane_override",
 } as const;
 /**
  * `agent_declined`: pela conversa, o agente decidiu não enviar.
  *
  * @remarks
- * `operator_answering` / `lane_override` / `label_paused`: uma pessoa está
- * atendendo a conversa, ficou com ela ou uma etiqueta pausa a IA.
+ * `operator_answering` / `label_paused`: uma pessoa está atendendo a
+ * conversa ou uma etiqueta pausa a IA.
  */
 export type SkipReason = OpenEnum<typeof SkipReason>;
 
@@ -83,8 +82,8 @@ export type AgentMessage = {
    * `agent_declined`: pela conversa, o agente decidiu não enviar.
    *
    * @remarks
-   * `operator_answering` / `lane_override` / `label_paused`: uma pessoa está
-   * atendendo a conversa, ficou com ela ou uma etiqueta pausa a IA.
+   * `operator_answering` / `label_paused`: uma pessoa está atendendo a
+   * conversa ou uma etiqueta pausa a IA.
    */
   skipReason: SkipReason | null;
 };

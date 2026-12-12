@@ -1,8 +1,8 @@
 # SkipReason
 
 `agent_declined`: pela conversa, o agente decidiu não enviar.
-`operator_answering` / `lane_override` / `label_paused`: uma pessoa está
-atendendo a conversa, ficou com ela ou uma etiqueta pausa a IA.
+`operator_answering` / `label_paused`: uma pessoa está atendendo a
+conversa ou uma etiqueta pausa a IA.
 
 
 ## Example Usage
@@ -10,7 +10,7 @@ atendendo a conversa, ficou com ela ou uma etiqueta pausa a IA.
 ```typescript
 import { SkipReason } from "@blu-direct/sdk/models";
 
-let value: SkipReason = "label_paused";
+let value: SkipReason = "operator_answering";
 
 // Open enum: unrecognized values are captured as Unrecognized<string>
 ```
@@ -18,5 +18,5 @@ let value: SkipReason = "label_paused";
 ## Values
 
 ```typescript
-"agent_declined" | "operator_answering" | "label_paused" | "lane_override" | Unrecognized<string>
+"agent_declined" | "operator_answering" | "label_paused" | Unrecognized<string>
 ```
